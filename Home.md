@@ -15,7 +15,7 @@ HOMEWORK GOES BELOW HERE OK???
 ***
 
 # WEEK 1, POETIC LANDSCAPE
-### JOURNAL PROMPT: address all of these questions in one lucid journal entry: Define "game development"... what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design?
+### JOURNAL PROMPT: address all of these questions in one lucid journal entry ON YOUR PERSONAL WIKI PAGE!... Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design?
 
 - Robert Yang
 - web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
