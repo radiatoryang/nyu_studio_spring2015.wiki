@@ -14,8 +14,17 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 
-# WEEK 1, POETIC LANDSCAPE
-### JOURNAL PROMPT: address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design?
+# WEEK 1
+### HOMEWORK: "poetic landscape"
+* a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
+* accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html)
+* a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html)
+* add a skybox and fog (http://docs.unity3d.com/Manual/class-RenderSettings.html)
+* use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment**
+* post a link to a working Unity web player, hosted on a web server (use Itch.io or Gamejolt if you don't have a server)... 
+### JOURNAL PROMPT:
+* Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
+### ADD YOUR HOMEWORK BELOW THIS LINE:
 
 - Robert Yang
 - web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
