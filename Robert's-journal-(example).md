@@ -1,0 +1,5 @@
+## WEEK 1 journal, "what is game development"
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc velit quam, tristique at nunc ac, pulvinar posuere mi. Phasellus ullamcorper ut quam at sagittis. Interdum et malesuada fames ac ante ipsum primis in faucibus. Vestibulum commodo risus tempor mi pellentesque efficitur. Curabitur ac sollicitudin tortor. In eget tincidunt sapien. Pellentesque mattis efficitur justo, tincidunt pellentesque nulla rhoncus non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Suspendisse potenti.
+
+Phasellus quis efficitur mi. Sed eget tellus ut dolor placerat hendrerit ut sed magna. Pellentesque sodales eu elit et ornare. Integer molestie ligula eu dictum dictum. Sed efficitur tincidunt nulla, at fermentum mi imperdiet at. In imperdiet ante at velit luctus, et feugiat est pellentesque. Cras egestas, purus non efficitur sagittis, nibh leo vehicula nisi, vel dignissim lacus dolor nec lacus. Sed sit amet convallis mauris. Etiam ullamcorper congue mauris, in molestie dolor tincidunt non. Donec fringilla.
