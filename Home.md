@@ -21,7 +21,7 @@ HOMEWORK GOES BELOW HERE OK???
 * a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html)
 * add a skybox and fog (http://docs.unity3d.com/Manual/class-RenderSettings.html)
 * use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment**
-* post a link to a working Unity web player, hosted on a web server (use Itch.io or Gamejolt if you don't have a server)... 
+* post a link to a working Unity web player, hosted on a web server (use Itch.io or Gamejolt if you don't have a server)
 ### JOURNAL PROMPT:
 * Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
 ### ADD YOUR HOMEWORK BELOW THIS LINE:
