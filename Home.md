@@ -19,9 +19,10 @@ HOMEWORK GOES BELOW HERE OK???
 * a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
 * accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html)
 * a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
-* add a skybox and fog (http://docs.unity3d.com/Manual/class-RenderSettings.html)
+* add a skybox and fog (http://docs.unity3d.com/Manual/class-RenderSettings.html / http://unity3d.com/learn/tutorials/modules/beginner/graphics/using-skyboxes)
 * use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment**
 * post a link to a working Unity web player, hosted on a web server, use Itch.io or Gamejolt if you don't have a server
+* if you need extra help, first watch Beginner video lessons 1-7 and 10 here: http://unity3d.com/learn/tutorials/modules/beginner/editor
 
 ### JOURNAL PROMPT:
 * Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
