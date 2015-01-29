@@ -37,3 +37,6 @@ HOMEWORK GOES BELOW HERE OK???
 - web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
 
 Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
+
+- Iskandar Kourkjian-Mowad
+- web player: http://anaside.itch.io/iskandar-yang-1
