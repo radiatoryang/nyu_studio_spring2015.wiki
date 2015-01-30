@@ -40,4 +40,4 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 
 - Iskandar Kourkjian-Mowad
 - web player: http://anaside.itch.io/iskandar-yang-1
-- Yanfei Zhang, [Terrain](http://yz1345.imnyuad.com/Unity/02_terrain/02_terrain_build.html)
+- Yanfei Zhang [Terrain](http://yz1345.imnyuad.com/Unity/02_terrain/02_terrain_build.html)
