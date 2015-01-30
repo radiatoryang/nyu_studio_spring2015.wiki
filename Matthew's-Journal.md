@@ -1,3 +1,6 @@
+##Table of Contents
+- [Week 1](#week-1-journal)
+
 ##Week 1 Journal
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
 
