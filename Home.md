@@ -43,7 +43,7 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Yanfei Zhang. [Terrain](http://yz1345.imnyuad.com/Unity/02_terrain/02_terrain_build.html)
 
 - Jerry (Zeyuan) Hu
-- Web player:
+  - Web player:
       - version 1: https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/hw1/version1/Builds.html
       - version 2: https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/hw1/version2/Builds.html 
                    (more like "landscape")
