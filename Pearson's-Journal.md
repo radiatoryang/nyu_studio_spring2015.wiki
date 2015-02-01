@@ -1,5 +1,4 @@
-<h1> Week 1 </h1>
-<h2> 1/30/2015 </h2>
+<h2> Week 1 </h2>
 <h3> The Door Problem </h3>
 The “Door Problem” we see today is one of the problems commonly encountered in game development.  However, I believe this is merely an illustration of part of the larger problem that we see throughout our daily lives.  Although this problem exists in game design, its logic and thought process can be applied outside of the game design industry as well.  The problem describes, in a nutshell, the diversification of different roles.  These roles are assigned to specific people responsible for each aspect of development.  
 I found the role of the release engineer to be the most interesting because if the release engineer doesn't get what he wants, the rest of the people are irrelevant to the end product.  
