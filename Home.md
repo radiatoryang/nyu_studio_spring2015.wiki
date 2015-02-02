@@ -61,3 +61,5 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Rich Campbell: http://gamejolt.com/dashboard/developer/games/distributions/47530/
 
 - Eric Leung: http://gamejolt.com/games/other/poetic-landscape/47487/
+
+- Batu Aytemiz: http://i6.cims.nyu.edu/~ba921/gd_assignments/poetic_landscape/poetic_landscape.html
