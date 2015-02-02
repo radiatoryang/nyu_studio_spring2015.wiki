@@ -49,4 +49,6 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/PoeticLandscape.html
 
 - João Silveira: http://dreadmorrison.itch.io/poetic-trees
+
+- Matthew Conto: [Poetic Desert](http://classes.matthewconto.com/spring-2015/gds/hw01-poetic-landscape/)
                    
