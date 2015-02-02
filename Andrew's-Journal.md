@@ -1,1 +1,9 @@
-Week 1
+Week 1:
+
+After reading "The Door Problem," there were a couple of things that I expected, but also a few that caught me by surprise. Earlier last week, we also briefly mentioned upon the idea of workflow, as well as what it would be like to work in a triple-A development studio. While I understood the idea of collaborating with others (maybe even many others), I didn't expect to see so many roles laid out on the table. To me, the testing position sounds like the most fun, while I didn't exactly enjoy what the PR position entailed.
+
+Game development is a tricky term to define. Like the exercise we did last week, many ideas come to mind when thinking of game development. After working on the terrain assignment for a bit, I realized that game development is a lot of experimentation and learning. In terms of skills, I think that depends on where in the game industry you want to be. England's door problem describes a lot of different positions within the industry, each with their own specialized view of getting work done. However, to be a smaller developer, you have to have a flexible mind; one that can learn many different skills but also take feedback from other people. It's quite difficult, especially when you have good ideas that you need to strike down, or if you need to learn a new engine that supports your game better. I believe that game design is less about the actual building of the game like development, but more about coming up with ideas and creating a framework to build around. An analogy I would use would be something like this:
+
+Blueprints are to construction as game design is to game development.
+
+Without a proper plan in place, there's nothing to build upon and to create. The likewise is true too- without the cinder blocks, how will you build your magnificent castle?
