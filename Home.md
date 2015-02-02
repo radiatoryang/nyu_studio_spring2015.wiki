@@ -63,3 +63,5 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Eric Leung: http://gamejolt.com/games/other/poetic-landscape/47487/
 
 - Batu Aytemiz: http://i6.cims.nyu.edu/~ba921/gd_assignments/poetic_landscape/poetic_landscape.html
+
+- Oliver Garcia-Borg: http://sites.bxmc.poly.edu/~olivergarciaborg/terrain/terr.html
