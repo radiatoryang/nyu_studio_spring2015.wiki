@@ -59,3 +59,5 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Alice Guzman: http://crystalxizzle.itch.io/poetic-landscape?secret=I5H2dv8FN4P7IiKhAG4jPwHCw
 
 - Rich Campbell: http://gamejolt.com/dashboard/developer/games/distributions/47530/
+
+- Eric Leung: http://gamejolt.com/games/other/poetic-landscape/47487/
