@@ -1,5 +1,5 @@
 ##Contents
-- [Week 01](##week-01)
+- [Week 01](##Week 01)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
