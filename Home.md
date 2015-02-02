@@ -53,3 +53,5 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Matthew Conto: [Poetic Desert](http://classes.matthewconto.com/spring-2015/gds/hw01-poetic-landscape/)
 
 - Max Dumas: http://mdumas.io/nyu/poetic
+
+- Andrew Cualing: twillsky.itch.io/poetic-landscape
