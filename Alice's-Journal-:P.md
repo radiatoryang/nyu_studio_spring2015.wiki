@@ -1,2 +1,0 @@
-Journal Entry 1
-
