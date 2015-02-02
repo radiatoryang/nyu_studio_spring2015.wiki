@@ -54,4 +54,4 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 
 - Max Dumas: http://mdumas.io/nyu/poetic
 
-- Andrew Cualing: twillsky.itch.io/poetic-landscape
+- Andrew Cualing: http://twillsky.itch.io/poetic-landscape
