@@ -55,3 +55,5 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Max Dumas: http://mdumas.io/nyu/poetic
 
 - Andrew Cualing: http://twillsky.itch.io/poetic-landscape
+
+- Alice Guzman: https://www.dropbox.com/s/4ditzbzt68sdisp/Poetic%20Landscape.html?dl=0
