@@ -9,6 +9,7 @@
 There's a word that I've started seeing everywhere in job descriptions that perfectly describes how I've *personally* done Game Development.
 
 > "Full Stack"
+
 A full stack developer, to the best of my knowledge, is a person who handles every aspect of the development of an application from the back end engines and servers to front end design to UX and QA testing. Making silly, simple games for classes, for jokes, or for leisure, I take the role of a *Full Stack Developer* where not every aspect of the game design and development might receive the appropriate attention.
 
 [Liz England's](http://www.lizengland.com/blog/2014/04/the-door-problem/) example of how a single aspect of a game — a door — is viewed by the numerous different roles is the opposite of what would be considered a full stack. It's a different direction than what indie developers typically are afforded, that's that's not a bad thing.
