@@ -7,3 +7,5 @@ While reading this article, I was most struck with how deep specialization goes 
 ##_Game Development_
 
 In my opinion, the term "game development" encompasses taking a thought (game design) and giving it form (the game). It differs so much from design, in that the developer is lackey to his/her tools. A truly rounded game developer needs to have a large toolset (or in the case of AAA, an extremely specific and specialized one). I'd say part of game development is easy; a developer can glean immense satisfaction from creating and innovating. I'd also say part of game development is ridiculously hard; a developer is bound by his/her code, engine, idea, and need to iterate on a model. The act can be frustrating or liberating. 
+
+> ROBERT: Why wouldn't you want to be a sound designer? I hope you take the opportunity in this class to try doing some sound design! You may realize you actually like it, or at the very least, you'll enjoy / appreciate it more? Good reflection on emotions.
