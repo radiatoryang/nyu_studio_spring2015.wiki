@@ -17,3 +17,5 @@ A full stack developer, to the best of my knowledge, is a person who handles eve
 I really love assuming the roles (or steps) of **UI Design**, **Designer**, **Gameplay Programmer**, and even a little bit of **PR**. I'm not terribly adept at **Animator**, **Character Artist**, and I'm completely lousy at anything to do with  **Sound Design**, or  **Composing** music.
 
 Separating the development roles such as asset creation and development from the design and planning roles, I can imagine is incredible useful as constraints can set with extreme precision by designers adept at that; leaving the artists and developers to the task of asset generation. From what I can gather, a Game Developer needs to be able to understand not only the need to create a creative piece, but a completable *(within the scope of ability)* product.
+
+> ROBERT: good reflection, be careful with tech industry analogies because it's not always a good fit vs. game industry stuff... also when we start working on projects, I hope you take the opportunity to go out of your comfort zone and try a role you're not experienced at!
