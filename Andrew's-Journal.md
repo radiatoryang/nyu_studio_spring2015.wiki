@@ -7,3 +7,5 @@ Game development is a tricky term to define. Like the exercise we did last week,
 Blueprints are to construction as game design is to game development.
 
 Without a proper plan in place, there's nothing to build upon and to create. The likewise is true too- without the cinder blocks, how will you build your magnificent castle?
+
+> ROBERT: Good reflection. Very dangerous to think of a game designer as an architect though -- it's a team effort, ideally everyone on a dev team is an architect! Also, QA is traditionally considered the "bottom" of the studio structure, supposedly lower than PR and other "soft skill" roles. Imagine having to run into every tree in Grand Theft Auto, with every type of car, from 8 different directions -- and each time the city changes, you have to do all that over again. Very underappreciated people.
