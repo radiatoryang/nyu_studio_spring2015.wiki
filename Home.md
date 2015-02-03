@@ -43,8 +43,7 @@ Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 - Yanfei Zhang. [Terrain](http://yz1345.imnyuad.com/Unity/02_terrain/02_terrain_build.html)
 - Pearson Yam: [Poetic Landscape](http://pearthefruit.itch.io/poetic-landscape)
 
-- Jerry (Zeyuan) Hu
-  - Web player: https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/hw1/version2/Builds.html 
+- Jerry (Zeyuan) Hu https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/hw1/version2/Builds.html 
 
 - Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/PoeticLandscape.html
 
