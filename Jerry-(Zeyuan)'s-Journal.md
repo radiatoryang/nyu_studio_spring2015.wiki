@@ -13,4 +13,13 @@ A big surprise for me is the Monetization Designer role. I used to think monetiz
 
 > ROBERT: good reflection on monetization and QA roles... I hope you step out of your comfort zone and try to do a lot of art and design in this class!
 
+##Week 02
+
+>JOURNAL: read 10PRINT ch. 10 (PDF available at 10print.org) and answer the following:
+
+>what is the function of the "10" in the 10PRINT code, why is it there? why do we NOT use similar practices today?
+>summarize briefly how the 10PRINT line of code works, in 1-2 sentences. why is the random function doing? why is the number 205.5 in there?
+>what is the difference between software studies and platform studies? is this relevant to game development? why or why not?
+
+
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
