@@ -21,6 +21,7 @@ HOMEWORK GOES BELOW HERE OK???
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
 * complete the text adventure lab; add additional rooms, reskin the world with your own locations and room descriptions, and add at least one more gate
+
 ### JOURNAL: read 10PRINT ch. 10 (PDF available at 10print.org) and answer the following:
 * what is the function of the "10" in the 10PRINT code, why is it there? why do we NOT use similar practices today?
 * summarize briefly how the 10PRINT line of code works, in 1-2 sentences. why is the random function doing? why is the number 205.5 in there?
