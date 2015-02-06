@@ -27,6 +27,14 @@ HOMEWORK GOES BELOW HERE OK???
 * summarize briefly how the 10PRINT line of code works, in 1-2 sentences. why is the random function doing? why is the number 205.5 in there?
 * what is the difference between software studies and platform studies? is this relevant to game development? why or why not?
 
+### WEEK 2 HOMEWORK GOES BELOW HERE
+    
+
+_
+   
+
+***
+
 # WEEK 1
 ### HOMEWORK: "poetic landscape"
 * a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
