@@ -1,6 +1,6 @@
 ##Table of Contents
 - [Week 1 - 1/02](#week-1-journal)
-- [Week 2 - 1/09](#)
+- [Week 2 - 1/09](#week-2-journal---10print---ch10)
 
 ## Week 2 Journal - 10PRINT - ch10
 > - what is the function of the "10" in the 10PRINT code, why is it there? why do we NOT use similar practices today?
