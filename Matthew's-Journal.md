@@ -17,7 +17,7 @@ The programmers of BASIC increment line numbers by 10 to afford the programmer t
 
 On our modern machines with beautifully complex window systems, we’re not limited to such early visual representations of text files and can perform much more complex text manipulation. Later versions of BASIC didn’t even use user-set line numbers (9).
 
-### `10 PRINT CHR$(205.5+RND(1));`
+### `10 PRINT CHR$(205.5+RND(1)); : GOTO 10`
 The line `10 PRINT CHR$(205.5+RND(1));` prints to the screen randomly alternating between the characters `/` and `\` to create a pretty maze-like pattern that prints across the screen. The number `205.5` exists as the `RND(float_upperbound)` function gives a float between `0` and the `float_upperbound` while `CHR$(int_asciicharacter)` requires an `int`. Our two characters are conveniently 1 away from each other at `205` and `206` so the program randomly chooses a float between `0` and `1 `to be added to `205.5` which is then truncated by BASIC to an `int` for the `CHR$()` function. The last piece of the program, `GOTO 10` is actually a second line telling the program to loop back to line `10`.
 
 ### Software Studies vs. Platform Studies
