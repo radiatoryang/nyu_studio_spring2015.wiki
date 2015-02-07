@@ -6,4 +6,4 @@ Game development is a many-tiered process. It goes from the initial conceptualiz
 
 > ROBERT: Good reflection. Remember that PR is a lot of work though; imagine having to maintain like 10 different social media accounts and coordinate conferences and interviews and press appointments? Have more sympathy for our PR brothers and sisters in the trenches, they take a lot of heat so other devs don't have to!
 
-## Week 2 Journal: _10 Print_, Introduction
+## Week 2 Journal: _10 Print_ Introduction
