@@ -1,6 +1,6 @@
 ## Week 2 Journal: _10 Print_ Introduction
 
-The function “10” is used to determine the starting line of the program. It is somewhat arbitrary; changing the number to does not change the function of the program, but it does affect the amount of memory used. 10 is the common starting line number increment because it leaves room for additional lines to be inserted. The line number was not necessary, but it became a useful and easy means to refer back to lines when editing. Now we don’t need to use such practices because means for editing are graphically much more advanced.
+The function “10” is used to determine the starting line of the program. It is somewhat arbitrary; changing the number does not change the function of the program, but it does affect the amount of memory used. 10 is the common starting line number increment because it leaves room for additional lines to be inserted. The line number was not necessary, but it became a useful and easy means to refer back to lines when editing. Now we don’t need to use such practices because means for editing are graphically much more advanced.
 
 Basically, the 10PRINT line of code uses a random number function to graphically depict either  ╲ or ╱ and then repeat the process endlessly. Ultimately the result is meant to look like a different randomly generated maze every time the line is run.
 
