@@ -8,3 +8,14 @@ To me, game development is the process that encompasses the making of a game in 
 The skills required to become a game developer are just practice with using different programs and tools to help design and create a game.  This requires patience and perseverance obviously, and is akin to playing music.  With music, one must constantly review and revise a specific part of each song for it to sound good.   Each bar must be dissected to perfection, properly enunciated with dynamics and tone.  In this way, game development can be likened to perfecting a song.  If a part of the code doesn’t work, the song doesn’t sound good.  One must go back to that particular line of the code and fix it so the code can ring with the proper tone.
 
 > ROBERT: The Release Engineer, I think, doesn't actually have that much directoral power. I think you're imagining more like the Producer or Product Owner roles, which are less technical and more leadership oriented. Good analogy to music, which begs another question -- is music really a form of engineering as you suggest? Everyone would agree that pop music is engineered, but who engineered folk music? etc.
+
+<h2> Week 2 </h2>
+
+“However, whether the program is numbered 8 or 10, the use of a number greater than 0 always signals that 10 PRINT (or 8 PRINT) is, like Barthes’s“work,”“a fragment of substance,” partial with potential for more to be inserted and with the potential to be extended (Barthes 1977, 142).”
+
+I really liked this quote because I thought it showcased the symbolic meaning of the words “10” “print”.
+
+Moving on to the introduction, the function “10” determines the starting line, leaving space for more lines to insert later.  In the case that something unforeseen occurs, additional code can be implemented.
+
+The 10 PRINT code generates a random number sequence to depict ╲ or ╱ in a maze pattern, and repeats it indefinitely.  Software studies versus platform studies mainly differ in the terms of software versus hardware.  In developing games, I believe we will be focusing on the software aspect involving coding and manipulation of the Unity Engine interface.
+
