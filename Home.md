@@ -50,6 +50,9 @@ HOMEWORK GOES BELOW HERE OK???
 - Batu Aytemiz: [The Arena] (http://i6.cims.nyu.edu/~ba921/gd_assignments/text_adventure/Builds.html)
 
 - Pearson Yam: [text_Adventure](http://pearthefruit.itch.io/text-adventure)
+
+- Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
+
    
 
 ***
@@ -73,7 +76,7 @@ HOMEWORK GOES BELOW HERE OK???
 - Robert Yang
 - web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
 
-Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
+- Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/index.html
 
 - Iskandar Kourkjian-Mowad
 - web player: http://anaside.itch.io/iskandar-yang-1
