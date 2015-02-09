@@ -1,4 +1,4 @@
-Week 2 Entry: "10PRINT Introduction"
+**Week 2 Entry: "10PRINT Introduction"**
 
 The function of the “10” in the code is to create a starting line number for the code in BASIC. It’s used to allow for additional lines of code to be inserted more easily and to also allow easier editing of the code. We don’t do this today because modern programming languages don’t require the use of a starting line number at the front of a line of code.
 
@@ -7,7 +7,7 @@ The 10PRINT line of code is transforming a number into a character and then disp
 Software Studies doesn’t just examine the code’s function and form. It also looks at the code in a much larger context. Platform Studies examines the hardware and OS the code is run on.  It’s a more technical look at the code’s use. These two Studies are relevant to Game Development because they offer another way of approaching the way in which one could potentially code or create a game. It might also be helpful at looking at how past games were developed and coded and what these choices in code mean in the context of the game and experience they are creating. Software and Platform Studies serves as a way of looking at code as more than just a line of characters.   
 
 
-Week 1 Entry: "The Door Problem"
+**Week 1 Entry: "The Door Problem"**
 
 Game Development is essentially the act of creating and releasing a game. It involves a wide variety of roles and people to fill those roles working together to make one cohesive vision tangible. It ranges from making art, programming, writing, animating, managing your time, working with others, and making sure that, whatever your role is, it gets done.
 
