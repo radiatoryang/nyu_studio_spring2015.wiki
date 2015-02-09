@@ -19,3 +19,5 @@ Moving on to the introduction, the function “10” determines the starting lin
 
 The 10 PRINT code generates a random number sequence to depict ╲ or ╱ in a maze pattern, and repeats it indefinitely.  Software studies versus platform studies mainly differ in the terms of software versus hardware.  In developing games, I believe we will be focusing on the software aspect involving coding and manipulation of the Unity Engine interface.
 
+The space in "10 print" is an arbitrary "block" of space that allows programmers to read the code more easily.  It is irrelevant to the computer whether the space exists or not.
+
