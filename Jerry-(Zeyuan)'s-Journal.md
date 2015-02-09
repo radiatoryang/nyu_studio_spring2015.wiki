@@ -22,4 +22,8 @@ A big surprise for me is the Monetization Designer role. I used to think monetiz
 >what is the difference between software studies and platform studies? is this relevant to game development? why or why not?
 
 
+10PRINT code runs indefinitely and generates a maze until it is interrupted. “10” is the line number. It used in combination with the GOTO sentence. GOTO tells the computer to rerun the line of code at the line 10. Line number used here mainly because of the constraint of hardware.. Commodore 64 uses a line editor and does not offer access to a scrolling full-screen editor. Using line number allows additional lines to be inserted more easily if the modification of the program is needed. This is not the case for modern program development, because we have powerful editors that are scrollable with multiple line presented within one screen. random function with seed one generates either one or zero with equal probability.  Combined with 205.5, 205.5 + rand(1) will generate number 205 or 206 with equal probability, which are ASCII values corresponding to ‘\’ and ‘/’ respectively. 
+
+The major difference between software studies and hardware studies is the level of scope. Software studies focuses on the study of code in general from consideration and reading of code to the culture that code represents. However, the hardware studies more focuses on the hardware level, and tries to understand the platform on which code runs. Both studies are very important game development. Software studies and hardware studies combined together allow game developers to understand what software design pattern is the most efficient way to build games for a specific platform. 
+
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
