@@ -40,7 +40,7 @@ HOMEWORK GOES BELOW HERE OK???
 - Jerry (Zeyuan) Hu: https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW2/Builds.html
 
 - Andrew Cualing: http://twillsky.itch.io/text-adventure
-_- 
+_ 
    
 
 ***
