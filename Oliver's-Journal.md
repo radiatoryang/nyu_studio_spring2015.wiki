@@ -1,5 +1,27 @@
 **Week 1 Journal**
 
+10 is simply a line number, for the sake of reference and organization. Whereas programming today takes place in text editors where lines are interpreted automatically, entering your own line numbers as part of the code was conventional for the program to organize itself and allow editing. Starting at 10, then 20, 30 and so on allowed one to go back and add lines, while preserving references made to previous lines, rather than having them all be shuffled over if you insert something.
+
+The purpose of the 10 PRINT program is to generate a continuous "maze" of \ and /  characters, by randomizing a float between 0 and 1, adding it to 205.5, and truncating the result to either 205 or 206. These numbers, by means of the ASCII convention, correspond to either of the slashes, which are then printed in order on the screen, and finally the function repeats with GOTO 10 until stopped.
+
+weeee
+
+**//\/\\/\//\/\/\/\///\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\//\/\//\//\/\/////\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\//\//\\\//\//\/\\//\//\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\///\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\//\/\//\//\/\/////\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\//\//\\///\\//\/\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\\//\\/\//\/\\/\\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\//\/\/////\\\\//\\/\//\/\//\/\/\//\/\//\/\/\//\//\/\\\//\//\/\///\/\//\//\/\\//\//\\///\\//\/\//\//\/\/////\\\\//\\/\//\/\//\\\\//\\/\//\/\/**
+
+What unspeakable beauty have we lost by abandoning the C64?
+
+
+Software studies are concerned with the purposes, context, and process of code and writing it. Platform studies, on the other hand, are about the hardware and limitations of a system, the physical stuff of the computer 
+
+if nothing else, it's a distinction between high- and low- level programming, a distinction between the language we can understand and orchestrate elaborate schemes in, and the computer's cold, robotic, heartless execution of it. Those guys are terrible. 
+
+Both elements of programming are utilized in different aspects of game development, wherein a successful project must be both computationally functional and platform-aware enough to operate as intended, while being workable and abstracted enough for the kinds of nimble implementations made by a designer. Working on a low level and optimizing every aspect of your game is useless if there's no overarching structure and intent, but thankfully we have engines, tools and fast computers that can deal with our higher level inputs. 
+
+
+***
+
+**Week 1 Journal**
+
 I wasn't too surprised by these job distinctions in a huge company, but while it's certainly viable to look at it that way, I think these roles funnel pretty neatly into the fewer, many-hat-wearing  people at a small game company; but it makes sense that with an adequate budget a "sound person" can be split up into many different responsibilities. I think my interests fall under FX artist with some other things thrown in.
 I've heard enough times from industry people, scholars, programmers and artists alike; making a "good" game is really hard. A game is a wholly un-finishable work, subject to the scrutiny of a wide range of players. You can't predict how people are going to play your game, the emergent properties can't be accounted for without huge amounts of experience, testing, and of course iteration and prototyping. I feel like that alone is good evidence for games being an art form, game development today is analogous to canvas-based artistry, film and audio composition, while being very distant from most other kinds of software development, where the goals are specific, attainable, and discrete. Games have become more and more about the creators, the development process and the medium, rather than the audience-centric (and complicated development requirements) of pre-internet times, I'd say.
 
