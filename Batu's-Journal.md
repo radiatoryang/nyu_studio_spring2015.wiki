@@ -1,10 +1,10 @@
-# Week 2
+## # Week 2
 The 10 is there to represent the line number. Back in the day while writing code you would give numbers to your own lines. The reason these numbers start from ten and increment in tens as well is because it allows adding more code between the lines later down the pipeline. We do not use similar code practices as most languages are designed to streamline the experience and allow for easier workflows.
 The code prints a randomized combination of forward slash and backward slash (/ and \) which visually creates a maze like looking image.The random function returns a value between 0 and 1 which will be rounded up or down. The rounded number will be determine whether 205.5 resolves into the character value for backslash or forward slash.
 
 Platform studies are more related to the specific hardware whereas software studies is more broad and tackles the cultural and conceptual problems relating to coding. I believe platform studies can be very relevant to games as I assume games have to be tailored to the specific hardware they are going to run on. (PS4 vs XBOXone vs PC)
 
-# Week 01
+## # Week 01
 
 I had no idea that jobs such as Release Engineer or Monetization Designer existed. With the recent controversies in the past years I definitely was thinking that huge legal components had to be involved in bigger gaming components. The creative director seems like the captain of the ship, guiding the direction of the game. It would probably be a great profession to have but I assume it also comes with a huge amount of stress. The worst job would definitely be the release engineer; the guy who everyone hates and just keeps pushing you to ACTUALLY do your job.
 
