@@ -32,6 +32,8 @@ HOMEWORK GOES BELOW HERE OK???
 * Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/TextAdventure.html
 
 - Alice Guzman: http://crystalxizzle.itch.io/a-night-at-the-theatre?secret=koif1JwWvysdq20GcKVCEGID6ss
+
+- Eric Leung: http://gamejolt.com/games/other/alleyway/48581/
 _
    
 
