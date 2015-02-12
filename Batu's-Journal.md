@@ -4,6 +4,8 @@ The code prints a randomized combination of forward slash and backward slash (/ 
 
 Platform studies are more related to the specific hardware whereas software studies is more broad and tackles the cultural and conceptual problems relating to coding. I believe platform studies can be very relevant to games as I assume games have to be tailored to the specific hardware they are going to run on. (PS4 vs XBOXone vs PC)
 
+> Good reflection. Current-gen consoles almost have rough parity with PCs, so there's much less work to optimize, vs. last gen consoles were like PCs from 2004. Deep technical optimization is probably more of a "mobile" platform concern, mostly in iOS. (People often give up on Android because there are 1000 different Android phones, widespread fragmentation, impossible to account for)
+
 ## # Week 01
 
 I had no idea that jobs such as Release Engineer or Monetization Designer existed. With the recent controversies in the past years I definitely was thinking that huge legal components had to be involved in bigger gaming components. The creative director seems like the captain of the ship, guiding the direction of the game. It would probably be a great profession to have but I assume it also comes with a huge amount of stress. The worst job would definitely be the release engineer; the guy who everyone hates and just keeps pushing you to ACTUALLY do your job.
