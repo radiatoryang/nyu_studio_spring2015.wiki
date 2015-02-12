@@ -6,6 +6,7 @@ The 10PRINT line of code is transforming a number into a character and then disp
 
 Software Studies doesn’t just examine the code’s function and form. It also looks at the code in a much larger context. Platform Studies examines the hardware and OS the code is run on.  It’s a more technical look at the code’s use. These two Studies are relevant to Game Development because they offer another way of approaching the way in which one could potentially code or create a game. It might also be helpful at looking at how past games were developed and coded and what these choices in code mean in the context of the game and experience they are creating. Software and Platform Studies serves as a way of looking at code as more than just a line of characters.   
 
+> Good reflection... keep doing the reading!!!
 
 **Week 1 Entry: "The Door Problem"**
 
