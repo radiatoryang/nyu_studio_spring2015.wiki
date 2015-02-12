@@ -8,7 +8,7 @@ TO TURN IN UNITY HOMEWORK:
 - scroll down, add your name and links in the right place
 - make sure your web player links to the HTML at a publicly-accessible location!!
 - if you have problems with your web player URL, try deleting the S on HTTPS... also make sure you're connected to the internet
-
+     
 for example:
 - Robert Yang
 - web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
@@ -31,10 +31,12 @@ HOMEWORK GOES BELOW HERE OK???
 - in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
 - in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
 - in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
-
-- (example) Robert Yang
-- web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
-- git repo: https://github.com/radiatoryang/unityclass_connect-dots
+            
+                 
+               
+- Robert Yang (EXAMPLE)
+- web player (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+- git repo (EXAMPLE) : https://github.com/radiatoryang/unityclass_connect-dots
 
        
 ***
