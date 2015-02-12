@@ -16,7 +16,28 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+# WEEK 3
+### JOURNAL: 
+- read 10PRINT ch. 15
+- the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
+- is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
+- what is the point of the "random sound" section at the end of the chapter? 
 
+### DEVELOP: "treasure hunt"
+* make a SIMPLE top-down "2.5D" game where we control a spaceship exploring a landscape
+- give us clues as to where the treasure is; display these clues as UI Text elements on the screen
+- based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen
+- when we are close enough to the treasure, let us press SPACEBAR to activate the treasure and win the game
+- in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
+- in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
+- in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
+
+- (example) Robert Yang
+- web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+- git repo: https://github.com/radiatoryang/unityclass_connect-dots
+
+       
+***
 # WEEK 2
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
