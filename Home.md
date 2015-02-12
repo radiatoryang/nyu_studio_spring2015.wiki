@@ -28,9 +28,9 @@ HOMEWORK GOES BELOW HERE OK???
 - what is the point of the "random sound" section at the end of the chapter? 
 
 ### DEVELOP: "treasure hunt"
-* make a SIMPLE top-down "2.5D" game where we control a spaceship exploring a landscape
+* make a SIMPLE top-down "2.5D" game where we control a spaceship exploring a landscape... for your spaceship controller, finish the code we started in-class: https://github.com/radiatoryang/nyu_studio_spring2015/blob/master/week03/Assets/Richard.cs
 * give us clues as to where the treasure is; display these clues as UI Text elements on the screen
-* based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen
+* based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen... for more info, see http://docs.unity3d.com/ScriptReference/Vector3.Distance.html
 * when we are close enough to the treasure, let us press SPACEBAR to activate the treasure and win the game
 * in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
 * in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
