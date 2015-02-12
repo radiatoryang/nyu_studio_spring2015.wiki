@@ -16,6 +16,8 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+
+![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
 # WEEK 3
 ### Maya notes:
 * BEFORE DOING ANYTHING ELSE, turn on "Backface Culling" (in the Maya camera pane's menu bar under "Shading")
