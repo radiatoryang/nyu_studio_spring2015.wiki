@@ -5,6 +5,8 @@ What does this one-liner does? It prints out BASIC’s patterned “randomness�
 
 This chapter also stresses the importance of BASIC 64’s platform, its origination and development, because a piece of software is best understood in the context of its platform (or platforms). A piece of software can have many variations depending on the platform that it is developed in and ported to. In game development, such platform porting between PC, handheld and console is very common.
 
+> Good reflection. Keep in mind that porting used to be much more difficult, and pay special attention to chapter 25, when it discusses porting 10PRINT to other platforms and what is gained / lost!
+
 #### Journal 1: response to _The Door Problem_
 Liz England’s blog post the Door Problem really showed how complicated and detailed game development can be. She used a mundane example – how to create a door in the virtual world –to illustrate the point that since creating anything in a game is to build a world from scratch, any possible circumstance needs to be accounted and set to be bound by some rules. These rules are determined by a group of people, while their implementations are determined by another group of people. The former are usually called designers, the latter programmers/engineers. Personally, I like the work done by both designers and engineers because they are equally essential to creating a game. Game design is only part of game development, which also requires coding, engineering, physical computing, etc. Meanwhile, there are some other people hanging around working out tangent problems whole roles seem necessary but boring. I guess these roles pay pretty well.
 
