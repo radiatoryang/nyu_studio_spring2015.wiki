@@ -17,6 +17,7 @@ if nothing else, it's a distinction between high- and low- level programming, a 
 
 Both elements of programming are utilized in different aspects of game development, wherein a successful project must be both computationally functional and platform-aware enough to operate as intended, while being workable and abstracted enough for the kinds of nimble implementations made by a designer. Working on a low level and optimizing every aspect of your game is useless if there's no overarching structure and intent, but thankfully we have engines, tools and fast computers that can deal with our higher level inputs. 
 
+> Good reflection. The Commodore 64 was certainly beautiful, wasn't it? Your 10PRINT port for GitHub wiki is appreciated.
 
 ***
 
