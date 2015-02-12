@@ -26,4 +26,6 @@ A big surprise for me is the Monetization Designer role. I used to think monetiz
 
 The major difference between software studies and hardware studies is the level of scope. Software studies focuses on the study of code in general from consideration and reading of code to the culture that code represents. However, the hardware studies more focuses on the hardware level, and tries to understand the platform on which code runs. Both studies are very important game development. Software studies and hardware studies combined together allow game developers to understand what software design pattern is the most efficient way to build games for a specific platform. 
 
+> Good reflection. But remember they called it "platform studies", not "hardware studies." They are still interested in code and the user experience of using a particular device, not just the hardware capabilities.
+
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
