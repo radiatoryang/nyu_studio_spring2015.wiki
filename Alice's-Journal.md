@@ -6,6 +6,8 @@ Basically, the 10PRINT line of code uses a random number function to graphically
 
 Software studies are more generalized than platform studies, which are specific in the ways in which they vary. In game development, it is important to acknowledge and understand both software in its larger context, as well as platforms, which are many in the gaming world.
 
+> good response, except I don't quite follow what you're saying about software studies vs. platform studies... I would say that software studies is concerned with code as logical process, platform studies is concerned with the implementation of code on hardware
+
 ## Week 1 Journal: "What is game development?"
 
 The most surprising dev role to see on the list for me was the player, but in hindsight I understand that of course the player plays a crucial aspect in the development of a game; she is the main audience after all and is the ultimate voice for whether a not a development choice made was a good or bad one. I feel like the complex programmers probably have the worst roles, like the AI programmer who has to account for how non-player characters will react to the environment. I would imagine that an awful lot could go wrong. Ultimately, I think the PR Manager role is probably the worst; I would feel like I was sacrificing my integrity if I had to abuse Twitter’s “hashtags” so thoroughly. Concept artist sounds like the best role to me personally, as it involves a lot more creative freedom, the only provision being that it relates to the style and function of the game at hand.
