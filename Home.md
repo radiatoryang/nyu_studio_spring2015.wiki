@@ -31,7 +31,8 @@ HOMEWORK GOES BELOW HERE OK???
 * in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
 * in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
 * in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
-            
+
+### WEEK 3 HOMEWORK GOES BELOW HERE
                  
                
 - Robert Yang (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html // GITHUB REPO https://github.com/radiatoryang/unityclass_connect-dots
