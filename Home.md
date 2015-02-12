@@ -18,8 +18,8 @@ HOMEWORK GOES BELOW HERE OK???
 ***
 # WEEK 3
 ### Maya notes:
-BEFORE DOING ANYTHING ELSE, turn on "Backface Culling" (in the Maya camera pane's menu bar under "Shading")
-BEFORE GOING BACK INTO UNITY FROM MAYA, "Edit > Delete by Type > History" and "Modify > Freeze Transforms"
+* BEFORE DOING ANYTHING ELSE, turn on "Backface Culling" (in the Maya camera pane's menu bar under "Shading")
+* BEFORE GOING BACK INTO UNITY FROM MAYA, "Edit > Delete by Type > History" and "Modify > Freeze Transforms"
 
 ### JOURNAL: 
 - read 10PRINT ch. 15
