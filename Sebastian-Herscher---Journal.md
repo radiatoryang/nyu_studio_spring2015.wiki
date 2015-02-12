@@ -33,3 +33,5 @@ This code will create a map of \ and /, randomly generated, infinitely!
 ##_Software Studies vs. Platform Studies_
 
 Software studies focuses on the software behind game development; code architecture, code efficiency, digital space and the like. Platform studies focuses on the hardware behind game development; graphics load, CPU capabilities, etc. Both are relevant to game development, but I'd argue the AAA studios are much more interested in Platform studies than indie studios. In this course, we've been almost exclusively interested in the software side of game dev, and I don't think we'll end up spending much time on hardware. However, Platform Studies is very important for large games, especially those that try to maximize graphics on older platforms (such as Dark Souls 2 on PS3/XBOX360).
+
+> Good reflection. Yes, we won't be spending much time on the platform side of things. We use Unity largely so we can avoid doing that, because it gets into a downright mess. Pre-Unity times were relative dark ages for indies, who couldn't match feature parity with AAA, and OSX and mobile weren't as important as a platform.
