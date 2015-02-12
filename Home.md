@@ -25,18 +25,16 @@ HOMEWORK GOES BELOW HERE OK???
 
 ### DEVELOP: "treasure hunt"
 * make a SIMPLE top-down "2.5D" game where we control a spaceship exploring a landscape
-- give us clues as to where the treasure is; display these clues as UI Text elements on the screen
-- based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen
-- when we are close enough to the treasure, let us press SPACEBAR to activate the treasure and win the game
-- in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
-- in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
-- in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
+* give us clues as to where the treasure is; display these clues as UI Text elements on the screen
+* based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen
+* when we are close enough to the treasure, let us press SPACEBAR to activate the treasure and win the game
+* in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
+* in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
+* in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
             
                  
                
-- Robert Yang (EXAMPLE)
-- web player (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
-- git repo (EXAMPLE) : https://github.com/radiatoryang/unityclass_connect-dots
+- Robert Yang (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html // GITHUB REPO https://github.com/radiatoryang/unityclass_connect-dots
 
        
 ***
