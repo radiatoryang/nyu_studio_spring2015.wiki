@@ -25,6 +25,7 @@ Whereas Software Studies primarily focus on the form, function, and cultural con
 
 I presume that at some point, we students in Game Development, will need to consider Platform concerns when performing intensive memory and graphics tasks, but not for a while. 
 
+> Good reflection, and I think you're right, we won't really be thinking about platform concerns that much. The main divisions are between web vs. desktop vs. mobile, for the different userbases and habits rather than the actual hardware differences.
 
 ##Week 1 Journal
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
