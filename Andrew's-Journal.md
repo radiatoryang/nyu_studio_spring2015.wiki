@@ -18,3 +18,4 @@ The code creates a random pattern of geometric lines across the screen, using a 
 
 I believe that the difference between software studies and platform studies is that software studies has to begin with the understanding of what code is, how it works, what kind of language there are, etc. Whereas platform studies is more focused on the emergent hardware and features that allowed larger and more complicated pieces of software to thrive. I also believe that the two are relevant because we have worked with both in our class- both with the engine of Unity and the scripting of C#. Being able to make a connection between the code we create and the engine we use is knowledge we'll probably use for our game development and designing ideas in the future.
 
+> Good reflection. Keep doing the reading!!!
