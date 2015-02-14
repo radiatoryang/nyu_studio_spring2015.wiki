@@ -1,4 +1,12 @@
-## Week 2 Journal: _10 Print_ Introduction
+## Week 3 Journal: _10 Print_ Ch. 15
+
+read 10PRINT ch. 15
+the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
+is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
+what is the point of the "random sound" section at the end of the chapter?
+
+
+## Week 2 Journal: _10 Print_ Ch. 10 Introduction
 
 The function “10” is used to determine the starting line of the program. It is somewhat arbitrary; changing the number does not change the function of the program, but it does affect the amount of memory used. 10 is the common starting line number increment because it leaves room for additional lines to be inserted. The line number was not necessary, but it became a useful and easy means to refer back to lines when editing. Now we don’t need to use such practices because our means for editing are graphically much more advanced.
 
