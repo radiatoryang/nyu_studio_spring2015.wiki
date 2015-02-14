@@ -1,13 +1,10 @@
 ## Week 3 Journal: _10 Print_ ch. 15
 
-read 10PRINT ch. 15
-the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
-is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
-what is the point of the "random sound" section at the end of the chapter?
+The text argues that an emulator should be seen as an edition of the original system. By nature of hardware and software, an emulator will run differently than the original machine, from the way pixels are displayed on screen to the speed at which functions are processed to many other minute things. Ultimately, emulators are still useful tools because they make it very easy to gain at the very least a quick understanding of the way a function such as 10 PRINT would run on a Commodore 64 without actually having a Commodore 64 immediately at hand.
 
+Aesthetically, the 10 PRINT CHR$(181+(INT(RND(1)+.5)*3)+(INT(RND(1)+.5))); : GOTO 10 variant shown in figure 15.5 does not work nearly as well as the original 10 PRINT function. For one thing, it does not look like a maze, at least not a traditional one; it looks more like a zoomed-out map of a classic dungeon crawler game like Adventure. It is also far less elegant, both in the chunky bit of extra code it requires as well as visually.
 
-The text argues that an emulator should be seen as an edition of the original system. By nature of hardware and software, an emulator will run differently than the original machine, from the way pixels are displayed on screen to the speed to many other minute things. Ultimately, emulators are still useful tools because they make it very easy to gain at the very least a quick understanding of the way a function such as 10 Print would run on a Commodore 64 without actually having a Commodore 64 immediately at hand.
-
+The "random sound" section of the chapter serves to illustrate the complexity of audio elements on the Commodore 64. As the section states,  "This program shows how much easier it is for Commodore 64 BASIC to work on graphic, rather than musical, elements" (29). The six lines of code in this section are far more complex than the original 10 PRINT line, requiring the use of POKE and arrays. Ultimately, the Commodore 64, though equipped to provide audio, primarily functioned through use of graphical, visual elements.
 
 ## Week 2 Journal: _10 Print_ ch. 10
 
