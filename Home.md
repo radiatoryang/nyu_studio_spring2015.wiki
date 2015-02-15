@@ -43,7 +43,7 @@ HOMEWORK GOES BELOW HERE OK???
                
 - Robert Yang (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html // GITHUB REPO https://github.com/radiatoryang/unityclass_connect-dots
 
-- Max Dumas: http://mdumas.io/nyu/adventure | https://github.com/maxdumas/nyu-game-dev-spr-2-16-2015
+- Max Dumas: http://mdumas.io/nyu/treasure | https://github.com/maxdumas/nyu-game-dev-spr-2-16-2015
 
        
 ***
