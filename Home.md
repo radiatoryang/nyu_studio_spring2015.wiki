@@ -45,6 +45,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Max Dumas: http://mdumas.io/nyu/treasure | https://github.com/maxdumas/nyu-game-dev-spr-2-16-2015
 
+- Yanfei Zhang: [Treasure Hunt] (http://yz1345.imnyuad.com/Unity/04_UFO/Builds.html), [Github Repo] (https://github.com/lastie/04_firstMayaProject).
+
        
 ***
 # WEEK 2
