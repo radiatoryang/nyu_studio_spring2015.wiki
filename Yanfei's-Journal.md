@@ -1,6 +1,8 @@
 #### Journal 3: response to _10 Print_ Chapter 15
 Although this chapter admits that a Commodore 64 emulator has limitations in that it doesn’t “capture the material aspects of older computers”, it acknowledges an emulator to be  “an edition of a computer” and can sometimes serve us better than the original machine does. The emulator has software exactly the same as before, but it runs on a new machine, which might obscure the meaning of its software design based on that specific type of hardware. Nevertheless, when you only want to demonstrate or study the software aspect of an older machine, emulators are useful and much more accessible - just download it from the Internet, for free. 
+
 The variation of 10 PRINT in figure 15.5 isn’t as good as the original 10 PRINT because 1) its code is messier; 2) the author states that the difference in wall thickness is confusing and cumbersome; 3) with its pixelated style, it doesn’t look as nice as the original off-diagonal maze-mosaic. 
+
 The last section of the paragraph—random sound—suggests that there are an extra few steps to take if one wants to convert randomized numerical numbers to randomized sound. However, generating randomized graphics is much easier – with simply the command CHR(some numerical value). This is a design-specific aspect of Commodore 64 BASIC, which determines that it works with random graphics with more ease.
 
 #### Journal 2: response to _10 Print_ Introduction
