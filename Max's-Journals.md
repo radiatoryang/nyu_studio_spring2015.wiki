@@ -14,3 +14,11 @@ The 10 PRINT line prints back-slash (`\`) and forward-slash (`/`) randomly, in a
 Software studies focus on the form and nature of the code itself, the processes involved in creating it, and the cultural context of the code. Platform studies is more related to the actual hardware specifics of the application, such as how the computer accomplishes a given task with its physical components. This is highly relevant to game development, as both sides of this are incredibly deep topics, and it is difficult to be a master of both, yet knowing how to write software that fully utilizes and takes advantage of the specific nature of the platforms that you are developing for can be critical in making a given game as fun and performant as possible.
 
 > Good reflection. Also keep in mind that this class won't meaningfully explore the platform-side of game development too much, if you were expecting that. Look more into the CS curriculum, take a Ramsey Nasser or Ivan Safrin class for more in "engineering" than "general development", if that's that you're interested in.
+
+## Week 3
+
+The limitations that the text brings up are issues in difference of hardware difference, and more particularly hardware differences that affect how the user interacts with the system. The two examples the text provides are that first, the Commodore 64 has characters on its keyboard that modern keyboards do not, meaning that creating a system for typing these characters is non-trivial. The other example is that the output on a CRT screen from the 1980s would have been significantly different in character than it would appear today on a modern LCD screen.
+
+The variation in figure 15.5 is considered inferior to the canonical 10 PRINT by the text, as it lacks both its elegant simplicity of code, and its output is irregular and messy looking.
+
+The random sound generator at the end of the chapter exists to illustrate that, as far as the Commodore 64 is concerned, audio and graphics are not two sides of the same coin. Representing audio on the C64 is much more difficult and complex than representing graphics, especially in the case of generating graphics. This is in part because while the C64 has a large catalogue of instantly-usable graphics in the form of PETSCII, it does not have such a thing for audio notes, so they must be constructed manually.
