@@ -22,3 +22,11 @@ The 10 PRINT code generates a random number sequence to depict ╲ or ╱ in a m
 The space in "10 print" is an arbitrary "block" of space that allows programmers to read the code more easily.  It is irrelevant to the computer whether the space exists or not.
 
 > Good reflection... Sadly, we won't be reading much Barthes in this class.
+
+<h2> Week 3 </h2>
+
+Emulators for the commodore 64 are extremely advantageous to have, as they currently cost nothing to download an implement as viable software.  An emulator can run BASIC programs, however there are differences in the physical layout of the keyboard and character functions.  Although it is possible to map out the keys to a modern keyboard, this takes a lot of effort and takes time and effort to figure out.  In addition emulators draw pixels that are crisper than the ones drawn by a physical commodore 64.  
+
+In the figure 15.5, since the lines (top, bottom, left, right) can be printed up against each other, the variation in the thickness of the walls is noticeable.  It is less clean than the other version seen underneath it, and because of the placement of characters in places not adjacent to each other, it looks less elegant.
+
+The random sound section at the end of the chapter is an application of the RND function combined with the POKE function to generate a random selection of tones with, demonstrating how hard it is to change the method of expression on an old machine, implying a new generation of computers would be needed for extensive complicated coding.
