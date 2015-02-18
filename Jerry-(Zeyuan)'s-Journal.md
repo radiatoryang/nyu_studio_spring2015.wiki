@@ -1,6 +1,7 @@
 ##Contents
 - [Week 01](#week-01)
 - [Week 02](#week-02)
+- [Week 03](#week-03)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
@@ -27,5 +28,12 @@ A big surprise for me is the Monetization Designer role. I used to think monetiz
 The major difference between software studies and hardware studies is the level of scope. Software studies focuses on the study of code in general from consideration and reading of code to the culture that code represents. However, the hardware studies more focuses on the hardware level, and tries to understand the platform on which code runs. Both studies are very important game development. Software studies and hardware studies combined together allow game developers to understand what software design pattern is the most efficient way to build games for a specific platform. 
 
 > Good reflection. But remember they called it "platform studies", not "hardware studies." They are still interested in code and the user experience of using a particular device, not just the hardware capabilities.
+
+##Week 03
+
+> read 10PRINT ch. 15
+> the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
+> is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
+> what is the point of the "random sound" section at the end of the chapter? 
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
