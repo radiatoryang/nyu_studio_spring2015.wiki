@@ -35,3 +35,13 @@ This code will create a map of \ and /, randomly generated, infinitely!
 Software studies focuses on the software behind game development; code architecture, code efficiency, digital space and the like. Platform studies focuses on the hardware behind game development; graphics load, CPU capabilities, etc. Both are relevant to game development, but I'd argue the AAA studios are much more interested in Platform studies than indie studios. In this course, we've been almost exclusively interested in the software side of game dev, and I don't think we'll end up spending much time on hardware. However, Platform Studies is very important for large games, especially those that try to maximize graphics on older platforms (such as Dark Souls 2 on PS3/XBOX360).
 
 > Good reflection. Yes, we won't be spending much time on the platform side of things. We use Unity largely so we can avoid doing that, because it gets into a downright mess. Pre-Unity times were relative dark ages for indies, who couldn't match feature parity with AAA, and OSX and mobile weren't as important as a platform.
+
+#**Week 3**
+
+##_The Commodore64_
+
+The text argues that the main issue between the C64 Emulator and the actual C64 is the hardware. For one, the keyboard for the C64 is significantly different from modern keyboards, having many keys not available on current keyboards (and vice versa). Also, the display resolution and style of an old C64 is _drastically_ different from modern display options. Figure 15.5 is both excessive in its code style and ugly in its display. The 10PRINT code and display is much more concise and elegant.
+
+##_Audio_
+
+The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
