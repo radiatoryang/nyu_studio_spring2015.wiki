@@ -45,6 +45,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Max Dumas: http://mdumas.io/nyu/treasure | https://github.com/maxdumas/nyu-game-dev-spr-2-16-2015
 
+- Sebastian Herscher: https://files.nyu.edu/sph313/public/gamedev/homework/Home.html | https://github.com/sebastianherscher/GameDevelopment/tree/master/hw3%20-%20Treasure%20Hunt
+
 - Yanfei Zhang: [Treasure Hunt] (http://yz1345.imnyuad.com/Unity/04_UFO/Builds.html), [Github Repo] (https://github.com/lastie/04_firstMayaProject).
 
 - Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/UFORescue.html // Github Repo: https://github.com/ShaunBandrowski/GameDevClass
