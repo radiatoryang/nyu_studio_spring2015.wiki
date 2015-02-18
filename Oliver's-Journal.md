@@ -4,6 +4,7 @@ The limits on what an emulator can do are usually based on the hardware involved
 The output of 15.5 could, in the context it's presented and observed, be said to be worse than the original. The artfulness aside, it's simply not as elegant a line of code as the original 10PRINT, and the output is awkward and might today be called "glitchy." If the irregular, yet still mazelike pattern of 15.5 is specifically desirable to the programmer however, then sure, it's a lot better.
 
 Random Sound;
+
 **Week 2 Journal**
 
 10 is simply a line number, for the sake of reference and organization. Whereas programming today takes place in text editors where lines are interpreted automatically, entering your own line numbers as part of the code was conventional for the program to organize itself and allow editing. Starting at 10, then 20, 30 and so on allowed one to go back and add lines, while preserving references made to previous lines, rather than having them all be shuffled over if you insert something.
