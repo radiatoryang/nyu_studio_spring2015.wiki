@@ -68,7 +68,7 @@ HOMEWORK GOES BELOW HERE OK???
 - Alice Guzman: [Treasure Hunt] (http://crystalxizzle.itch.io/treasure-hunt?secret=IwCI2JpbAht3Ux27qh27cMPMSLc) - [GitHub] (https://github.com/caitlinguz/Alice-Treasure-Hunt)
        
 - Oliver Garcia-Borg [Gear Quest Type Game] (http://sites.bxmc.poly.edu/~olivergarciaborg/UFOGAME/UFOGAME.html)
-[GitHub0 (https://github.com/oligb/yang3
+[GitHub] (https://github.com/oligb/yang3)
 ***
 # WEEK 2
 ### HOMEWORK: "text adventure"
