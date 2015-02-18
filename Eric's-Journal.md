@@ -13,3 +13,14 @@ The 10Print code randomly generates mazes. 205.5 and the random function work to
 Software studies examines code on a higher level. It looks at the creation of software, and focuses only on the code. Platform studies examines lower level code. It looks at the hardware on which the code will run, and how software interacts with that hardware. As developers, both are important to us. We must both be code literate, and understand how 'expensive' certain code is on our systems.
 
 > Good reflection. Keep doing the reading!!!
+
+Week 3: "10 Print: Rem Variations in Basic"
+
+"10 Print" argues that the Commodore 64 emulators have noticeable shortcomings, when assessed against the orginal device. These shortcomings are, however, not software problems, as modern computers should be capable of the processing of older iterations. The problems are associated with hardware, and are not necessarily problems insofar as they cannot run programs, they are problems of portrayal. The Commodore 64 is not well portrayed by modern computers. The keyboard layout and graphics where different, and the monitors were much, much older, and would portray differently on old TV's than they would on modern LCD's.
+The author argues that the maze developed in figure 15.5 is not a great model because it lacks elegance and simplicity. I would argue the same, and that it is inherently worse than the original 10 Print code because the maze turns out a bit less readable.
+The point of the Random Sounds section was to portray the limitations of the Commodore 64, its limitations and problems. It highlights the shortcomings of the device. Moving from just one line of code to produce a random maze, to six lines is a big jump.
+
+
+
+
+
