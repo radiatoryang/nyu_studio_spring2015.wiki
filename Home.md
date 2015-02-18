@@ -52,6 +52,8 @@ HOMEWORK GOES BELOW HERE OK???
 - Batu Aytemiz: [Treasure Hunt] (http://i6.cims.nyu.edu/~ba921/gd_assignments/treasure_hunt/Builds.html) | [Github] (https://github.com/batu/gd_TreasureHunt)
 
 - Matthew Conto: [Treasure Hunt](http://classes.matthewconto.com/spring-2015/gds/hw03-ufo-treasure-hunt/) | [Github](https://github.com/drfuzzyness/UFO-Treasure-Hunt)
+
+- Jerry (Zeyuan) Hu: [Lost Planet](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW3/Builds.html) | [Github](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW3)
        
 ***
 # WEEK 2
