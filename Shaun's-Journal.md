@@ -1,3 +1,11 @@
+**Week 3 Entry: "15: Rem Variations in Basic"**
+
+The limitations of a Commodore 64 emulator come from the fact that it is not an exact replica of the original. The hardware it is being run on and the software itself are different. One limitation arises with the use of modern LCD/LED displays that we use today. These show a much more exact representation of pixels than the display monitors the Commodore 64 would have used. This can cause some differences in the way that a program might output in an emulator versus the real thing. An emulator can strive for different aspects of the original, but it will always be more of an "edition" or "version" of the original than a copy.
+
+The 10PRINT variant in figure 15.5 seems worse to me mostly for the reasons the chapter itself goes into. The line of code is much longer and more complicated to account for the fact that the four characters used aren't in sequential order. The output itself is also very ugly and not pleasing to look at unlike the original 10PRINT's output. It overcomplicates the code, while at the same time reducing the effectiveness end result.
+
+The "random sound" section of the chapter takes the concept of randomness that the 10PRINT line of code is toying with and applies it to a different type of output. The 10PRINT line of code attempts to program the Commodore 64 to randomly display forward slashes and back slashes in a way that creates a maze like pattern that is random, while at the same time displaying a structure of some sort. All of that is done in one line of code and so it is quite elegant and remarkable. The random sound code that tries to apply this "random, but not random" method to music cannot be done in a single line. In fact it takes six lines to achieve this. The section is trying to show that the Commodore 64 is more suited to graphical outputs than musical ones.
+
 **Week 2 Entry: "10PRINT Introduction"**
 
 The function of the “10” in the code is to create a starting line number for the code in BASIC. It’s used to allow for additional lines of code to be inserted more easily and to also allow easier editing of the code. We don’t do this today because modern programming languages don’t require the use of a starting line number at the front of a line of code.
