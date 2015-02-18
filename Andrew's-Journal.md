@@ -19,3 +19,16 @@ The code creates a random pattern of geometric lines across the screen, using a 
 I believe that the difference between software studies and platform studies is that software studies has to begin with the understanding of what code is, how it works, what kind of language there are, etc. Whereas platform studies is more focused on the emergent hardware and features that allowed larger and more complicated pieces of software to thrive. I also believe that the two are relevant because we have worked with both in our class- both with the engine of Unity and the scripting of C#. Being able to make a connection between the code we create and the engine we use is knowledge we'll probably use for our game development and designing ideas in the future.
 
 > Good reflection. Keep doing the reading!!!
+
+Week 3:
+
+read 10PRINT ch. 15
+the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
+is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
+what is the point of the "random sound" section at the end of the chapter?
+
+There are a few differences between the emulator and the actual computer. One of these is that today's modern keyboards are much different than the Commodore 64 ones. Also, today's screens are much more advanced, creating a different image than the LED display of the Commodore. These differences are more based in hardware, which has changed over the years to fit a larger consumer base. 
+
+While figure 15.5 shows a different type of 10PRINT, I don't think I can classify which is "better" or "worse." While the original 10PRINT is more elegantly designed and easy on the eyes, this 10PRINT provides a layout that feels more like an organic maze, with more freedom as well as many more split paths. I believe that both styles have their merit- the original is something that would look nice as a background to a book cover, while the modified could have its uses in a procedurally developed game.
+
+The "random sounds section is included to provide a different digital example to the maze of 10PRINT. While the Commodore can use that code to create randomly generated tones, the code is less elegant and more complicated. Also, the output isn't very easy to analyze unless you have musical knowledge. Because the digital output comes in a visual pattern, it's easy for anyone to look at and understand.
