@@ -17,6 +17,22 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 
+# WEEK 4
+### JOURNAL: read 10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS
+- what qualities make for a "good" port in game development?
+- describe one change the authors made to port 10PRINT to a different platform, and why they did that
+- what is an esoteric programming language? why do they exist?
+
+### DESIGN: make a Rube Goldberg machine
+- as before, you must upload your Goldberg project folder to GitHub
+- 7 phases / stages
+- camera: can be static or dynamic (parent it to a physics object? a ball? a box on a ramp? a falling box?)
+- include at least 2 physics objects you made from Maya... remember the limitations with mesh colliders
+- include school-appropriate music (no music by OK GO or you get an F)
+- add at least 1 Particle System http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/particle-systems
+
+***
+
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
 # WEEK 3
 ### Maya notes:
