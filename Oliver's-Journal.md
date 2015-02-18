@@ -3,7 +3,7 @@ The limits on what an emulator can do are usually based on the hardware involved
 
 The output of 15.5 could, in the context it's presented and observed, be said to be worse than the original. The artfulness aside, it's simply not as elegant a line of code as the original 10PRINT, and the output is awkward and might today be called "glitchy." If the irregular, yet still mazelike pattern of 15.5 is specifically desirable to the programmer however, then sure, it's a lot better.
 
-Random Sound;
+The random sound generation discussed at the end of the chapter uses the same pseudorandomness to determine which of two tones to play, then repeats, as 10Print does. There is a need to build an array for the sound chip to deal with, since the tones can't be as easily accessed as the graphical characters. 
 
 **Week 2 Journal**
 
