@@ -64,6 +64,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Andrew Cualing: [UFOCatcher] (http://twillsky.itch.io/ufocatcher) |
 [GitHub] (https://github.com/cualiand/UFOTreasure)
+
+- Alice Guzman: [Treasure Hunt] (http://crystalxizzle.itch.io/treasure-hunt?secret=IwCI2JpbAht3Ux27qh27cMPMSLc) - [GitHub]
        
 ***
 # WEEK 2
