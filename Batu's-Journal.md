@@ -1,4 +1,11 @@
-## # Week 2
+## Week 3
+Emulators act as an additional layer on the used hardware. Even though they provide a qucik and dirty way to test varied hardware settings on any setup there are some obvious limitations. Even though the emulator will try to act like the desired machine the hardware it runs on can be the bottleneck and affect them.
+
+15.5 In my mind is inferior to the original 10print maze builder. The main reason for that is the fact that the code (10 PRINT CHR$(181+(INT(RND(1)+.5)*3)+(INT(RND(1)+.5))); : GOTO 10)  lacks the grace the main 10print code has. As also being stated in the text itself, I think  having corridors and walls of different width creates a visually inferior and less clean maze.
+
+The last part about the random sounds shows how much easier it is for Commodore 64 BASIC to work on graphic, rather than musical, elements.
+
+## Week 2
 The 10 is there to represent the line number. Back in the day while writing code you would give numbers to your own lines. The reason these numbers start from ten and increment in tens as well is because it allows adding more code between the lines later down the pipeline. We do not use similar code practices as most languages are designed to streamline the experience and allow for easier workflows.
 The code prints a randomized combination of forward slash and backward slash (/ and \) which visually creates a maze like looking image.The random function returns a value between 0 and 1 which will be rounded up or down. The rounded number will be determine whether 205.5 resolves into the character value for backslash or forward slash.
 
@@ -6,7 +13,7 @@ Platform studies are more related to the specific hardware whereas software stud
 
 > Good reflection. Current-gen consoles almost have rough parity with PCs, so there's much less work to optimize, vs. last gen consoles were like PCs from 2004. Deep technical optimization is probably more of a "mobile" platform concern, mostly in iOS. (People often give up on Android because there are 1000 different Android phones, widespread fragmentation, impossible to account for)
 
-## # Week 01
+## Week 01
 
 I had no idea that jobs such as Release Engineer or Monetization Designer existed. With the recent controversies in the past years I definitely was thinking that huge legal components had to be involved in bigger gaming components. The creative director seems like the captain of the ship, guiding the direction of the game. It would probably be a great profession to have but I assume it also comes with a huge amount of stress. The worst job would definitely be the release engineer; the guy who everyone hates and just keeps pushing you to ACTUALLY do your job.
 
