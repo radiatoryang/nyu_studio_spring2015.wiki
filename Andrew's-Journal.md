@@ -20,12 +20,8 @@ I believe that the difference between software studies and platform studies is t
 
 > Good reflection. Keep doing the reading!!!
 
-Week 3:
 
-read 10PRINT ch. 15
-the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
-is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
-what is the point of the "random sound" section at the end of the chapter?
+Week 3:
 
 There are a few differences between the emulator and the actual computer. One of these is that today's modern keyboards are much different than the Commodore 64 ones. Also, today's screens are much more advanced, creating a different image than the LED display of the Commodore. These differences are more based in hardware, which has changed over the years to fit a larger consumer base. 
 
