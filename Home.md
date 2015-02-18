@@ -50,6 +50,8 @@ HOMEWORK GOES BELOW HERE OK???
 - Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/UFORescue.html // Github Repo: https://github.com/ShaunBandrowski/GameDevClass
 
 - Batu Aytemiz: [Treasure Hunt] (http://i6.cims.nyu.edu/~ba921/gd_assignments/treasure_hunt/Builds.html) | [Github] (https://github.com/batu/gd_TreasureHunt)
+
+- Matthew Conto: [Treasure Hunt](http://classes.matthewconto.com/spring-2015/gds/hw03-ufo-treasure-hunt/) | [Github](https://github.com/drfuzzyness/UFO-Treasure-Hunt)
        
 ***
 # WEEK 2
