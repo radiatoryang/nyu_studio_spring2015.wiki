@@ -1,4 +1,10 @@
-**Week 1 Journal**
+**Week 3 Journal**
+The limits on what an emulator can do are usually based on the hardware involved, since we have the technology and processing power to simulate every aspect of the low-level stuff that made the Commodore 64 what it was. Horrible screen glitches and general graphical weirdness in trying to emulate N64 and Playstation games come to mind, like Link's horse in the Ocarina of Time opening replaced with a stuttering black rectangle, with Link poking out of it. The software of the consoles can be emulated accurately but new problems arise when it's trying to run on differently optimized modern hardware, specifically GPUs and deal with vague graphics plugins. It's true that's a software matter, but not of the simulation of the original consoles, I'd suspect. The same goes for the C64, where limits in faithful reproduction arise thanks to our crisper displays, in addition to the need to remap one's keyboard.
+
+The output of 15.5 could, in the context it's presented and observed, be said to be worse than the original. The artfulness aside, it's simply not as elegant a line of code as the original 10PRINT, and the output is awkward and might today be called "glitchy." If the irregular, yet still mazelike pattern of 15.5 is specifically desirable to the programmer however, then sure, it's a lot better.
+
+Random Sound;
+**Week 2 Journal**
 
 10 is simply a line number, for the sake of reference and organization. Whereas programming today takes place in text editors where lines are interpreted automatically, entering your own line numbers as part of the code was conventional for the program to organize itself and allow editing. Starting at 10, then 20, 30 and so on allowed one to go back and add lines, while preserving references made to previous lines, rather than having them all be shuffled over if you insert something.
 
