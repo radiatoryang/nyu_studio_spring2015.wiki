@@ -62,7 +62,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - João Silveira: [PIZZA HUNT(TM)](http://dreadmorrison.itch.io/pizza-hunt) | [Github](https://github.com/dreadmorrison/spaceships)
 
-Andrew Cualing: [UFOCatcher] (http://twillsky.itch.io/ufocatcher) |
+- Andrew Cualing: [UFOCatcher] (http://twillsky.itch.io/ufocatcher) |
 [GitHub] (https://github.com/cualiand/UFOTreasure)
        
 ***
