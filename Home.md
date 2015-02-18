@@ -47,6 +47,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Yanfei Zhang: [Treasure Hunt] (http://yz1345.imnyuad.com/Unity/04_UFO/Builds.html), [Github Repo] (https://github.com/lastie/04_firstMayaProject).
 
+- Shaun Bandrowski: https://dl.dropboxusercontent.com/u/42321394/UFORescue.html // Github Repo: https://github.com/ShaunBandrowski/GameDevClass
        
 ***
 # WEEK 2
