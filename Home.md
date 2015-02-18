@@ -60,6 +60,8 @@ HOMEWORK GOES BELOW HERE OK???
 - Eric Leung: [WHOOSH]
 (http://gamejolt.com/games/strategy-sim/tardis-flight-simulator/49932/) | [Github] (https://github.com/esl0820/UFO-Game)
 
+- João Silveira: [PIZZA HUNT(TM)](http://dreadmorrison.itch.io/pizza-hunt) | [Github](https://github.com/dreadmorrison/spaceships)
+
 Andrew Cualing: [UFOCatcher] (http://twillsky.itch.io/ufocatcher) |
 [GitHub] (https://github.com/cualiand/UFOTreasure)
        
