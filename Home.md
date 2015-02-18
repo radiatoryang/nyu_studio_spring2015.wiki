@@ -54,6 +54,9 @@ HOMEWORK GOES BELOW HERE OK???
 - Matthew Conto: [Treasure Hunt](http://classes.matthewconto.com/spring-2015/gds/hw03-ufo-treasure-hunt/) | [Github](https://github.com/drfuzzyness/UFO-Treasure-Hunt)
 
 - Jerry (Zeyuan) Hu: [Lost Planet](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW3/Builds.html) | [Github](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW3)
+
+- Eric Leung: [WHOOSH]
+(http://gamejolt.com/games/strategy-sim/tardis-flight-simulator/49932/) | [Github] (https://github.com/esl0820/UFO-Game)
        
 ***
 # WEEK 2
