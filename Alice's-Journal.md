@@ -1,18 +1,11 @@
 ## Week 4 Journal: _10 Print_ ch. 25
 
-what qualities make for a "good" port in game development?
-describe one change the authors made to port 10PRINT to a different platform, and why they did that
-what is an esoteric programming language? why do they exist?
-
 The difficulty in porting a program like 10 PRINT mainly depends on the way that different hardware systems graphically depict text and what characters they are capable of displaying. Even systems that are very similar to the Commodore 64 do not have the same ╲ and ╱ characters, so \ and / must substitute. Even though they seem visually similar, the output of the characters \ and / lacks the effect of the characters used in 10 PRINT. In game development, the same concept is also true. It is crucial that ports are similar in function and effect, even in situations involving different hardware.
 
 One version of a Perl port of 10 PRINT uses the Unicode characters 9585 and 9586, which are closer to 10 PRINT's diagonal lines. While this change eliminates most of the problems with spacing that arise when using \ and /, it is a more complex and less elegant line of code, as Perl must be instructed to use its special Unicode characters. Additionally, the maze it creates is similar to 10 PRINT, but it also looks very obviously and distinctly different from it.
 
-Esoteric programming languages exist to demonstrate the versatility and artful qualities of programming. The languages discussed in this chapter use visuals to 
-
-
-
-
+Esoteric programming languages exist to demonstrate the versatility and aesthetics of programming, they "test
+the limits of programming language design and comment on programming languages themselves" (58). Some of the languages discussed in this chapter use graphic visuals to expand upon the way programs function. They are interesting and useful ways to examine the function of programming and how it works. For our purposes in exploring 10 PRINT as well as game development, examining and understanding better the function of the programs we use is an important part of using them to make use of them as fully as possible.
 
 ## Week 3 Journal: _10 Print_ ch. 15
 
