@@ -1,4 +1,4 @@
-## Week 3 Journal: _10 Print_ ch. 25
+## Week 4 Journal: _10 Print_ ch. 25
 
 what qualities make for a "good" port in game development?
 describe one change the authors made to port 10PRINT to a different platform, and why they did that
