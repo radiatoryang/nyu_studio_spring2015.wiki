@@ -1,3 +1,9 @@
+## Week 3 Journal: _10 Print_ ch. 25
+
+what qualities make for a "good" port in game development?
+describe one change the authors made to port 10PRINT to a different platform, and why they did that
+what is an esoteric programming language? why do they exist?
+
 ## Week 3 Journal: _10 Print_ ch. 15
 
 The text argues that an emulator should be seen as an edition of the original system. By nature of hardware and software, an emulator will run differently than the original machine, from the way pixels are displayed on screen to the speed at which functions are processed to many other minute things. Ultimately, emulators are still useful tools because they make it very easy to gain at the very least a quick understanding of the way a function such as 10 PRINT would run on a Commodore 64 without actually having a Commodore 64 immediately at hand.
