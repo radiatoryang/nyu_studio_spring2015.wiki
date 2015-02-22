@@ -85,6 +85,8 @@ HOMEWORK GOES BELOW HERE OK???
        
 - Oliver Garcia-Borg [Gear Quest] (http://sites.bxmc.poly.edu/~olivergarciaborg/UFOGAME/UFOGAME.html) |
 [GitHub] (https://github.com/oligb/yang3)
+
+- Pearson Yam [UFO] (http://pearthefruit.itch.io/ufo) | {github] (https://github.com/pearthefruit/Two-Cubes)
 ***
 # WEEK 2
 ### HOMEWORK: "text adventure"
