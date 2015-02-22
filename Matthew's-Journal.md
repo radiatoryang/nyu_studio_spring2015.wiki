@@ -2,6 +2,43 @@
 - [Week 1 - 2/02](#week-1-journal)
 - [Week 2 - 2/09](#week-2-journal---10print---ch10)
 - [Week 3 - 2/16](#week-3-journal---10print---ch15)
+- [Week 4 - 2/23](#week-5-journal---10print---ch25)
+
+## Week 4 Journal - 10PRINT - ch25
+> - what qualities make for a "good" port in game development?
+> - describe one change the authors made to port 10PRINT to a different platform, and why they did that
+> - what is an esoteric programming language? why do they exist?
+
+[![Vimeo - Jed’s Other Poem (Beautiful Ground)](https://i.vimeocdn.com/video/62464470.jpg?mw=960&mh=480)
+*Vimeo - Jed’s Other Poem (Beautiful Ground)*](https://vimeo.com/4707422)
+*A music video written in Applesoft BASIC for the Apple IIe*
+
+### A Good Port
+In porting or translating any piece, 10PRINT and Eliot Weinberger (in *Nineteen Ways of Looking at Wang Wei*) argue that the translator’s opinions are reflected onto the completed port. 10PRINT focuses not only on the final output of the various ports in their character rendering, but the appearance of the code required to generate such outputs.
+
+In game development, I would argue that a successful port captures most important aspects - whatever they might be - of the original first, before adapting features of the original to platform specific standards. Certain problems like aesthetics of the original vs capabilities of the new platform or platform interface standards (control schemes, appearance of game interfaces) for instance need to be weighted. Sometimes, making a successful port, as in the case of the recent *Grim Fandango Remastered* (2015) involves porting the actual bugs and glitches of the original to modern platforms. Other times, it involves updating certain aspects of the aesthetics like in the *Halo: Combat Evolved Anniversary* (2011) where while the shaders, textures, and post processing effects are updated to match the expectations of an Xbox 360 game, the original graphics are still accessible as an optional mode.
+
+### *ch-ch-ch-ch-chaaanges*
+I’ve seen some diagrams explaining turing machines featuring the infinite tape and the ticker wheel which make a certain level of sense to me, but **PATH** looks almost horrifying. Because generating pseudorandom numbers is typically handled by a special function, it would seem as though though the 10PRINT authors had to create their own pseudorandom function - I’m guessing in the bottom third of the program - in addition to generating the characters - likely in the middle third.
+
+Though the output to the screen would likely be the same, the code itself *almost* recreates the visual complexity of the 10PRINT maze.
+
+### Esoteric Languages
+Esoteric Languages aren’t *really* meant to be used extensively, but rather as pieces of art in themselves and in their compilers. Certainly there are some esoteric languages *presumably* meant as jokes like [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck) or [dogescript](https://dogescript.com/) where the goal of the language is to be completly illegible or humorous. However PATH seems almost like an ‘aesthetic’ language where the typography from the code could seem almost artistic in its irregularity. I wouldn’t want to code anything significant in it
+
+*here’s some dogescript*
+
+```dogescript
+shh this is dogescript
+
+such goToTheMoon much doge
+  very moon is false
+  rly doge is 'a doge'
+    moon is true
+  wow
+wow moon
+plz goToTheMoon with 'a doge'
+```
 
 ## Week 3 Journal - 10PRINT - ch15
 > - the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
