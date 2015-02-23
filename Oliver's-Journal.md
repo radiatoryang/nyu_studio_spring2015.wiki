@@ -1,6 +1,5 @@
 **Week 4 Journal**
 
-
 Ports are about comprehensive representation of a game on another platform. Ports can be time consuming and difficult to implement for some devs, as evidenced by the frequent rage of the pcgamingmasterrace folks at shoddy ports of console games. While the graphical and gameplay elements might be intact, considerations must be made for the kinds of input and hardware available on the platform, and at the very least making your menus reflect an ability to change settings relevant to the standards of the platform. This means rebindable keys, fov sliders and the like, and an understanding that a high end pc can run it better than the console, allowing for higher fidelity graphics and resolution.
 
 On the Apple II, the authors had to generate random numbers differently, to achieve a value of either 47 or 92, to access the different table values of the slashes. So they chose to randomize between 1 or 0, then multiply it by 45 and add 47, rather than simply rounding and adding to get at two adjacent numbers. 
@@ -9,6 +8,7 @@ Some people just want to watch their computers burn. Esoteric languages are prob
 
 
 **Week 3 Journal**
+
 The limits on what an emulator can do are usually based on the hardware involved, since we have the technology and processing power to simulate every aspect of the low-level stuff that made the Commodore 64 what it was. Horrible screen glitches and general graphical weirdness in trying to emulate N64 and Playstation games come to mind, like Link's horse in the Ocarina of Time opening replaced with a stuttering black rectangle, with Link poking out of it. The software of the consoles can be emulated accurately but new problems arise when it's trying to run on differently optimized modern hardware, specifically GPUs and deal with vague graphics plugins. It's true that's a software matter, but not of the simulation of the original consoles, I'd suspect. The same goes for the C64, where limits in faithful reproduction arise thanks to our crisper displays, in addition to the need to remap one's keyboard.
 
 The output of 15.5 could, in the context it's presented and observed, be said to be worse than the original. The artfulness aside, it's simply not as elegant a line of code as the original 10PRINT, and the output is awkward and might today be called "glitchy." If the irregular, yet still mazelike pattern of 15.5 is specifically desirable to the programmer however, then sure, it's a lot better.
