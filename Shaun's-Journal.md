@@ -1,3 +1,9 @@
+**Week 4 Entry: "25: Rem Ports To Other Platforms"**
+
+what qualities make for a "good" port in game development?
+Describe one change the authors made to port 10PRINT to a different platform, and why they did that.
+what is an esoteric programming language? why do they exist?
+
 **Week 3 Entry: "15: Rem Variations in Basic"**
 
 The limitations of a Commodore 64 emulator come from the fact that it is not an exact replica of the original. The hardware it is being run on and the software itself are different. One limitation arises with the use of modern LCD/LED displays that we use today. These show a much more exact representation of pixels than the display monitors the Commodore 64 would have used. This can cause some differences in the way that a program might output in an emulator versus the real thing. An emulator can strive for different aspects of the original, but it will always be more of an "edition" or "version" of the original than a copy.
