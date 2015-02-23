@@ -1,3 +1,8 @@
+## Week 4
+The text compares porting a piece of code to translating a poem. It is very important to decide which aspects of the original piece of code the “porter / translator” decides to preserve as retaining all the  aspects might not always be an available option due to hardware and software limitations. A good port in game development aspect would be one that tries to make use of what is available in the newer systems to recreate the experience as a whole. This does not mean everything should be kept identical, as seen in the examples given in the text, in order to keep a similar maze the authors of 10print use different characters to create 10print in Apple II. The reason behind changing the ascii characters is that it had a different mapping for characters. The result of this is a maze that looks different and a line of code that is less elegant than the original.
+
+Esoteric programming languages plainly exist to display the visual appeal of code and sometimes to push the limits of what you can do with coding.
+
 ## Week 3
 Emulators act as an additional layer on the used hardware. Even though they provide a qucik and dirty way to test varied hardware settings on any setup there are some obvious limitations. Even though the emulator will try to act like the desired machine the hardware it runs on can be the bottleneck and affect them.
 
