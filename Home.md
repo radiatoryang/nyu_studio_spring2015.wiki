@@ -56,6 +56,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Matthew Conto: [Rude Goldberg Machine](http://classes.matthewconto.com/spring-2015/gds/hw04-rube-goldberg-machine/) | [GitHub](https://github.com/drfuzzyness/Rude-Goldberg-Machine)
 
+- Max Dumas: http://mdumas.io/nyu/goldberg | https://github.com/maxdumas/nyu-game-dev-spr-2-23-2015
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
