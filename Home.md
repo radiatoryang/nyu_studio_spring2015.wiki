@@ -46,7 +46,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - João Silveira: [Mallet Time] (http://dreadmorrison.itch.io/mallet-time) | [GitHub] (https://github.com/dreadmorrison/rube/commit/a23f329ae2941ad5a7b526cf20268abde82a0f66)
 
-- Eric Leung: [Deadly Neurotoxin] (http://gamejolt.com/games/other/rubes-goldberg-machine/50917/)
+- Eric Leung: [Deadly Neurotoxin] (http://gamejolt.com/games/other/rubes-goldberg-machine/50917/) | [the Hub that is Git] https://github.com/esl0820/Deadly-Neurotoxin
 
 - Alice Guzman: [Rube Goldberg Machine] (http://crystalxizzle.itch.io/rube-goldberg-machine) | [GitHub] (https://github.com/caitlinguz/Alice-Rube-Goldberg)
 
