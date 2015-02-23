@@ -59,7 +59,9 @@ The developer also shouldn't force the exact control system of the original game
 
 
 
-##_Atari II_
+##_Apple II_
+
+For porting to the Apple II, the developers had to change their code to deal with different values for forward and backward slashes (47 and 92, as compared to the 205/206 previously). Otherwise, the randomly generated map would not look normal at all on the Apple II.
 
 ##_Esoteric Languages_
 
