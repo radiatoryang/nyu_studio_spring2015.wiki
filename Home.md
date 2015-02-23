@@ -42,6 +42,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Jerry(Zeyuan) Hu: [Rube Goldberg](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW4/Builds.html) [GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW4)
 
+- Sebastian Herscher: [Rube Goldberg] (https://files.nyu.edu/sph313/public/gamedev/homework/SaxMan.html) | [GitHub] (https://github.com/sebastianherscher/GameDevelopment)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
