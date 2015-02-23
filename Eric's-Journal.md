@@ -20,7 +20,7 @@ Week 3: "10 Print: Rem Variations in Basic"
 The author argues that the maze developed in figure 15.5 is not a great model because it lacks elegance and simplicity. I would argue the same, and that it is inherently worse than the original 10 Print code because the maze turns out a bit less readable.
 The point of the Random Sounds section was to portray the limitations of the Commodore 64, its limitations and problems. It highlights the shortcomings of the device. Moving from just one line of code to produce a random maze, to six lines is a big jump.
 
-
+> Good reflection. I wish you expanded a bit more on what the shortcomings of working with audio were, to be a bit more specific in referencing the text.
 
 
 
