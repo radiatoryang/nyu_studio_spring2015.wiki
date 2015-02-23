@@ -1,3 +1,10 @@
+### Journal 4: response to _10 Print_ Chapter 25
+Porting is translation in the language of machines. Good port should have the same quality as good translation – “is independent on the dissolution of the translator’s ego: an absolute humility toward the text”. In other words, a good port is one that keeps the gameplay, the interface and the aesthetics as identical as the original. Although, sometimes programmers do choose to alter things based on the platform in the hope of improving the program, which can have disputable effects. I think that people tend to change things more when they are porting applications than when they are porting games. 
+
+When the authors port 10 PRINT to Apple Basic, they had to use forward and backward slash instead of the diagonal lines, simply because Apple II does not have those symbols. This drawback drastically lowers the visual effect of a maze because the lines on Apple II have awkward spaces between them.
+
+An esoteric programming language is one that aims at uttermost minimalistic representation of code, but not necessarily readable. Some esoteric languages use 2-dimensional chart-like code as opposed to lines of code. Their purposes are to “confuse and amuse”, and to prove that programming language is essentially a kind of text.
+
 #### Journal 3: response to _10 Print_ Chapter 15
 Although this chapter admits that a Commodore 64 emulator has limitations in that it doesn’t “capture the material aspects of older computers”, it acknowledges an emulator to be  “an edition of a computer” and can sometimes serve us better than the original machine does. The emulator has software exactly the same as before, but it runs on a new machine, which might obscure the meaning of its software design based on that specific type of hardware. Nevertheless, when you only want to demonstrate or study the software aspect of an older machine, emulators are useful and much more accessible - just download it from the Internet, for free. 
 
