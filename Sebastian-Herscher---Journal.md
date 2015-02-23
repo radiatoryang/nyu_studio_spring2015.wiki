@@ -47,3 +47,20 @@ The text argues that the main issue between the C64 Emulator and the actual C64 
 The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
 
 > Good reflection on emulator vs. hardware, and audio vs. graphics. I wish you went into a bit more detail with discussing the elegance or lack of elegance in figure 15.5.
+
+
+#**Week 4**
+
+##_Ports_
+
+I believe a strong port requires a solid transfer of the control system of the game. If in creating a port, a developer eschews the complexity or feel of the control system of the game, the user experience will suffer much more than if the developer reduced another quality, such as graphics. If you've played any of th Assassin's Creed iPhone games, you've experienced the horror of taking a complex combat system and dumbing it down to one or two button presses. 
+
+The developer also shouldn't force the exact control system of the original game onto the new port; this can also hamper the users enjoyment of the game. When Dark Souls was ported to PC, the keyboard control system was so horrid, the game was virtually unplayable without a PS3 or Xbox360 controller. Lots of users complained about this, and many were unable to play the game because of it.
+
+
+
+##_Atari II_
+
+##_Esoteric Languages
+
+Esoteric languages are coding languages which do not put code development first. Instead, they aim to make some commentary on or example of code, be it about the visual display of the code or the code style itself. Because of this, esoteric languages are commonly very difficult to program in, and aren't used in mainstream production.
