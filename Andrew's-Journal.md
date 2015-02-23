@@ -29,9 +29,7 @@ While figure 15.5 shows a different type of 10PRINT, I don't think I can classif
 
 The "random sounds section is included to provide a different digital example to the maze of 10PRINT. While the Commodore can use that code to create randomly generated tones, the code is less elegant and more complicated. Also, the output isn't very easy to analyze unless you have musical knowledge. Because the digital output comes in a visual pattern, it's easy for anyone to look at and understand.
 
-what qualities make for a "good" port in game development?
-describe one change the authors made to port 10PRINT to a different platform, and why they did that
-what is an esoteric programming language? why do they exist?
+Week 4:
 
 I believe a good port must retain the framework of the original, while keeping it accessible to the user. The framework includes the designed elements of the game, such as balancing tweaks and core design. The goal is to keep it faithful to the original, while moderating changes outside of the scope of the original, improvements or not. And of course, designing the user experience (whether basing it off the original or from the ground up) is a key point as well.
 
