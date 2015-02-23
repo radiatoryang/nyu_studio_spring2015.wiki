@@ -50,7 +50,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Alice Guzman: [Rube Goldberg Machine] (http://crystalxizzle.itch.io/rube-goldberg-machine) | [GitHub] (https://github.com/caitlinguz/Alice-Rube-Goldberg)
 
--Yanfei Zhang: [Rube Goldberg Machine] (http://yz1345.imnyuad.com/Unity/05_physics/Build.html) | [GitHub] (https://github.com/lastie/05_physics)
+- Yanfei Zhang: [Rube Goldberg Machine] (http://yz1345.imnyuad.com/Unity/05_physics/Build.html) | [GitHub] (https://github.com/lastie/05_physics)
 
 ***
 
