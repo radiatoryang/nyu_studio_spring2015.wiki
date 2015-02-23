@@ -5,6 +5,8 @@ The output of 15.5 could, in the context it's presented and observed, be said to
 
 The random sound generation discussed at the end of the chapter uses the same pseudorandomness to determine which of two tones to play, then repeats, as 10Print does. There is a need to build an array for the sound chip to deal with, since the tones can't be as easily accessed as the graphical characters. 
 
+> Good reflection on random sounds, as well as the aesthetic idea of "glitchiness"
+
 **Week 2 Journal**
 
 10 is simply a line number, for the sake of reference and organization. Whereas programming today takes place in text editors where lines are interpreted automatically, entering your own line numbers as part of the code was conventional for the program to organize itself and allow editing. Starting at 10, then 20, 30 and so on allowed one to go back and add lines, while preserving references made to previous lines, rather than having them all be shuffled over if you insert something.
