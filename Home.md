@@ -46,6 +46,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - João Silveira: [Mallet Time] (http://dreadmorrison.itch.io/mallet-time) | [GitHub] (https://github.com/dreadmorrison/rube/commit/a23f329ae2941ad5a7b526cf20268abde82a0f66)
 
+- Eric Leung: [Deadly Neurotoxin] (http://gamejolt.com/games/other/rubes-goldberg-machine/50917/)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
