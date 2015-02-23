@@ -28,3 +28,13 @@ There are a few differences between the emulator and the actual computer. One of
 While figure 15.5 shows a different type of 10PRINT, I don't think I can classify which is "better" or "worse." While the original 10PRINT is more elegantly designed and easy on the eyes, this 10PRINT provides a layout that feels more like an organic maze, with more freedom as well as many more split paths. I believe that both styles have their merit- the original is something that would look nice as a background to a book cover, while the modified could have its uses in a procedurally developed game.
 
 The "random sounds section is included to provide a different digital example to the maze of 10PRINT. While the Commodore can use that code to create randomly generated tones, the code is less elegant and more complicated. Also, the output isn't very easy to analyze unless you have musical knowledge. Because the digital output comes in a visual pattern, it's easy for anyone to look at and understand.
+
+what qualities make for a "good" port in game development?
+describe one change the authors made to port 10PRINT to a different platform, and why they did that
+what is an esoteric programming language? why do they exist?
+
+I believe a good port must retain the framework of the original, while keeping it accessible to the user. The framework includes the designed elements of the game, such as balancing tweaks and core design. The goal is to keep it faithful to the original, while moderating changes outside of the scope of the original, improvements or not. And of course, designing the user experience (whether basing it off the original or from the ground up) is a key point as well.
+
+For the Apple II, the coding for the two characters is different, with forwardslash numbered as 47, and backslash as 92. As such, the code is modified a bit to tweak the random amount into those characters rather than 205 or 206.
+
+Esoteric programming languages are languages which are coded differently to make coding in them either difficult or as a commentary to the idea of coding language. Most of the time, these languages eschew clarity and efficiency, requiring the user to create very weird code to do simple tasks. People create them for experimentation or for fun, but also (as mentioned) a commentary on the idea of "minimalism."
