@@ -52,7 +52,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Yanfei Zhang: [Rube Goldberg Machine] (http://yz1345.imnyuad.com/Unity/05_physics/Build.html) | [GitHub] (https://github.com/lastie/05_physics)
 
-- Oliver [Rude Goldberg] (http://sites.bxmc.poly.edu/~olivergarciaborg/lewdgoldberg/RudeGoldberg.html)
+- Oliver [Rude Goldberg] (http://sites.bxmc.poly.edu/~olivergarciaborg/lewdgoldberg/RudeGoldberg.html) | [GitHub] (https://github.com/oligb/RubeGoldberg/tree/master/Yang4)
 
 - Matthew Conto: [Rude Goldberg Machine](http://classes.matthewconto.com/spring-2015/gds/hw04-rube-goldberg-machine/) | [GitHub](https://github.com/drfuzzyness/Rude-Goldberg-Machine)
 
