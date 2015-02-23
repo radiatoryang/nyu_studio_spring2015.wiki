@@ -31,6 +31,8 @@ HOMEWORK GOES BELOW HERE OK???
 - include school-appropriate music (no music by OK GO or you get an F)
 - add at least 1 Particle System http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/particle-systems
 
+- Shaun Bandrowski: [Rube Goldberg Machine](https://dl.dropboxusercontent.com/u/42321394/RubeGoldberg.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek4)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
