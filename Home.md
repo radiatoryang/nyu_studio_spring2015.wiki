@@ -40,6 +40,8 @@ HOMEWORK GOES BELOW HERE OK???
 - Andrew Cualing: [Rube Goldberg](http://twillsky.itch.io/rube-goldberg)
 [GitHub](https://github.com/cualiand/RubeGoldberg)
 
+- Jerry(Zeyuan) Hu: [Rube Goldberg](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW4/Builds.html) [GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW4)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
