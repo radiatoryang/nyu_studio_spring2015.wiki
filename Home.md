@@ -52,7 +52,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Yanfei Zhang: [Rube Goldberg Machine] (http://yz1345.imnyuad.com/Unity/05_physics/Build.html) | [GitHub] (https://github.com/lastie/05_physics)
 
-Oliver http://sites.bxmc.poly.edu/~olivergarciaborg/lewdgoldberg/RudeGoldberg.html
+- Oliver [Rude Goldberg] (http://sites.bxmc.poly.edu/~olivergarciaborg/lewdgoldberg/RudeGoldberg.html)
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
