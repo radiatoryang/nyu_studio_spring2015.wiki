@@ -30,3 +30,5 @@ Emulators for the commodore 64 are extremely advantageous to have, as they curre
 In the figure 15.5, since the lines (top, bottom, left, right) can be printed up against each other, the variation in the thickness of the walls is noticeable.  It is less clean than the other version seen underneath it, and because of the placement of characters in places not adjacent to each other, it looks less elegant.
 
 The random sound section at the end of the chapter is an application of the RND function combined with the POKE function to generate a random selection of tones with, demonstrating how hard it is to change the method of expression on an old machine, implying a new generation of computers would be needed for extensive complicated coding.
+
+> Good reflection. Some people might disagree with you about the "crispness" of the original C64 vs. C64 emulators. Also note that the authors discuss the elegance on figure 15.5 in terms of the code, and less on the elegance of the image... and I think your reading of the random sound section is a bit off. It is about how working with audio in a textual code form is difficult, less about the age of a machine.
