@@ -5,6 +5,8 @@ Emulators act as an additional layer on the used hardware. Even though they prov
 
 The last part about the random sounds shows how much easier it is for Commodore 64 BASIC to work on graphic, rather than musical, elements.
 
+> good response, though I wish you expanded a bit more on what makes it harder to work on audio elements vs. graphics elements
+
 ## Week 2
 The 10 is there to represent the line number. Back in the day while writing code you would give numbers to your own lines. The reason these numbers start from ten and increment in tens as well is because it allows adding more code between the lines later down the pipeline. We do not use similar code practices as most languages are designed to streamline the experience and allow for easier workflows.
 The code prints a randomized combination of forward slash and backward slash (/ and \) which visually creates a maze like looking image.The random function returns a value between 0 and 1 which will be rounded up or down. The rounded number will be determine whether 205.5 resolves into the character value for backslash or forward slash.
