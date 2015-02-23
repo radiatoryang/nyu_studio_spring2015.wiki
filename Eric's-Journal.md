@@ -22,5 +22,9 @@ The point of the Random Sounds section was to portray the limitations of the Com
 
 > Good reflection. I wish you expanded a bit more on what the shortcomings of working with audio were, to be a bit more specific in referencing the text.
 
+Week 4: "REM Ports to Other Platforms"
 
+In my own experience, I've mostly played console to computer ports. The main thing that made those games good in their port counterparts was how closely the computer game was able to replicated the original console game. Crucial in this simulation is a similar interface.
+In Perl and Javascript, the 205.5 is replaced with the actual characters "/" and "\". Though, the newer languages, since they use "\n" to tell the computer to print on a new line, the character "\" must be input as "\\". Unlike on the Commodore BASIC, characters are not accessible through number values, because the computer can read the character as itself. As such, the languages must simply remember the two characters which randomly print, in the case of 10 print. 
+Esoteric programming languages help us critically think about code in of itself. It removes the inherent efficiency we use code for, and instead makes us think about the code itself--sort of like meta-code.
 
