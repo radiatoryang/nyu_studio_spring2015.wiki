@@ -15,6 +15,8 @@ Aesthetically, the 10 PRINT CHR$(181+(INT(RND(1)+.5)*3)+(INT(RND(1)+.5))); : GOT
 
 The "random sound" section of the chapter serves to illustrate the complexity of audio elements on the Commodore 64. As the section states,  "This program shows how much easier it is for Commodore 64 BASIC to work on graphic, rather than musical, elements" (29). The six lines of code in this section are far more complex than the original 10 PRINT line, requiring the use of POKE and arrays. Ultimately, the Commodore 64, though equipped to provide audio, primarily functioned through use of graphical, visual elements.
 
+> good cohesive response and good use of citations from the reading
+
 ## Week 2 Journal: _10 Print_ ch. 10
 
 The function “10” is used to determine the starting line of the program. It is somewhat arbitrary; changing the number does not change the function of the program, but it does affect the amount of memory used. 10 is the common starting line number increment because it leaves room for additional lines to be inserted. The line number was not necessary, but it became a useful and easy means to refer back to lines when editing. Now we don’t need to use such practices because our means for editing are graphically much more advanced.
