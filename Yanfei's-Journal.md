@@ -5,6 +5,8 @@ The variation of 10 PRINT in figure 15.5 isn’t as good as the original 10 PRIN
 
 The last section of the paragraph—random sound—suggests that there are an extra few steps to take if one wants to convert randomized numerical numbers to randomized sound. However, generating randomized graphics is much easier – with simply the command CHR(some numerical value). This is a design-specific aspect of Commodore 64 BASIC, which determines that it works with random graphics with more ease.
 
+> Good reflection on the reading and the difference in generating sound vs. graphics.
+
 #### Journal 2: response to _10 Print_ Introduction
 The introduction of the book 10 print dissected the famous one-line BASIC code by pointing out specifically what each token does and why the line appears to be what it is. First of all, 10 is the line number of this code. Labeling lines of code with 10, 20, 30 is a tradition in BASIC for they allow room for subsequent insertions of new lines, whereas if the lines were labeled 1, 2, 3 then inserting new lines would involve changing all the code that referenced the old line numbers. Line numbers are, in general, used to point to a specific line of code, such as by the GOTO function. Nowadays we use more structured code so that to avoid the unstructured method of GOTO lines. 
 
