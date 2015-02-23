@@ -1,8 +1,10 @@
 **Week 4 Entry: "25: Rem Ports To Other Platforms"**
 
-what qualities make for a "good" port in game development?
-Describe one change the authors made to port 10PRINT to a different platform, and why they did that.
-what is an esoteric programming language? why do they exist?
+In my opinion, a good port in game development is when the port of the game appears completely unaltered to the player even though it is actually different. Essentially, a good port manages to keep in tact all of the key elements that the original was praised for, while at the same time improving upon areas where the game could be improved upon. This could come in a variety of forms whether it be improving the visuals of the game, making the framerate more consistent, or fixing bugs from the original that were overlooked. 
+
+When porting the 10PRINT code to the TRS-80 Color Computer, "RND (1)" was changed to "RND (0)". The TRS-80's RND function is different from the Commodore 64's in that it picks a random number between 1 and whatever is written into the RND function. This means that RND(1) would return a random number between 1 and 1, which is useless, and so RND(0) is used instead.  
+
+An esoteric programming language is a programming language that tries to explore what it is that a programming language can actually achieve in terms of its design. They also have the ability to comment on other programming languages through how they themselves choose to function. They serve as a way for programmers to look at programming languages in ways that might not be possible with common languages and can offer new insights into the way that people code. 
 
 **Week 3 Entry: "15: Rem Variations in Basic"**
 
