@@ -3,11 +3,7 @@
 
 Ports are about comprehensive representation of a game on another platform. Ports can be time consuming and difficult to implement for some devs, as evidenced by the frequent rage of the pcgamingmasterrace folks at shoddy ports of console games. While the graphical and gameplay elements might be intact, considerations must be made for the kinds of input and hardware available on the platform, and at the very least making your menus reflect an ability to change settings relevant to the standards of the platform. This means rebindable keys, fov sliders and the like, and an understanding that a high end pc can run it better than the console, allowing for higher fidelity graphics and resolution.
 
-describe one change the authors made to port 10PRINT to a different platform, and why they did that
-
 On the Apple II, the authors had to generate random numbers differently, to achieve a value of either 47 or 92, to access the different table values of the slashes. So they chose to randomize between 1 or 0, then multiply it by 45 and add 47, rather than simply rounding and adding to get at two adjacent numbers. 
-
-what is an esoteric programming language? why do they exist?
 
 Some people just want to watch their computers burn. Esoteric languages are probably not as practical as their conventional counterparts, yet offer an interesting and unique approach to interacting with a computer. These might be minimalist or overly convoluted, often as an expression of the creator's opinions of programming and the standard methods of an old yet dynamic form; the interaction between man and machine. 
 
