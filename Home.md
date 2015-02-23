@@ -48,6 +48,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Eric Leung: [Deadly Neurotoxin] (http://gamejolt.com/games/other/rubes-goldberg-machine/50917/)
 
+- Alice Guzman: [Rube Goldberg Machine] (http://crystalxizzle.itch.io/rube-goldberg-machine) | [GitHub] (https://github.com/caitlinguz/Alice-Rube-Goldberg)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
