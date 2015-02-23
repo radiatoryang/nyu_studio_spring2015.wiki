@@ -45,3 +45,5 @@ The text argues that the main issue between the C64 Emulator and the actual C64 
 ##_Audio_
 
 The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
+
+> Good reflection on emulator vs. hardware, and audio vs. graphics. I wish you went into a bit more detail with discussing the elegance or lack of elegance in figure 15.5.
