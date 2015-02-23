@@ -6,6 +6,8 @@ The 10PRINT variant in figure 15.5 seems worse to me mostly for the reasons the 
 
 The "random sound" section of the chapter takes the concept of randomness that the 10PRINT line of code is toying with and applies it to a different type of output. The 10PRINT line of code attempts to program the Commodore 64 to randomly display forward slashes and back slashes in a way that creates a maze like pattern that is random, while at the same time displaying a structure of some sort. All of that is done in one line of code and so it is quite elegant and remarkable. The random sound code that tries to apply this "random, but not random" method to music cannot be done in a single line. In fact it takes six lines to achieve this. The section is trying to show that the Commodore 64 is more suited to graphical outputs than musical ones.
 
+> Good reflection, though I think you sort of lose your focus in responding to the random sound section. Yes, it's more suited to graphics vs. audio, but how and why? Why does it take 6 lines?
+
 **Week 2 Entry: "10PRINT Introduction"**
 
 The function of the “10” in the code is to create a starting line number for the code in BASIC. It’s used to allow for additional lines of code to be inserted more easily and to also allow easier editing of the code. We don’t do this today because modern programming languages don’t require the use of a starting line number at the front of a line of code.
