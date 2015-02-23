@@ -24,3 +24,11 @@ The variation in figure 15.5 is considered inferior to the canonical 10 PRINT by
 The random sound generator at the end of the chapter exists to illustrate that, as far as the Commodore 64 is concerned, audio and graphics are not two sides of the same coin. Representing audio on the C64 is much more difficult and complex than representing graphics, especially in the case of generating graphics. This is in part because while the C64 has a large catalogue of instantly-usable graphics in the form of PETSCII, it does not have such a thing for audio notes, so they must be constructed manually.
 
 > Good reflection on the random sounds and how we work with sound vs. graphics. I wish you elaborated a bit more on the figure 15.5 analysis, however.
+
+## Week 4
+
+A good port is a one which remains as faithful as possible to the original production of the work while adapting to the conditions of the destination platform so as to replicate the _experience_ of the original game as closely as possible.
+
+On the Apple II, there are no diagonal line characters available like there are in PETSCII; instead they were required to use the back-slash and forward-slash characters, which are non-adjacent. The resulting effect is less visually pleasing in both its result and in the code generating the result. The former is because the back-slash and forward-slash characters are not full-height like PETSCII's line characters are, which lessens the impression of the characters acting as maze walls. The latter is because the the back-slash and forward-slash characters are non-adjacent, and so more complicated transformations of the randomly-generated numbers must be performed in order to select the two characters.
+
+Esoteric languages are languages that are not designed entirely for a practical purpose, and instead explore other purposes, such as aesthetics or minimalism. They are designed not to necessarily be useful, but to instead demonstrate interesting spaces and applications of formal languages to create interesting code, for the sake of exploring what code can be.
