@@ -22,3 +22,5 @@ The limitations that the text brings up are issues in difference of hardware dif
 The variation in figure 15.5 is considered inferior to the canonical 10 PRINT by the text, as it lacks both its elegant simplicity of code, and its output is irregular and messy looking.
 
 The random sound generator at the end of the chapter exists to illustrate that, as far as the Commodore 64 is concerned, audio and graphics are not two sides of the same coin. Representing audio on the C64 is much more difficult and complex than representing graphics, especially in the case of generating graphics. This is in part because while the C64 has a large catalogue of instantly-usable graphics in the form of PETSCII, it does not have such a thing for audio notes, so they must be constructed manually.
+
+> Good reflection on the random sounds and how we work with sound vs. graphics. I wish you elaborated a bit more on the figure 15.5 analysis, however.
