@@ -35,6 +35,8 @@ HOMEWORK GOES BELOW HERE OK???
 
 - Shaun Bandrowski: [Rube Goldberg Machine](https://dl.dropboxusercontent.com/u/42321394/RubeGoldberg.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek4)
 
+- Batu Aytemiz: [Rube Goldberg Machine](http://i6.cims.nyu.edu/~ba921/gd_assignments/goldbergmachine/Builds.html) | [Github] (https://github.com/batu/rubegoldberg)
+
 ***
 
 ![](https://dl.dropboxusercontent.com/u/19887116/Jungle%20Strike_8.png)
