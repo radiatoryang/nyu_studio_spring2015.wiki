@@ -61,6 +61,6 @@ The developer also shouldn't force the exact control system of the original game
 
 ##_Atari II_
 
-##_Esoteric Languages
+##_Esoteric Languages_
 
 Esoteric languages are coding languages which do not put code development first. Instead, they aim to make some commentary on or example of code, be it about the visual display of the code or the code style itself. Because of this, esoteric languages are commonly very difficult to program in, and aren't used in mainstream production.
