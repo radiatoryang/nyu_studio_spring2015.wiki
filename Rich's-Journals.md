@@ -9,3 +9,5 @@
 ***
 
 > You've neglected to do Journal #2, and it's been marked as missing.
+
+> You've neglected to do Journal #3, and it's been marked as missing.
