@@ -2,6 +2,7 @@
 - [Week 01](#week-01)
 - [Week 02](#week-02)
 - [Week 03](#week-03)
+- [Week 04](#week-04)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
@@ -37,5 +38,8 @@ The major difference between software studies and hardware studies is the level 
 There are two hardware limitations of Commodore 64 emulator. First due to the difference of keyboards. The modern PC keyboard does not match with the Commodore 64 keys. Second is the graphic display. The pixels displayed on modern PC monitor is overly crisp when compared to those displayed on TV during the early days. When we try out different variations of 10PRINT, we may face tradeoff. For example, we can try different characters as walls to construct our Maze, like figure 15.5. However, since the characters used in figure 15.5 are not place adjacent to one another in the PETSCII character set, one cannot use single base value plus an offset in the program, which leads to the loss of elegancy. Tryout variations of 10PRINT not only restricts to different characters but also the general format. For example, at the end of chapter, the author try to expand the 10PRINT into randomized tones generators. However, this attempt is not quite successful because we need to add more code blocks to the 10PRINT in order to achieve similar functionality in music as 10PRINT does in graphics. Thus, “random sound” section shows that the limitation of 10PRINT or Commodore 64 BASIC in general: it is easier for Commodore 64 to work on graphic elements than on musical elements. 
 
 > Good response and discussion of the text
+
+##Week 04
+In general, “good” port in game development requires the preservation of the game’s essential properties. This may include the game’s interface, usability, gameplay, aesthetic design, the underlying algorithms. One of the 10PRINT ports is on Apple II. One of the adjustments the author made specifically for Apple II is the characters that are used to construct the maze walls. Since Apple II does not support PETSCII, the diagonal-line characters are no longer available. Thus, the author have to use slash and backslash characters instead. An esoteric programming language means the programming language that does not follow the existing convention. For example, some language like Brainfuck follows syntactic minimalism, which is not common for “normal” programming language. 
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
