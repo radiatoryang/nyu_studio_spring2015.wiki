@@ -32,3 +32,10 @@ A good port is a one which remains as faithful as possible to the original produ
 On the Apple II, there are no diagonal line characters available like there are in PETSCII; instead they were required to use the back-slash and forward-slash characters, which are non-adjacent. The resulting effect is less visually pleasing in both its result and in the code generating the result. The former is because the back-slash and forward-slash characters are not full-height like PETSCII's line characters are, which lessens the impression of the characters acting as maze walls. The latter is because the the back-slash and forward-slash characters are non-adjacent, and so more complicated transformations of the randomly-generated numbers must be performed in order to select the two characters.
 
 Esoteric languages are languages that are not designed entirely for a practical purpose, and instead explore other purposes, such as aesthetics or minimalism. They are designed not to necessarily be useful, but to instead demonstrate interesting spaces and applications of formal languages to create interesting code, for the sake of exploring what code can be.
+
+## Week 5
+
+### Midterm Game Pitch
+
+- _Conceptual_: A ninja is trapped in a torture chamber where he must dodge a progressively larger number of swords until his captor is satisfied.
+- _Mechanical_: A timer counts down, before which the player can see what directions the sword attacks will be coming from. The player can position themself three-dimensionally to avoid the swords. When the timer counts to zero, time goes into slow motion, gravity decreases, and the swords move out from all directions to span the chamber. The player can jump up and control themselves in the air to dodge all of the swords.
