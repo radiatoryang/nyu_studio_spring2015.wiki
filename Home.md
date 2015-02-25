@@ -21,6 +21,7 @@ HOMEWORK GOES BELOW HERE OK???
 
 ### DEVELOP
 - prototype your midterm project, upload a webplayer by TUESDAY 3/3
+- don't forget to link to your project's github repository
 
 ### JOURNAL
 - post a 2 sentence pitch (see below for format) + 1 paragraph description of the player's critical path
