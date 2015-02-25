@@ -39,3 +39,6 @@ Esoteric languages are languages that are not designed entirely for a practical 
 
 - _Conceptual_: A cyborg ninja is trapped in a torture chamber where he must dodge a progressively larger number of lasers until his captor is satisfied.
 - _Mechanical_: A timer counts down, before which the player can see what directions the lasers attacks will be coming from, as they will be hitting a translucent barrier. The player can position themself three-dimensionally to avoid the lasers. When the timer counts to zero, time goes into slow motion, gravity decreases, and the laser penetrate the barrier from all directions to span the chamber. The player can jump up and control themselves in the air to dodge all of the swords. Each time they do so the round succeeds when all lasers span the chamber and the player has not been hit. The following round there will be an additional laser.
+
+### Midterm Game Photo
+![Concept Photo](http://i.imgur.com/WKnhF2c.jpg)
