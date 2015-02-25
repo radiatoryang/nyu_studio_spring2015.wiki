@@ -95,7 +95,7 @@ c) test your game!!! export to web player once!
 
 - Max Dumas: http://mdumas.io/nyu/goldberg | https://github.com/maxdumas/nyu-game-dev-spr-2-23-2015
 
-- Pearson Yam: [Rube Goldberg] (http://pearthefruit.itch.io/rube-goldberg) | [Github]
+- Pearson Yam: [Rube Goldberg] (http://pearthefruit.itch.io/rube-goldberg) | [Github] (https://github.com/pearthefruit/Notes)
 
 ***
 
