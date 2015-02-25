@@ -16,7 +16,43 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+# WEEK 5: START MIDTERM PROJECT
+- NO CLASS NEXT WEEK, Robert is away at GDC
 
+### DEVELOP
+- prototype your midterm project, upload a webplayer by TUESDAY 3/3
+
+### JOURNAL
+- post a 2 sentence pitch (see below for format) + 1 paragraph description of the player's critical path
+- post an image (take a photo with your phone, etc.) of your PAPER SKETCH
+
+### MIDTERM PROJECT PROTOTYPING
+make a small 3D game where we explore a world and then leave it
+- it must have a functioning player object with collision (see GitHub repo, week 5)
+- it should last 5-10 minutes
+- it must have an ending
+- there should be at least one puzzle / challenge / activity
+- you may NOT use any outside assets (any that you don't make, or any that aren't already included with Unity) until March 10th.
+
+1) WRITE A PITCH. For example:
+a) conceptual - Explore a deep cave system and reach the surface.
+b) mechnical - A bunch of jumping puzzles, play with a torch.
+
+2) PROTOTYPE INPUT AND CORE PREFABS
+a) have a "test laboratory" that demos everything in game, working
+b) test your game!!! export to web player once!
+
+3) PROTOTYPE THE WORLD
+a) sketch the world on paper, explain the critical path to someone
+b) begin blocking-out the world in Unity
+c) test your game!!! export to web player once!
+
+### WEEK 5 HOMEWORK MIDTERM PROTOTYPES GO HERE
+       
+            
+
+***    
+***   
 # WEEK 4
 ### JOURNAL: read 10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS
 - what qualities make for a "good" port in game development?
