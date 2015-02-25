@@ -35,8 +35,8 @@ make a small 3D game where we explore a world and then leave it
 - you may NOT use any outside assets (any that you don't make, or any that aren't already included with Unity) until March 10th.
 
 1) WRITE A PITCH. The pitch should have two parts:
-a) conceptual - Explore a deep cave system and reach the surface.
-b) mechanical - A bunch of jumping puzzles, play with a torch.
+a) CONCEPTUAL - "Explore a deep cave system and reach the surface."
+b) MECHANICAL - "A bunch of jumping puzzles, play with a torch."
 
 2) PROTOTYPE INPUT AND CORE PREFABS
 a) have a "test laboratory" that demos everything in game, working
