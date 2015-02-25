@@ -125,7 +125,7 @@ c) test your game!!! export to web player once!
                
 - Robert Yang (EXAMPLE) : https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html // GITHUB REPO https://github.com/radiatoryang/unityclass_connect-dots
 
--Rich Campbell: [Treasure Hunt](https://files.nyu.edu/rwc250/public/vectorMath/builds.html) |
+-Rich Campbell: [Treasure Hunt](https://files.nyu.edu/rwc250/public/vectorMath/builds.html) | [GitHub] (https://github.com/lovestospoon/super_space_love)
 - Max Dumas: http://mdumas.io/nyu/treasure | https://github.com/maxdumas/nyu-game-dev-spr-2-16-2015
 
 - Sebastian Herscher: [Treasure Hunt] (https://files.nyu.edu/sph313/public/gamedev/homework/Home.html) | [GitHub] (https://github.com/sebastianherscher/GameDevelopment/tree/master/hw3%20-%20Treasure%20Hunt)
