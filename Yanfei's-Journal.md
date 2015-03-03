@@ -1,9 +1,12 @@
 ### Midterm Project:
 1. Pitch:
+
 conceptual: You are a sheep jumping on rooftops to deliver pizza.
+
 mechanical: jumping on platforms
 
 2. Critical path: 
+
 The player finds some way to jump from their current rooftop to the closest next rooftop, which leads to the final destinations.
 
 ### Journal 4: response to _10 Print_ Chapter 25
