@@ -1,3 +1,11 @@
+### Midterm Project:
+1. Pitch:
+conceptual: You are a sheep jumping on rooftops to deliver pizza.
+mechanical: jumping on platforms
+
+2. Critical path: 
+The player finds some way to jump from their current rooftop to the closest next rooftop, which leads to the final destinations.
+
 ### Journal 4: response to _10 Print_ Chapter 25
 Porting is translation in the language of machines. Good port should have the same quality as good translation – “is independent on the dissolution of the translator’s ego: an absolute humility toward the text”. In other words, a good port is one that keeps the gameplay, the interface and the aesthetics as identical as the original. Although, sometimes programmers do choose to alter things based on the platform in the hope of improving the program, which can have disputable effects. I think that people tend to change things more when they are porting applications than when they are porting games. 
 
