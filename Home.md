@@ -50,6 +50,7 @@ c) test your game!!! export to web player once!
 
 ### WEEK 5 HOMEWORK MIDTERM PROTOTYPES GO HERE
        
+- Shaun Bandrowski: [Mid-Term Prototype](https://dl.dropboxusercontent.com/u/42321394/Mid-Term%20Prototype.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek5)
             
 
 ***    
