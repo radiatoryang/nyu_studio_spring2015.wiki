@@ -11,6 +11,7 @@ In my opinion, the term "game development" encompasses taking a thought (game de
 > ROBERT: Why wouldn't you want to be a sound designer? I hope you take the opportunity in this class to try doing some sound design! You may realize you actually like it, or at the very least, you'll enjoy / appreciate it more? Good reflection on emotions.
 
 
+
 #**Week 2**
 
 ##_The 10 in 10Print_
@@ -36,6 +37,8 @@ Software studies focuses on the software behind game development; code architect
 
 > Good reflection. Yes, we won't be spending much time on the platform side of things. We use Unity largely so we can avoid doing that, because it gets into a downright mess. Pre-Unity times were relative dark ages for indies, who couldn't match feature parity with AAA, and OSX and mobile weren't as important as a platform.
 
+
+
 #**Week 3**
 
 ##_The Commodore64_
@@ -47,6 +50,8 @@ The text argues that the main issue between the C64 Emulator and the actual C64 
 The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
 
 > Good reflection on emulator vs. hardware, and audio vs. graphics. I wish you went into a bit more detail with discussing the elegance or lack of elegance in figure 15.5.
+
+
 
 
 #**Week 4**
@@ -66,6 +71,8 @@ For porting to the Apple II, the developers had to change their code to deal wit
 ##_Esoteric Languages_
 
 Esoteric languages are coding languages which do not put code development first. Instead, they aim to make some commentary on or example of code, be it about the visual display of the code or the code style itself. Because of this, esoteric languages are commonly very difficult to program in, and aren't used in mainstream production.
+
+
 
 
 #**Midterm Pitch**
