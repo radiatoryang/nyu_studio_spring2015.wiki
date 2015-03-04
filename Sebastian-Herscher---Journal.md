@@ -84,4 +84,6 @@ A being of light is caught in a desolate castle. The Dark is coming. The light m
 
 ##Mechanical
 
+The player can run in the 4 cardinal directions, and make their way down a hallway, or the player can turn [holding down X] and fire arrows at the coming dark [Space]. The arrows will slow down the dark, which has both a base and growing speed, but it will not stop the dark wall completely. The player moves at a significantly slower speed while aiming. While running down the hallway, the player must dodge pits of dark that will greatly slow its movement. 
+
 
