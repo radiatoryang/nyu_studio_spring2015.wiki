@@ -58,6 +58,7 @@ c) test your game!!! export to web player once!
            
 - Jerry Hu: [Midterm prototype](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/Builds.html) | [Github] (https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW5)
 
+-Joao Silveira: [Midterm Prototype](http://dreadmorrison.itch.io/new-thing)|[Github](https://github.com/dreadmorrison/prototype)
 ***    
 ***   
 # WEEK 4
