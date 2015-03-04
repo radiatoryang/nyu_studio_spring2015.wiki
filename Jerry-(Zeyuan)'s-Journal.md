@@ -53,5 +53,6 @@ A research facility is about to explode in 5 minutes. You goal is to save all th
 
 Critical path of this game is shaped by the structure of the facility. Ideally, player need to fully explore the building in order to find all the scientists and at the same time, figure out the right path to get out of the building.
 
+![](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/IMG_20150303_205143.jpg)
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
