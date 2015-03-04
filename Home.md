@@ -69,6 +69,8 @@ c) test your game!!! export to web player once!
 - Eric Leung [Planetary Alignment]
 (http://gamejolt.com/games/strategy-sim/planetary-alignment/52301/) | [Github](https://github.com/esl0820/Planetary-Alignment/tree/master/Assets)
 
+- Sebastian Herscher [Midterm] (https://files.nyu.edu/sph313/public/gamedev/homework/Run.html) | [GitHub](https://github.com/sebastianherscher/GameDevelopment)
+
 ***    
 ***   
 # WEEK 4
