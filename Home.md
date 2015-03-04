@@ -64,6 +64,8 @@ c) test your game!!! export to web player once!
 
 - Oliver Garcia-Borg [Dragon Battle] (http://sites.bxmc.poly.edu/~olivergarciaborg/dragonguybattle/DragonGuyBattle.html)|[Github](https://github.com/oligb/YangMidterm)
 
+- Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-prototype-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
+
 ***    
 ***   
 # WEEK 4
