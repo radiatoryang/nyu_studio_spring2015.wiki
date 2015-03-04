@@ -45,6 +45,13 @@ In general, “good” port in game development requires the preservation of the
 
 ##Week 05
 
+>### JOURNAL
+- post a 2 sentence pitch (see below for format) + 1 paragraph description of the player's critical path
+- post an image (take a photo with your phone, etc.) of your PAPER SKETCH
+
+A research facility is about to explode in 5 minutes. You goal is to save all the scientists who are trapped inside the research facility. In order to so, you need to find all the scientists, avoid being hurt by fire, explosion, and find the keys to unlock certain doors. 
+
+Critical path of this game is shaped by the structure of the facility. Ideally, player need to fully explore the building in order to find all the scientists and at the same time, figure out the right path to get out of the building.
 
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
