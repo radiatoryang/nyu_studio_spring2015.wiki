@@ -8,9 +8,9 @@ Critical Path: In this prototype version, the player only needs to find the key 
 
 Pics:
 
-What the finished prototype should more or less look like: ![](http://imgur.com/Wv6zD5f)
+![What the finished prototype should more or less look like](http://imgur.com/Wv6zD5f.jpg)
 
-Puzzle ideas: ![](http://imgur.com/xTX6b9c)
+![Puzzle ideas](http://imgur.com/xTX6b9c.jpg)
 
 **Week 4 Entry: "25: Rem Ports To Other Platforms"**
 
