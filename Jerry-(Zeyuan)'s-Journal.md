@@ -3,6 +3,7 @@
 - [Week 02](#week-02)
 - [Week 03](#week-03)
 - [Week 04](#week-04)
+- [Week 05](#week-05)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
@@ -41,5 +42,9 @@ There are two hardware limitations of Commodore 64 emulator. First due to the di
 
 ##Week 04
 In general, “good” port in game development requires the preservation of the game’s essential properties. This may include the game’s interface, usability, gameplay, aesthetic design, the underlying algorithms. One of the 10PRINT ports is on Apple II. One of the adjustments the author made specifically for Apple II is the characters that are used to construct the maze walls. Since Apple II does not support PETSCII, the diagonal-line characters are no longer available. Thus, the author have to use slash and backslash characters instead. Also, since the codes for those characters are not adjacent, the author cannot use the original structure for this port.  An esoteric programming language means the programming language that does not follow the existing convention. For example, some language like Brainfuck follows syntactic minimalism, which is not common for “normal” programming language. Some language code layout itself represents certain meaning. For example, Piet uses a two-dimensional space to hold a program’s instructions. 
+
+##Week 05
+
+
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
