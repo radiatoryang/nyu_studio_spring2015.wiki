@@ -71,6 +71,8 @@ c) test your game!!! export to web player once!
 
 - Sebastian Herscher [Midterm] (https://files.nyu.edu/sph313/public/gamedev/homework/Run.html) | [GitHub](https://github.com/sebastianherscher/GameDevelopment)
 
+- Alice Guzman [Midterm Prototype] (http://crystalxizzle.itch.io/midterm-wip-prototype) | [GitHub] (https://github.com/caitlinguz/Alice-Midterm-Project)
+
 ***    
 ***   
 # WEEK 4
