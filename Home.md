@@ -61,6 +61,7 @@ c) test your game!!! export to web player once!
 -Joao Silveira: [Midterm Prototype](http://dreadmorrison.itch.io/new-thing)|[Github](https://github.com/dreadmorrison/prototype)
 
 - Max Dumas http://mdumas.io/nyu/midterm | https://github.com/maxdumas/nyu-game-dev-midterm-project
+
 ***    
 ***   
 # WEEK 4
