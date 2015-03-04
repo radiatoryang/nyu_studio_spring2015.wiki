@@ -66,6 +66,9 @@ c) test your game!!! export to web player once!
 
 - Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-prototype-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
 
+- Eric Leung [Planetary Alignment]
+(http://gamejolt.com/games/strategy-sim/planetary-alignment/52301/) | [Github](https://github.com/esl0820/Planetary-Alignment/tree/master/Assets)
+
 ***    
 ***   
 # WEEK 4
