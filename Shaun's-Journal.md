@@ -6,6 +6,12 @@ Mechanical: Drive space rover (accelerate, turn, jump), pick up small oxygen tan
 
 Critical Path: In this prototype version, the player only needs to find the key to the locked ship. This mainly consists of following the on-screen UI hints and picking up on the idea that the player should be following the oxygen tanks (which will eventually lead to the key).  The player should come across a lava river that cannot be driven across. The player must then drive off the ramp and also jump with the rover in order to make it across, where the key is located. The player returns to the ship and wins.
 
+Pics:
+
+What the finished prototype should more or less look like: ![](http://imgur.com/Wv6zD5f)
+
+Puzzle ideas: ![](http://imgur.com/xTX6b9c)
+
 **Week 4 Entry: "25: Rem Ports To Other Platforms"**
 
 In my opinion, a good port in game development is when the port of the game appears completely unaltered to the player even though it is actually different. Essentially, a good port manages to keep in tact all of the key elements that the original was praised for, while at the same time improving upon areas where the game could be improved upon. This could come in a variety of forms whether it be improving the visuals of the game, making the framerate more consistent, or fixing bugs from the original that were overlooked. 
