@@ -1,3 +1,8 @@
+**Week 5 Journal**
+
+Pitch: Engage in a battle to the death with a huge dragon. The dragon deploys various attacks, the results of which afford the player a means of defeating it.
+ 
+
 **Week 4 Journal**
 
 Ports are about comprehensive representation of a game on another platform. Ports can be time consuming and difficult to implement for some devs, as evidenced by the frequent rage of the pcgamingmasterrace folks at shoddy ports of console games. While the graphical and gameplay elements might be intact, considerations must be made for the kinds of input and hardware available on the platform, and at the very least making your menus reflect an ability to change settings relevant to the standards of the platform. This means rebindable keys, fov sliders and the like, and an understanding that a high end pc can run it better than the console, allowing for higher fidelity graphics and resolution.
