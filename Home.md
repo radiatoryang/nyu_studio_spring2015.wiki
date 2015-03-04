@@ -62,6 +62,8 @@ c) test your game!!! export to web player once!
 
 - Max Dumas http://mdumas.io/nyu/midterm | https://github.com/maxdumas/nyu-game-dev-midterm-project
 
+- Oliver Garcia-Borg [Dragon Battle] (http://sites.bxmc.poly.edu/~olivergarciaborg/dragonguybattle/DragonGuyBattle.html)|[Github](https://github.com/oligb/YangMidterm)
+
 ***    
 ***   
 # WEEK 4
