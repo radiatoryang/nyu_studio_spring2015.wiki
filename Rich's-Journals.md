@@ -37,3 +37,8 @@ A good port should feel the same way as the game is intended to feel. It is like
 A good 10 PRINT port needs to be very conscious of the “/” and “\” it is using. Several ports cannot access the same slashes which the C64 used and a maze like pattern cannot be generated. The Perl Port used special slashes which solved this spacing problem and resulted in a maze like pattern being constructed, but it still had a very different aesthetic which made the program have a totally different feeling to it. 
 
 Esoteric programming languages exist because people are inherently lonely, empty creatures. In esoteric programming languages, things aren't necessarily designed to be easily accessible, but instead are designed to create a feeling or reach an aesthetic point. Esoteric programming languages probably are not the easiest way to code, but they create code which can create a point without even being executed. 
+
+***
+
+#Week5
+
