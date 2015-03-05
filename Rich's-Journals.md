@@ -41,4 +41,4 @@ Esoteric programming languages exist because people are inherently lonely, empty
 ***
 
 #Week5
-
+![Here is the sketch](https://files.nyu.edu/rwc250/public/midterm_sketch/shankProto.JPG)
