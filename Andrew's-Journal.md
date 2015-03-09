@@ -38,3 +38,10 @@ I believe a good port must retain the framework of the original, while keeping i
 For the Apple II, the coding for the two characters is different, with forwardslash numbered as 47, and backslash as 92. As such, the code is modified a bit to tweak the random amount into those characters rather than 205 or 206.
 
 Esoteric programming languages are languages which are coded differently to make coding in them either difficult or as a commentary to the idea of coding language. Most of the time, these languages eschew clarity and efficiency, requiring the user to create very weird code to do simple tasks. People create them for experimentation or for fun, but also (as mentioned) a commentary on the idea of "minimalism."
+
+Week 5:
+
+Pitch- Wander through a dynamic environment, which changes based on the orientation of the player, using collision detection between the player and the ground to create new paths, affect environment, etc.
+
+Critical Path:
+The player starts off at a crossroads, with each path leading through a "bump" that flips them over. Some paths will lead at first to a dead end, but others will lead the player to a pickup that gives them a new ability (i.e a speed boost, a jumping ability). By using these pickups, they can alter the way and the orientation that they enter each path, thus leading to new pathways and finishing the "maze."
