@@ -28,3 +28,8 @@ In my own experience, I've mostly played console to computer ports. The main thi
 In Perl and Javascript, the 205.5 is replaced with the actual characters "/" and "\". Though, the newer languages, since they use "\n" to tell the computer to print on a new line, the character "\" must be input as "\\". Unlike on the Commodore BASIC, characters are not accessible through number values, because the computer can read the character as itself. As such, the languages must simply remember the two characters which randomly print, in the case of 10 print. 
 Esoteric programming languages help us critically think about code in of itself. It removes the inherent efficiency we use code for, and instead makes us think about the code itself--sort of like meta-code.
 
+Week 5:
+
+Pitch: Save the Earth from falling into the sun! The planets are in the wrong order, so they're falling into the sun! Put them back into the right order to save the Earth!
+
+Critical Path: The player is a floating box, and can see the sun, and the plants revolving around it. The player will notice the semi-transparent, colored rings, each with a planet following it's path around the sun. The player will notice that the colors of the rings donot currently correspond with the planets' colors, but rather with the colors of different planets. The player will then fly towards one of the planets where text telling the player how to move the planets will appear. As the planets become put in the right order, the text will change to reflect the level of danger each planet faces until all the planets are in the right order.
