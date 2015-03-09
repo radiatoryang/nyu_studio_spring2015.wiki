@@ -46,4 +46,4 @@ The house is burning and upon waking up, the player realizes the needs to escape
 Mechanical:
 An object with collision properties will function as the player.  The player must dodge falling objects inside the house to escape.  The player starts with 100 health.  This may decrease if the player stands too close to hazard areas.  If the player gets hit by anything then a certain amount of health is lost.  If the health decreases to 0 then the player loses.  This happens if the player collides with any object enough times to die.  If the player gets hit by an object, it will disappear after a few seconds and the player may continue after losing health.  A health bar will depict the player’s current health.
 
-![](http://imgur.com/2UFYhHZ)
+<a href="http://imgur.com/2UFYhHZ"><img src="http://i.imgur.com/2UFYhHZ.jpg" title="source: imgur.com" /></a>
