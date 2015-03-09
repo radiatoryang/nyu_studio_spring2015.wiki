@@ -45,3 +45,5 @@ Pitch- Wander through a dynamic environment, which changes based on the orientat
 
 Critical Path:
 The player starts off at a crossroads, with each path leading through a "bump" that flips them over. Some paths will lead at first to a dead end, but others will lead the player to a pickup that gives them a new ability (i.e a speed boost, a jumping ability). By using these pickups, they can alter the way and the orientation that they enter each path, thus leading to new pathways and finishing the "maze."
+
+sketch- http://i.imgur.com/lyzgQry.jpg
