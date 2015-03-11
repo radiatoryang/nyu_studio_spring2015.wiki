@@ -52,7 +52,7 @@ c) test your game!!! export to web player once!
        
 - Shaun Bandrowski: [Mid-Term Prototype](https://dl.dropboxusercontent.com/u/42321394/Mid-Term%20Prototype%202.0.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek5)
 
-- Yanfei Zhang: [Jumping Demo](http://yz1345.imnyuad.com/Unity/06_midtermDemo/02_demo.html) | [GitHub] (https://github.com/lastie/07_midtermProject)
+- Yanfei Zhang: [Slippery Sheep](http://yz1345.imnyuad.com/Unity/06_slipperySheep/04_demo4/06_improvedUI&endingfreeze.html) | [GitHub] (https://github.com/lastie/07_midtermProject)
 
 - Batu Aytemiz: [Midterm](http://i6.cims.nyu.edu/~ba921/gd_assignments/presentation/build.html) | [Github] (https://github.com/batu/templeraider)
 
