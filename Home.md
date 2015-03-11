@@ -72,6 +72,7 @@ c) test your game!!! export to web player once!
 (http://gamejolt.com/games/strategy-sim/planetary-alignment/52301/) | [Github](https://github.com/esl0820/Planetary-Alignment/tree/master/Assets)
 
 - Sebastian Herscher [Midterm] (https://files.nyu.edu/sph313/public/gamedev/homework/Run.html) | [GitHub](https://github.com/sebastianherscher/GameDevelopment)
+
 -Umar (Midterm) http://sultantimes6.itch.io/midterm
 - Alice Guzman [Midterm Prototype] (http://crystalxizzle.itch.io/midterm-wip-prototype) | [Midterm Presentation Version] (http://crystalxizzle.itch.io/midsummer-madness?secret=j3OG3ttZIG4LtPilfDgUZA4ocGU) | [GitHub] (https://github.com/caitlinguz/Alice-Midterm-Project)
 
