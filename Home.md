@@ -64,7 +64,7 @@ c) test your game!!! export to web player once!
 
 - Max Dumas http://mdumas.io/nyu/midterm | https://github.com/maxdumas/nyu-game-dev-midterm-project
 
-- Oliver Garcia-Borg [Dragon Battle] (http://sites.bxmc.poly.edu/~olivergarciaborg/dragonguybattle/DragonGuyBattle.html)|[Github](https://github.com/oligb/YangMidterm)
+- Oliver Garcia-Borg [Dragon Battle] (http://sites.bxmc.poly.edu/~olivergarciaborg/DragonBattleMidterm/DragonBattleMidterm.html)|[Github](https://github.com/oligb/YangMidterm)
 
 - Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
 
