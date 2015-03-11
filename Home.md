@@ -75,7 +75,7 @@ c) test your game!!! export to web player once!
 
 - Alice Guzman [Midterm Prototype] (http://crystalxizzle.itch.io/midterm-wip-prototype) | [Midterm Presentation Version] (http://crystalxizzle.itch.io/midsummer-madness?secret=j3OG3ttZIG4LtPilfDgUZA4ocGU) | [GitHub] (https://github.com/caitlinguz/Alice-Midterm-Project)
 
-- Pearson Yam [Midterm](http://pearthefruit.itch.io/level)|[Github] (https://github.com/pearthefruit/week-5)
+- Pearson Yam [Midterm](http://pearthefruit.itch.io/-)|[Github] (https://github.com/pearthefruit/week-5)
 
 ***    
 ***   
