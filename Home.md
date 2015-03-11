@@ -66,7 +66,7 @@ c) test your game!!! export to web player once!
 
 - Oliver Garcia-Borg [Dragon Battle] (http://sites.bxmc.poly.edu/~olivergarciaborg/dragonguybattle/DragonGuyBattle.html)|[Github](https://github.com/oligb/YangMidterm)
 
-- Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-prototype-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
+- Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
 
 - Eric Leung [Planetary Alignment]
 (http://gamejolt.com/games/strategy-sim/planetary-alignment/52301/) | [Github](https://github.com/esl0820/Planetary-Alignment/tree/master/Assets)
