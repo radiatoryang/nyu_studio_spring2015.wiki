@@ -54,7 +54,7 @@ c) test your game!!! export to web player once!
 
 - Yanfei Zhang: [Jumping Demo](http://yz1345.imnyuad.com/Unity/06_midtermDemo/02_demo.html) | [GitHub] (https://github.com/lastie/07_midtermProject)
 
-- Batu Aytemiz: [Midterm Prefabs](http://i6.cims.nyu.edu/~ba921/gd_assignments/presentation/build.html) | [Github] (https://github.com/batu/templeraider)
+- Batu Aytemiz: [Midterm](http://i6.cims.nyu.edu/~ba921/gd_assignments/presentation/build.html) | [Github] (https://github.com/batu/templeraider)
 
 - Rich: [Midterm prefab playground](https://files.nyu.edu/rwc250/public/midterm_build/builds.html) | [Github]
            
