@@ -27,6 +27,7 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 - 2 screenshots to illustrate your points, and...
 - slide 1: what is this game about? where is the proc gen in this game?
 - slide 2: do you think it was easy or difficult to develop this proc gen? imagine 2 variables / tuning knobs you think they used
+
 ### WEEK 6/7 MIDTERM DELIVERABLES GO BELOW HERE
     
     
