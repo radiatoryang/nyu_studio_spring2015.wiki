@@ -20,21 +20,7 @@ HOMEWORK GOES BELOW HERE OK???
 - LINK TO YOUR MIDTERM DELIVERABLE BY MARCH 16... link to a webplayer and a github repo
 - read 10PRINT ch. 20, and answer the following journal questions in ~100+ words: (1) what is the difference between a unicursal and multicursal maze? (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, (3) can a maze-like structure signify anything other than confusion? how so?
 - play your assigned roguelike, do a 2 min presentation when we come back from spring break... assignments:
-Binding of Issac: Batu
-Cardinal Quest (1 or 2): Shaun
-Oregon Trail (any): Richard
-Don't Starve: Matthew
-FTL: Oliver
-868-HACK: Sebastian
-Hoplite: Andrew
-Minecraft: Max
-Civilization (any): Alice
-Tower of Guns: Eric
-Risk of Rain: Jerry
-XCOM (any): Joao
-Canabalt and Temple Run: Umar
-Bejeweled or Tetris: Pearson
-Dear Esther: Yanfei
+Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): Joao... Don't Starve: Matthew... FTL: Oliver... 868-HACK: Sebastian... Hoplite: Andrew... Minecraft: Max... Civilization (any): Alice... Tower of Guns: Eric... Risk of Rain: Yanfei... XCOM (any): Jerry... Canabalt and Temple Run: Umar... Bejeweled or Tetris: Pearson... Dear Esther: Richard.
 ... play for at least 1-2 hours! the 2 slide presentation should include:
 - 2 screenshots to illustrate your points, and...
 - what is this game about? where is the proc gen in this game?
