@@ -9,6 +9,10 @@ mechanical: jumping on platforms.
 
 The player finds the way to jump from their current rooftop to the closest next rooftop. The game ends after the player reaches all rooftops successfully.
 
+Initial Sketch: (My developed levels don't look like my sketch AT ALL)
+![](http://yz1345.imnyuad.com/Unity/06_slipperySheep/05_slipperySheep/20150314_151755.jpg)
+![](http://yz1345.imnyuad.com/Unity/06_slipperySheep/05_slipperySheep/20150314_151815.jpg)
+
 ### Journal 4: response to _10 Print_ Chapter 25
 Porting is translation in the language of machines. Good port should have the same quality as good translation – “is independent on the dissolution of the translator’s ego: an absolute humility toward the text”. In other words, a good port is one that keeps the gameplay, the interface and the aesthetics as identical as the original. Although, sometimes programmers do choose to alter things based on the platform in the hope of improving the program, which can have disputable effects. I think that people tend to change things more when they are porting applications than when they are porting games. 
 
