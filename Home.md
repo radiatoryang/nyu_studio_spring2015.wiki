@@ -29,7 +29,7 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 - slide 2: do you think it was easy or difficult to develop this proc gen? imagine 2 variables / tuning knobs you think they used
 
 ### WEEK 6/7 MIDTERM DELIVERABLES GO BELOW HERE
-- Yanfei Zhang [Slippery Sheep] (http://yz1345.imnyuad.com/Unity/06_slipperySheep/06_ss02/08_moreTextures.html) | [GitHub] (https://github.com/lastie/07_midtermProject.git)
+- Yanfei Zhang: [Slippery Sheep] (http://yz1345.imnyuad.com/Unity/06_slipperySheep/06_ss02/08_moreTextures.html) | [GitHub] (https://github.com/lastie/07_midtermProject.git)
     
 
 ***
