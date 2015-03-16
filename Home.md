@@ -36,6 +36,8 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 - João SilveiraÇ [Midterm Rat Maze](http://dreadmorrison.itch.io/new-thing) | [Github](https://github.com/dreadmorrison/prototype)
 
 - Jerry(Zeyuan) Hu: [Midterm explosion] (https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/Builds.html) | [GitHub] (https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW5)
+
+- Andrew Cualing: [Midterm Project] (twillsky.itch.io/midterm-prototype) | [GitHub] (https://github.com/cualiand/MidtermPrototype)
   
 
 ***
