@@ -39,7 +39,7 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Andrew Cualing: [Midterm Project] (twillsky.itch.io/midterm-prototype) | [GitHub] (https://github.com/cualiand/MidtermPrototype)
   
-- Oliver whatever [Dragon Battle !Now with Wiggly Dragon!] (http://oligb7.itch.io/ogb-midterm) | [GitHub]()
+- Oliver Garcia-Borg [Dragon Battle !Now with Wiggly Dragon!] (http://oligb7.itch.io/ogb-midterm) | [GitHub]()
 
 ***
 ***
