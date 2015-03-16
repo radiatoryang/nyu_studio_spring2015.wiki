@@ -33,6 +33,7 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Shaun Bandrowski: [Mid-Term Final Version](https://dl.dropboxusercontent.com/u/42321394/Mid-Term%20Prototype%20Final.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek5)
 
+- João SilveiraÇ [Midterm Rat Maze](http://dreadmorrison.itch.io/new-thing) | [Github](https://github.com/dreadmorrison/prototype)
   
 
 ***
