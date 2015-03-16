@@ -30,7 +30,10 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 ### WEEK 6/7 MIDTERM DELIVERABLES GO BELOW HERE
 - Yanfei Zhang: [Slippery Sheep] (http://yz1345.imnyuad.com/Unity/06_slipperySheep/06_ss02/08_moreTextures.html) | [GitHub] (https://github.com/lastie/07_midtermProject.git)
-    
+
+- Shaun Bandrowski: [Mid-Term Final Version](https://dl.dropboxusercontent.com/u/42321394/Mid-Term%20Prototype%20Final.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek5)
+
+  
 
 ***
 ***
