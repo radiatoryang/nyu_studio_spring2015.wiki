@@ -1,3 +1,10 @@
+### Journal 5:
+A Unicursal maze only has one path to follow, so there is no ambiguity as to where the user is supposed to go in the maze. A multicursal maze, on the other hand, has branched out paths that lead to unknown situations when first encountered in the maze. 
+
+Claude Shannon’s wooden mouse could navigate the maze because of special electronic relays planted beneath the maze, the magnet in its body and its copper-wire whiskers. The first time through the maze, the mouse could make as many mistakes as it liked, but meanwhile calibrating the electronic relays underneath the maze. So the second time, those relays and the magnet would propel the mouse to go in the correct route.
+
+A maze can mean so much more than confusion. According to the authors, 10 Print is a maze without a particular purpose such as ‘to confuse people’; it is a visual complexity born out of the sheer simplicity of a line of code. 
+
 ### Midterm Project:
 1.Pitch:
 
