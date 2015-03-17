@@ -43,6 +43,8 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Eric Leung [Now with OVER 9000 PARTICLES] (http://gamejolt.com/games/strategy-sim/fly-the-tardis/54457/) | [GitHub] (https://github.com/esl0820/Planetary-Alignment)
 
+- Matthew Conto [Golf with Bulls](http://classes.matthewconto.com/spring-2015/gds/midterm-golf-with-bulls/) | [GitHub](https://github.com/drfuzzyness/Golf-With-Bulls)
+
 ***
 ***
 
