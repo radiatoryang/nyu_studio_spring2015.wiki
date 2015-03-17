@@ -49,6 +49,8 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Max Dumas http://mdumas.io/nyu/midterm | https://github.com/maxdumas/nyu-game-dev-midterm-project
 
+- Alice Guzman [Midsummer Madness](http://crystalxizzle.itch.io/midsummer-madness) | [GitHub] (https://github.com/caitlinguz/Alice-Midterm-Project)
+
 ***
 ***
 
