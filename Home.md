@@ -47,6 +47,8 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Sebastian Herscher [Deliverable - RUN] (https://files.nyu.edu/sph313/public/gamedev/homework/Run.html) | [GitHub](https://github.com/sebastianherscher/GameDevelopment)
 
+- Max Dumas http://mdumas.io/nyu/midterm | https://github.com/maxdumas/nyu-game-dev-midterm-project
+
 ***
 ***
 
