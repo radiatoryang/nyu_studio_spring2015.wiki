@@ -20,6 +20,7 @@ HOMEWORK GOES BELOW HERE OK???
 ### DEVELOP: LINK TO YOUR MIDTERM DELIVERABLE BY MARCH 16... link to a webplayer and a github repo
 ### READING / JOURNAL: read 10PRINT ch. 20
 - and answer the following journal questions in ~100+ words: (1) what is the difference between a unicursal and multicursal maze? (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, (3) can a maze-like structure signify anything other than confusion? how so?
+
 ### RESEARCH: play your assigned roguelike, do a 2 min presentation when we come back from spring break:
 Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): Joao... Don't Starve: Matthew... FTL: Oliver... 868-HACK: Sebastian... Hoplite: Andrew... Minecraft: Max... Civilization (any): Alice... Tower of Guns: Eric... Risk of Rain: Yanfei... XCOM (any): Jerry... Canabalt and Temple Run: Umar... Bejeweled or Tetris: Pearson... Dear Esther: Richard    
     
