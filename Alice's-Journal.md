@@ -1,6 +1,6 @@
-## Week 6? Journal:_10 Print_ ch. 20
+## Week 6(?) Journal:_10 Print_ ch. 20
 
-answer the following journal questions in ~100+ words: (1) what is the difference between a unicursal and multicursal maze? (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, (3) can a maze-like structure signify anything other than confusion? how so?
+A unicursal maze is one that offers one linear path. It poses no challenge or critical thinking but instead offers an opportunity for meditation and introspection. A multicursal maze is one that splits in places and allows for multiple possible solutions, as well as dead ends and false paths. It focuses on the puzzle of finding a clear path from one point to another. Claude Shannon's mechanical mouse learned how to navigate a maze by first zipping through it randomly (activating magnetic relays underneath the maze) until it got to the end, and then following the most direct path as recorded by the relays hidden under the maze. Maze-like structures have different meanings depending on the context in which they are used. A puzzle maze such as those designed to be casual mind-teasers are meant to be confusing and tricky. Alternatively, the maze in Pac-Man is not meant to have a similar, linear solution, but rather acts as an obstacle course through which the player must travel in its entirety without being caught to win. Even more different is the unicursal maze built into the architecture of Christian churches used for meditation rather than any active puzzles. Personally, my favorite maze is the Windows 95 screensaver maze, one that both seems to emulate the mouse laboratory maze as well as offer its own unique brand of soothing meditation.
 
 ## Week 5 Journal: Midterm Pitch & Description
 
