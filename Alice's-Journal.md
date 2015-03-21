@@ -1,3 +1,7 @@
+## Week 6? Journal:_10 Print_ ch. 20
+
+answer the following journal questions in ~100+ words: (1) what is the difference between a unicursal and multicursal maze? (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, (3) can a maze-like structure signify anything other than confusion? how so?
+
 ## Week 5 Journal: Midterm Pitch & Description
 
 Pitch: Play as Puck, a particularly meddlesome fairy, and do what you do best: meddle in the affairs of foolish humans. A Shakespearean puzzle adventure game.
