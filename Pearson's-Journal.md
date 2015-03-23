@@ -48,5 +48,9 @@ An object with collision properties will function as the player.  The player mus
 
 <a href="http://imgur.com/2UFYhHZ"><img src="http://i.imgur.com/2UFYhHZ.jpg" title="source: imgur.com" /></a>
 
+<p>edit: new design, idea based off of antechamber</p>
+
+<a href="http://imgur.com/qmkFmVy"><img src="http://i.imgur.com/qmkFmVy.jpg" title="source: imgur.com" /></a>
+
 <h2>Week 6 </h2>
 In Unicursal mazes, the space is bounded and there is only one path set to traverse.  Without any decision making in the process of navigating through the maze, there is no thought process required of the player.  They can serve as a peaceful walk allowing emotions and thoughts free reign.  Multicursal mazes have multiple paths one can follow, making one more prone to getting lost as one wanders.  Claude Shannon’s mechanical mouse knew how to navigate the maze via electrical relays underneath the maze.  They record the movement of the mouse by sensing it’s whiskers on the walls of the maze, and after the mouse navigates through the maze the first time, the relays record the correct path, allowing the mouse to successfully reach the end of the maze.  Mazes can become confusing when the approach greater complexity, such as text-based adventure games, which can be considered as textual mazes.  Some of these included the “Mammoth Cave” system where the player was put in a maze with many passages to traverse.  However, it may not always be confusing.  Mazes may signify tranquility, and allow the player peace and quiet time alone.  The player may also experience a calming state of tranquility while letting thoughts roam.
