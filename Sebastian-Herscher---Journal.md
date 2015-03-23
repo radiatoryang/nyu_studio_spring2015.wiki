@@ -114,7 +114,7 @@ A maze can represent a lot more than just a confusing structure. It can be chall
 ![SS 1] (http://i.imgur.com/nnesywS.jpg)
 _Resources in red, blocks to break in blue, player in white._
 
-##_Difficulty of the Proc Gen
+##_Difficulty of the Proc Gen_
 
 The difficulty in developing the proc gen for 868-hack definitely lies in the distribution of resources and blocks across the level. The developer definitely had to spend time writing scripts to make sure both the resources and blocks do not get piled up close to each other. One "knob" the developer probably created was the amount of total resources per level, and played with it to increase/decrease difficulty in the game. Another knob the developer probably created was the number of daemons spawned both randomly and from blocks, also to adjust the difficulty of the game.
 
