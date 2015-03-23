@@ -88,3 +88,19 @@ The player can run in the 4 cardinal directions, and make their way down a hallw
 
 ##Photo
 ![Concept Photo](http://i.imgur.com/QFuHcAK.jpg)
+
+
+#**Spring Break**
+
+##Unicursal vs. Multicursal
+
+A unicursal maze is a maze with one singular path, not giving the maze runner a choice of which direction to turn. It's effectively a straight path bent into something that would look like a maze. A multicursal maze has wrong turns, dead ends, and may have multiple start and exit points. 
+
+##Claude Shannon's Mouse
+
+Shannon's mechanical mouse "learned" how to solve a maze perfectly by "saving" the correct route. The first time through the maze, the mouse "blunders randomly" through the maze, eventually finding the exit but chance. The real trick is the array of electronic relays built under the maze, which record the "correct" path the mouse took in the first run. On the second run, the mouse speedily finishes the maze, using the correct path saved by the relays from the previous run.
+
+##A Maze Structure
+
+A maze can represent a lot more than just a confusing structure. It can be challenging in its completion, difficult in its traversal, and satisfying in its shape and form. A maze runner can definitely gain a sense of satisfaction from completing a maze, and can be excited while solving it. 
+
