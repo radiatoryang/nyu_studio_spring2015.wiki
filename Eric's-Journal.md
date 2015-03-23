@@ -33,3 +33,9 @@ Week 5:
 Pitch: Save the Earth from falling into the sun! The planets are in the wrong order, so they're falling into the sun! Put them back into the right order to save the Earth!
 
 Critical Path: The player is a floating box, and can see the sun, and the plants revolving around it. The player will notice the semi-transparent, colored rings, each with a planet following it's path around the sun. The player will notice that the colors of the rings donot currently correspond with the planets' colors, but rather with the colors of different planets. The player will then fly towards one of the planets where text telling the player how to move the planets will appear. As the planets become put in the right order, the text will change to reflect the level of danger each planet faces until all the planets are in the right order.
+
+Week 6/7:
+
+1. A unicursal maze has the player, or extremely lost person, move along one single path, never deviating, such that the player (or lost person) has no choices to make. A multicursal maze, on the other hand, has wrong turns, "deviations" along which the player may find themselves in a dead end, stuck, and even more lost than the last person in this comparison!
+2. The first time the mouse goes through the maze, wrong turns are marked underneath with magnets, which a magnet within the mouse itself trips into place. After "blundering" through the maze the first time around, the second time, all of the magnets are tripped, and the mouse 'knows' the correct course through.
+3. Yes. 10 Print, for instance, doesn't represent confusion, rather, quite the opposite. 10 Print represents the elegance and simplicity of design.
