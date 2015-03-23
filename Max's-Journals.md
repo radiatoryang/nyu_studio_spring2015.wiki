@@ -42,3 +42,9 @@ Esoteric languages are languages that are not designed entirely for a practical 
 
 ### Midterm Game Photo
 ![Concept Photo](http://i.imgur.com/WKnhF2c.jpg)
+
+## Week 6
+
+A unicursal maze has a single available path. It may wind around and form complex patterns, giving it the appearance of a maze, but the traversal of the maze requires no decisions — only one path can ever be traversed. It is impossible to fail a unicursal maze if the path is followed to completion. A multicursal maze has multiple possible paths, and while there may be more than one successful path, there are also paths that do not lead to any exit that are dead ends. 
+
+Claude's Shannon's mouse *Theseus* was able to traverse the maze by recording its decisions. The first time it goes through the maze, it blunders around randomly traversing the maze until it finds the correct path. However, in the process the electronic relays record the decisions that the mouse maze to reach the correct solution. For example, any passage that the mouse traverses twice it then knows not to traverse at all on its second time through. Thus, on its second time through the mouse is able to perfectly traverse the maze.
