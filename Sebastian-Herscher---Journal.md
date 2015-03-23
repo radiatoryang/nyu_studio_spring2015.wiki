@@ -33,7 +33,7 @@
 
 ##_Software Studies vs. Platform Studies_
 
-Software studies focuses on the software behind game development; code architecture, code efficiency, digital space and the like. Platform studies focuses on the hardware behind game development; graphics load, CPU capabilities, etc. Both are relevant to game development, but I'd argue the AAA studios are much more interested in Platform studies than indie studios. In this course, we've been almost exclusively interested in the software side of game dev, and I don't think we'll end up spending much time on hardware. However, Platform Studies is very important for large games, especially those that try to maximize graphics on older platforms (such as Dark Souls 2 on PS3/XBOX360).
+>Software studies focuses on the software behind game development; code architecture, code efficiency, digital space and the like. Platform studies focuses on the hardware behind game development; graphics load, CPU capabilities, etc. Both are relevant to game development, but I'd argue the AAA studios are much more interested in Platform studies than indie studios. In this course, we've been almost exclusively interested in the software side of game dev, and I don't think we'll end up spending much time on hardware. However, Platform Studies is very important for large games, especially those that try to maximize graphics on older platforms (such as Dark Souls 2 on PS3/XBOX360).
 
 > Good reflection. Yes, we won't be spending much time on the platform side of things. We use Unity largely so we can avoid doing that, because it gets into a downright mess. Pre-Unity times were relative dark ages for indies, who couldn't match feature parity with AAA, and OSX and mobile weren't as important as a platform.
 
@@ -43,11 +43,11 @@ Software studies focuses on the software behind game development; code architect
 
 ##_The Commodore64_
 
-The text argues that the main issue between the C64 Emulator and the actual C64 is the hardware. For one, the keyboard for the C64 is significantly different from modern keyboards, having many keys not available on current keyboards (and vice versa). Also, the display resolution and style of an old C64 is _drastically_ different from modern display options. Figure 15.5 is both excessive in its code style and ugly in its display. The 10PRINT code and display is much more concise and elegant.
+>The text argues that the main issue between the C64 Emulator and the actual C64 is the hardware. For one, the keyboard for the C64 is significantly different from modern keyboards, having many keys not available on current keyboards (and vice versa). Also, the display resolution and style of an old C64 is _drastically_ different from modern display options. Figure 15.5 is both excessive in its code style and ugly in its display. The 10PRINT code and display is much more concise and elegant.
 
 ##_Audio_
 
-The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
+>The audio section at the end of the chapter is meant to show how different audio is as compared to graphics. Graphics can be stored in a packed, clean manner, and can be generated at runtime. Audio is a whole other beast; it cannot be "generated" as cleanly and easily as the C64 graphics, and the C64 does not have a pre-built audio system (as compared to the graphics system it has).
 
 > Good reflection on emulator vs. hardware, and audio vs. graphics. I wish you went into a bit more detail with discussing the elegance or lack of elegance in figure 15.5.
 
@@ -58,57 +58,57 @@ The audio section at the end of the chapter is meant to show how different audio
 
 ##_Ports_
 
-I believe a strong port requires a solid transfer of the control system of the game. If in creating a port, a developer eschews the complexity or feel of the control system of the game, the user experience will suffer much more than if the developer reduced another quality, such as graphics. If you've played any of th Assassin's Creed iPhone games, you've experienced the horror of taking a complex combat system and dumbing it down to one or two button presses. 
+>I believe a strong port requires a solid transfer of the control system of the game. If in creating a port, a developer eschews the complexity or feel of the control system of the game, the user experience will suffer much more than if the developer reduced another quality, such as graphics. If you've played any of th Assassin's Creed iPhone games, you've experienced the horror of taking a complex combat system and dumbing it down to one or two button presses. 
 
-The developer also shouldn't force the exact control system of the original game onto the new port; this can also hamper the users enjoyment of the game. When Dark Souls was ported to PC, the keyboard control system was so horrid, the game was virtually unplayable without a PS3 or Xbox360 controller. Lots of users complained about this, and many were unable to play the game because of it.
+>The developer also shouldn't force the exact control system of the original game onto the new port; this can also hamper the users enjoyment of the game. When Dark Souls was ported to PC, the keyboard control system was so horrid, the game was virtually unplayable without a PS3 or Xbox360 controller. Lots of users complained about this, and many were unable to play the game because of it.
 
 
 
 ##_Apple II_
 
-For porting to the Apple II, the developers had to change their code to deal with different values for forward and backward slashes (47 and 92, as compared to the 205/206 previously). Otherwise, the randomly generated map would not look normal at all on the Apple II.
+>For porting to the Apple II, the developers had to change their code to deal with different values for forward and backward slashes (47 and 92, as compared to the 205/206 previously). Otherwise, the randomly generated map would not look normal at all on the Apple II.
 
 ##_Esoteric Languages_
 
-Esoteric languages are coding languages which do not put code development first. Instead, they aim to make some commentary on or example of code, be it about the visual display of the code or the code style itself. Because of this, esoteric languages are commonly very difficult to program in, and aren't used in mainstream production.
+>Esoteric languages are coding languages which do not put code development first. Instead, they aim to make some commentary on or example of code, be it about the visual display of the code or the code style itself. Because of this, esoteric languages are commonly very difficult to program in, and aren't used in mainstream production.
 
 
 
 
 #**Midterm Pitch**
 
-##Conceptual
+##_Conceptual_
 
-A being of light is caught in a desolate castle. The Dark is coming. The light must escape the ever growing dark, and must use the weapons of light to deter its growth.
+>A being of light is caught in a desolate castle. The Dark is coming. The light must escape the ever growing dark, and must use the weapons of light to deter its growth.
 
 
-##Mechanical
+##_Mechanical_
 
-The player can run in the 4 cardinal directions, and make their way down a hallway, or the player can turn [holding down X] and fire arrows at the coming dark [Space]. The arrows will slow down the dark, which has both a base and growing speed, but it will not stop the dark wall completely. The player moves at a significantly slower speed while aiming. While running down the hallway, the player must dodge pits of dark that will greatly slow its movement. 
+>The player can run in the 4 cardinal directions, and make their way down a hallway, or the player can turn [holding down X] and fire arrows at the coming dark [Space]. The arrows will slow down the dark, which has both a base and growing speed, but it will not stop the dark wall completely. The player moves at a significantly slower speed while aiming. While running down the hallway, the player must dodge pits of dark that will greatly slow its movement. 
 
-##Photo
+##_Photo_
 ![Concept Photo](http://i.imgur.com/QFuHcAK.jpg)
 
 
 #**Spring Break: Reading**
 
-##Unicursal vs. Multicursal
+##_Unicursal vs. Multicursal_
 
-A unicursal maze is a maze with one singular path, not giving the maze runner a choice of which direction to turn. It's effectively a straight path bent into something that would look like a maze. A multicursal maze has wrong turns, dead ends, and may have multiple start and exit points. 
+>A unicursal maze is a maze with one singular path, not giving the maze runner a choice of which direction to turn. It's effectively a straight path bent into something that would look like a maze. A multicursal maze has wrong turns, dead ends, and may have multiple start and exit points. 
 
-##Claude Shannon's Mouse
+##_Claude Shannon's Mouse_
 
-Shannon's mechanical mouse "learned" how to solve a maze perfectly by "saving" the correct route. The first time through the maze, the mouse "blunders randomly" through the maze, eventually finding the exit but chance. The real trick is the array of electronic relays built under the maze, which record the "correct" path the mouse took in the first run. On the second run, the mouse speedily finishes the maze, using the correct path saved by the relays from the previous run.
+>Shannon's mechanical mouse "learned" how to solve a maze perfectly by "saving" the correct route. The first time through the maze, the mouse "blunders randomly" through the maze, eventually finding the exit but chance. The real trick is the array of electronic relays built under the maze, which record the "correct" path the mouse took in the first run. On the second run, the mouse speedily finishes the maze, using the correct path saved by the relays from the previous run.
 
-##A Maze Structure
+##_A Maze Structure_
 
-A maze can represent a lot more than just a confusing structure. It can be challenging in its completion, difficult in its traversal, and satisfying in its shape and form. A maze runner can definitely gain a sense of satisfaction from completing a maze, and can be excited while solving it. 
+>A maze can represent a lot more than just a confusing structure. It can be challenging in its completion, difficult in its traversal, and satisfying in its shape and form. A maze runner can definitely gain a sense of satisfaction from completing a maze, and can be excited while solving it. 
 
 #Spring Break: 868-HACK
 
 ##_Game and Proc Gen_
 
-868-HACK is a turn based rogue-like that is available on phone and computer. As the "hacker" you move across an 8 by 8 "data chip" level, aiming to Data Siphon credits and energy while avoiding or defeating the chips protective "daemons". The Proc Gen in 868-hack comes in its distribution of resources across each level, and its placement of larger "score blocks" on the data chip. The goal of the game is to rack up as many points as possible (not necessarily finishing the most levels). 
+>868-HACK is a turn based rogue-like that is available on phone and computer. As the "hacker" you move across an 8 by 8 "data chip" level, aiming to Data Siphon credits and energy while avoiding or defeating the chips protective "daemons". The Proc Gen in 868-hack comes in its distribution of resources across each level, and its placement of larger "score blocks" on the data chip. The goal of the game is to rack up as many points as possible (not necessarily finishing the most levels). 
 
 
 ![SS 1] (http://i.imgur.com/nnesywS.jpg)
@@ -116,7 +116,7 @@ _Resources in red, blocks to break in blue, player in white._
 
 ##_Difficulty of the Proc Gen_
 
-The difficulty in developing the proc gen for 868-hack definitely lies in the distribution of resources and blocks across the level. The developer definitely had to spend time writing scripts to make sure both the resources and blocks do not get piled up close to each other. One "knob" the developer probably created was the amount of total resources per level, and played with it to increase/decrease difficulty in the game. Another knob the developer probably created was the number of daemons spawned both randomly and from blocks, also to adjust the difficulty of the game.
+>The difficulty in developing the proc gen for 868-hack definitely lies in the distribution of resources and blocks across the level. The developer definitely had to spend time writing scripts to make sure both the resources and blocks do not get piled up close to each other. One "knob" the developer probably created was the amount of total resources per level, and played with it to increase/decrease difficulty in the game. Another knob the developer probably created was the number of daemons spawned both randomly and from blocks, also to adjust the difficulty of the game.
 
 ![SS 2] (http://i.imgur.com/bJlHPo1.jpg)
 _Resource/Score in red, skills in blue, daemon in yellow._
