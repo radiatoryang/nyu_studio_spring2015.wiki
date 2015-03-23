@@ -4,6 +4,7 @@
 - [Week 03](#week-03)
 - [Week 04](#week-04)
 - [Week 05](#week-05)
+- [week 06](#week-06)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
@@ -54,5 +55,8 @@ A research facility is about to explode in 5 minutes. You goal is to save all th
 Critical path of this game is shaped by the structure of the facility. Ideally, player need to fully explore the building in order to find all the scientists and at the same time, figure out the right path to get out of the building.
 
 ![](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/IMG_20150303_205143.jpg)
+
+##Week 06
+ Unicursal and multicursal maze are two different mazes in terms of structures. Unicursal maze features single path and multicursal maze features branching-path structures. Claude Shannon’s mechanical mouse itself is very simple: it contains a magnet bar inside and copper-wire whiskers. However, this mouse is guided by a system of electronic relays that switch positions when the mouse’s whiskers touch corresponding walls in the maze above. At the first time, the mechanical mouse blunders randomly, propelled by its magnet, flipping the relays underneath whenever it encountered a passage.The second time, since the relays underneath records the correct route, the mouse will go through maze easily. Beyond the confusion, maze-like structure can also signify decoration. For example, Hedge mazes afford decoration in a garden.
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
