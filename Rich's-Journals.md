@@ -43,9 +43,9 @@ Esoteric programming languages exist because people are inherently lonely, empty
 #Week5
 ![Here is the sketch](https://files.nyu.edu/rwc250/public/midterm_sketch/shankProto.JPG)
 
-        A game of hygiene and violence. You and your toothbrush must teach them all, and escape this prison.
+A game of hygiene and violence. You and your toothbrush must teach them all, and escape this prison.
 
-	In this game the player moves using WASD. The player can attack by left clicking when facing an opponent in melee range. First the player must go down the main hallway and kill 14 prison guards. This will cause them to gain a key. This key will open the door into the main room. In the main room there are 86 enemies. The player wins the game by killing all of the enemies, 100 in total. 
+In this game the player moves using WASD. The player can attack by left clicking when facing an opponent in melee range. First the player must go down the main hallway and kill 14 prison guards. This will cause them to gain a key. This key will open the door into the main room. In the main room there are 86 enemies. The player wins the game by killing all of the enemies, 100 in total. 
 
 ***
 
