@@ -40,6 +40,8 @@ Binding of Issac: Batu... Cardinal Quest (1 or 2): Shaun... Oregon Trail (any): 
 
 - Batu Aytemiz: [Midterm](http://i6.cims.nyu.edu/~ba921/gd_assignments/presentation/build.html) | [Github] (https://github.com/batu/templeraider)
 
+- Rich: [Midterm](https://files.nyu.edu/rwc250/public/midterm_build/builds.html) | [Github]
+
 - Jerry(Zeyuan) Hu: [Midterm explosion] (https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/Builds.html) | [GitHub] (https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW5)
 
 - Andrew Cualing: [Midterm Project] (twillsky.itch.io/midterm-prototype) | [GitHub] (https://github.com/cualiand/MidtermPrototype)
