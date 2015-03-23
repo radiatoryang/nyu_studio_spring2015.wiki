@@ -1,3 +1,10 @@
+## Week 6
+The difference between a unicursal maze and a multicursal maze is the amount of paths they offer. A unicursal maze offers a single path that you can traverse where you do not have a choice in which way to turn. A multicursal maze on the other hand opens up the opportunity for making false turns, dead ends and multiple.
+
+The first time the mechanical mouse wanders randomly using powered by magnets until it finds the exit. However the second time it completes the maze without any blunders because the first run recorded in a system of electronic relays that switch positions when the mouses whiskers touch the corresponding walls. 
+
+While reading the chapter the differences between a multicursal maze and a unicursal maze reminded me the differences in a linear storyine vs a branching storyline. In a linear story there is no decisions for the player to make  vs a branching storyline some choices of the player affects the path. A maze can be another representation style for this.
+
 ## Week 4
 The text compares porting a piece of code to translating a poem. It is very important to decide which aspects of the original piece of code the “porter / translator” decides to preserve as retaining all the  aspects might not always be an available option due to hardware and software limitations. A good port in game development aspect would be one that tries to make use of what is available in the newer systems to recreate the experience as a whole. This does not mean everything should be kept identical, as seen in the examples given in the text, in order to keep a similar maze the authors of 10print use different characters to create 10print in Apple II. The reason behind changing the ascii characters is that it had a different mapping for characters. The result of this is a maze that looks different and a line of code that is less elegant than the original.
 
