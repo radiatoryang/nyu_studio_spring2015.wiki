@@ -110,8 +110,16 @@ A maze can represent a lot more than just a confusing structure. It can be chall
 
 868-HACK is a turn based rogue-like that is available on phone and computer. As the "hacker" you move across an 8 by 8 "data chip" level, aiming to Data Siphon credits and energy while avoiding or defeating the chips protective "daemons". The Proc Gen in 868-hack comes in its distribution of resources across each level, and its placement of larger "score blocks" on the data chip. The goal of the game is to rack up as many points as possible (not necessarily finishing the most levels). 
 
-![An 868-hack level] (http://i.imgur.com/nnesywS.jpg)
+
+![SS 1] (http://i.imgur.com/nnesywS.jpg)
 _Resources in red, blocks to break in blue, player in white._
+
+##_Difficulty of the Proc Gen
+
+The difficulty in developing the proc gen for 868-hack definitely lies in the distribution of resources and blocks across the level. The developer definitely had to spend time writing scripts to make sure both the resources and blocks do not get piled up close to each other. One "knob" the developer probably created was the amount of total resources per level, and played with it to increase/decrease difficulty in the game. Another knob the developer probably created was the number of daemons spawned both randomly and from blocks, also to adjust the difficulty of the game.
+
+![SS 2] (http://i.imgur.com/bJlHPo1.jpg)
+_Resource/Score in red, skills in blue, daemon in yellow._
 
 
 
