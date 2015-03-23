@@ -2,7 +2,7 @@
 
 ##_The Door Problem_
 
-While reading this article, I was most struck with how deep specialization goes at a big company. Having an engineer (or potentially a team of engineers) working on just one small piece of a game seems very foreign to me, but it makes sense. The dev role that stuck out the most to me is the Monetization Designer - at first, I reeled back at the thought that AAA companies would utilize micro-transactions, but they are becoming part of big name games (see AC:Unity). I'd most enjoy working as a game-play programmer, and least enjoy working as a sound designer. 
+    While reading this article, I was most struck with how deep specialization goes at a big company. Having an engineer (or potentially a team of engineers) working on just one small piece of a game seems very foreign to me, but it makes sense. The dev role that stuck out the most to me is the Monetization Designer - at first, I reeled back at the thought that AAA companies would utilize micro-transactions, but they are becoming part of big name games (see AC:Unity). I'd most enjoy working as a game-play programmer, and least enjoy working as a sound designer. 
 
 ##_Game Development_
 
