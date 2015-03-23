@@ -2,7 +2,7 @@
 
 A unicursal maze is a maze in which there is only one path or route to take through it. A multicursal maze offers many branching paths that connect together. This type of maze provides the opportunity to explore, get lost, and ultimately succeed in discovering the correct path to take.
 
-The mechanical mouse in Claude Shannon's maze had copper whiskers. Whenever these whiskers touched the metal walls, it would send a signal to a group of electrical relays below the maze that would switch positions. The first time through the maze, the mechanical mouse is essentially programming the relays to fall into the correct positions. This allows for the mouses's second time through the maze to be a straight run through of the maze without any detours or mistakes.
+The mechanical mouse in Claude Shannon's maze had copper whiskers. Whenever these whiskers touched the metal walls, it would send a signal to a group of electrical relays below the maze that would switch positions. The first time through the maze, the mechanical mouse is essentially programming the relays to fall into the correct positions. This allows for the mouses's second time through to be a straight run of the maze without any detours or mistakes.
 
 A maze-like structure might also signify feelings of exploration, accomplishment, and mastery. These feelings manifest through a person's ability to run a maze multiple times, and learning more each time through which paths are false and which lead to the goal or exit. Looking at maze-like structures from the perspective of maze-makers/architects might also signify feelings of creation and creativity in that creation. 
 
