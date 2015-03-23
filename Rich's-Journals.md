@@ -49,7 +49,9 @@ Esoteric programming languages exist because people are inherently lonely, empty
 
 (1) what is the difference between a unicursal and multicursal maze? 
  A unicursal maze has one path. There are no choices for the maze goer, but to follow this path. A multicursal maze has multiple cursurals. The maze goes has choice. They can turn down multiple paths. These paths can be dead ends.
+
 (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, 
 The mechanical mouse essentially knows how to navigate the maze through trial and error. Magnets are used to mark the wrong turns. The first go through the mouse makes every mistake possible and in a weird way makes a map. On the second run through the mouse makes no mistakes because the dead ends are already marked.
+
 (3) can a maze-like structure signify anything other than confusion? how so?
 Yes, All games are pretty much mazes in which stuff happens. A level can have one path or multiple paths, they do not necessarily need to be hidden or pretend to be something they or not, but within them the ludic elements of the game can occur. The complexity of the maze itself can add to these elements, to the mood or to a narrative.
