@@ -6,7 +6,7 @@
 
 ##_Game Development_
 
-In my opinion, the term "game development" encompasses taking a thought (game design) and giving it form (the game). It differs so much from design, in that the developer is lackey to his/her tools. A truly rounded game developer needs to have a large toolset (or in the case of AAA, an extremely specific and specialized one). I'd say part of game development is easy; a developer can glean immense satisfaction from creating and innovating. I'd also say part of game development is ridiculously hard; a developer is bound by his/her code, engine, idea, and need to iterate on a model. The act can be frustrating or liberating. 
+>In my opinion, the term "game development" encompasses taking a thought (game design) and giving it form (the game). It differs so much from design, in that the developer is lackey to his/her tools. A truly rounded game developer needs to have a large toolset (or in the case of AAA, an extremely specific and specialized one). I'd say part of game development is easy; a developer can glean immense satisfaction from creating and innovating. I'd also say part of game development is ridiculously hard; a developer is bound by his/her code, engine, idea, and need to iterate on a model. The act can be frustrating or liberating. 
 
 > ROBERT: Why wouldn't you want to be a sound designer? I hope you take the opportunity in this class to try doing some sound design! You may realize you actually like it, or at the very least, you'll enjoy / appreciate it more? Good reflection on emotions.
 
@@ -16,20 +16,20 @@ In my opinion, the term "game development" encompasses taking a thought (game de
 
 ##_The 10 in 10Print_
 
-The 10 was used to increment code line numbers by 10, rather than 1, so that a programmer could add and edit lines of code later. While sounding useful, it's actually a bit restrictive in nature; the programmer is bound by a maximum of 9 lines of "editable" code. Also, nowadays we have phenomenal IDEs, which make managing and moving around code much easier, so having a restriction like the 10 seems archaic.
+>The 10 was used to increment code line numbers by 10, rather than 1, so that a programmer could add and edit lines of code later. While sounding useful, it's actually a bit restrictive in nature; the programmer is bound by a maximum of 9 lines of "editable" code. Also, nowadays we have phenomenal IDEs, which make managing and moving around code much easier, so having a restriction like the 10 seems archaic.
 
 ##_What does the code mean?_
 
-10 PRINT CHR$(205.5+RND(1)); : GOTO 10
+>10 PRINT CHR$(205.5+RND(1)); : GOTO 10
 
-RND(1) randomly produces a number between 0 and 1.
-CHR$() changes an int value into a character. 
-205.5 gets rounded down on use to 205. 
-So, CHR$(205.5 + RND(1)) becomes one of the two: CHR$(205) or CHR$(206).
-PRINT prints the character created by CHR$(). 
-GOTO 10 tells the computer to return to the start of line 10.
+>RND(1) randomly produces a number between 0 and 1.
+>CHR$() changes an int value into a character. 
+>205.5 gets rounded down on use to 205. 
+>So, CHR$(205.5 + RND(1)) becomes one of the two: CHR$(205) or CHR$(206).
+>PRINT prints the character created by CHR$(). 
+>GOTO 10 tells the computer to return to the start of line 10.
 
-This code will create a map of \ and /, randomly generated, infinitely!
+>This code will create a map of \ and /, randomly generated, infinitely!
 
 ##_Software Studies vs. Platform Studies_
 
