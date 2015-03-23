@@ -1,3 +1,11 @@
+**Week 6 Journal**
+
+Unicursal mazes have a single critical path, without the branching choices of a multicursal one. That's about it, one path vs many paths.
+
+Claude Shannon's mouse technically navigated a maze without AI, by flipping magnets under the maze that led to wrong ends, allowing it to navigate it perfectly the next time through. So it didn't "know" how to solve it, but it was a kind of early example of machine learning.  
+
+Mazes can contain recombinant or intelligent patterns, within chaotic structures there can be specific designs. On top of sub-sections of a maze with particular puzzles or variable solutions, a framework of these can be designed specifically to fit together in a certain way. What I'm leading into is that these kinds of signifiers are present and meaningful in procedural game design, where you're trying to build the most interesting interactions with randomness and uncertainty. You can still build non-random pieces and fit them together in some predetermined ways, but for a game or maze with randomness to be well designed in traditional terms, you have to sort out the confusion.
+
 **Week 5 Journal**
 
 Pitch: Engage in a battle to the death with a huge dragon. The dragon deploys various attacks, the results of which afford the player a means of defeating it.
