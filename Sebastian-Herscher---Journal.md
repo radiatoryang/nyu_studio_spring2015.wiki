@@ -2,7 +2,7 @@
 
 ##_The Door Problem_
 
-    While reading this article, I was most struck with how deep specialization goes at a big company. Having an engineer (or potentially a team of engineers) working on just one small piece of a game seems very foreign to me, but it makes sense. The dev role that stuck out the most to me is the Monetization Designer - at first, I reeled back at the thought that AAA companies would utilize micro-transactions, but they are becoming part of big name games (see AC:Unity). I'd most enjoy working as a game-play programmer, and least enjoy working as a sound designer. 
+While reading this article, I was most struck with how deep specialization goes at a big company. Having an engineer (or potentially a team of engineers) working on just one small piece of a game seems very foreign to me, but it makes sense. The dev role that stuck out the most to me is the Monetization Designer - at first, I reeled back at the thought that AAA companies would utilize micro-transactions, but they are becoming part of big name games (see AC:Unity). I'd most enjoy working as a game-play programmer, and least enjoy working as a sound designer. 
 
 ##_Game Development_
 
@@ -90,7 +90,7 @@ The player can run in the 4 cardinal directions, and make their way down a hallw
 ![Concept Photo](http://i.imgur.com/QFuHcAK.jpg)
 
 
-#**Spring Break**
+#**Spring Break: Reading**
 
 ##Unicursal vs. Multicursal
 
@@ -103,4 +103,15 @@ Shannon's mechanical mouse "learned" how to solve a maze perfectly by "saving" t
 ##A Maze Structure
 
 A maze can represent a lot more than just a confusing structure. It can be challenging in its completion, difficult in its traversal, and satisfying in its shape and form. A maze runner can definitely gain a sense of satisfaction from completing a maze, and can be excited while solving it. 
+
+#Spring Break: 868-HACK
+
+##_Game and Proc Gen_
+
+868-HACK is a turn based rogue-like that is available on phone and computer. As the "hacker" you move across an 8 by 8 "data chip" level, aiming to Data Siphon credits and energy while avoiding or defeating the chips protective "daemons". The Proc Gen in 868-hack comes in its distribution of resources across each level, and its placement of larger "score blocks" on the data chip. The goal of the game is to rack up as many points as possible (not necessarily finishing the most levels). 
+
+![An 868-hack level] (http://i.imgur.com/nnesywS.jpg)
+_Resources in red, blocks to break in blue, player in white._
+
+
 
