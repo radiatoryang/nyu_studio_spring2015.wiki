@@ -48,3 +48,6 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
 - let us press [R] in-game to re-generate a map
 - with UI text objects, name your procedural generation system ("AwesomeGen", "RichardGen", etc.) and display a tooltip that tells us we can press [R]
 - publish as a webplayer
+
+## MORE INFORMATION:
+This is adapted from the Vlambeer method used for Nuclear Throne. http://www.vlambeer.com/2013/04/02/random-level-generation-in-wasteland-kings/
