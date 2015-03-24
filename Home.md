@@ -21,6 +21,7 @@ HOMEWORK GOES BELOW HERE OK???
 ### DEVELOP: build a procedural dungeon generator
 - follow the steps in https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-9:-Instantiating-in-patterns
 - export a webplayer and let us randomly generate new levels
+
 ### WEEK 9 GENERATORS GO BELOW HERE
 
 * example
