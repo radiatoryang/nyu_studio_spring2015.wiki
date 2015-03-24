@@ -8,20 +8,32 @@ Make the following modules / tileset in Maya. Make sure you model on the grid so
 ## 2) make modules into prefabs in Unity
 Drag the wall and floor objects into a scene, then make them into prefabs. Make sure they have Box Colliders.
 
-## 3) make a new script called "PathInstantiate.cs", testing in-game after you finish each section
-Translate the following pseudo-code into C# code:
-     `// put this on an object, it will move around and drop floor modules like breadcrumbs
+## 3) make a new script called "PathInstantiate.cs", and translate this pseudocode:
 
-UPDATE:
-If counter is less than 50, then:
-    Generate random number from 0-100
-    If number is less than 10, then turn left
-    ... Else if number is 10-20, then turn right.
-    Instantiate a floor tile
-    Move forward 5 units
-    Increment counter
-`
+    // put this on a small cube, it will move around and drop floor modules like breadcrumbs
+    UPDATE:
+    If counter is less than 50, then:
+        Generate random number from 0.0f to 1.0f
+        If number is less than 0.1f, then rotate 90 degrees
+        ... Else if number is 0.1f-0.2f, then rotate -90 degrees
+        Instantiate a floor tile prefab at current position
+        Move forward (with respect to rotation) by 5 units
+        Increment counter
+    End If
+    // when you are done, make sure you test this and it's working
 
-## 4) make a new script called "GridInstantiate.cs", testing in-game after you finish each section
-Translate the following pseudo-code into C# code:
+## 4) make a new script called "GridInstantiate.cs", and translate this pseudocode
 
+    // put this on a small cube, it will instantiate a grid of 5x5 floors with random walls
+    START:
+    for ( integer X starts at zero; as long as X is less than 5; increment X):
+        for ( integer Z starts at zero; as long as Z is less than 5; increment Z):
+            Generate a temporary Vector3 "pos" of (X, 0, Z)
+            70% chance to instantiate a floor tile prefab at "pos"
+            20% chance to instantiate a wall tile prefab at "pos"
+            10% chance to instantiate nothing
+    // when you are done, make sure you test this and it's working
+
+## 5) connect the two systems
+- make a PathInstantiate prefab that has a 20% chance of creating a GridInstantiate prefab
+- make a PathInstantiate prefab that has a 10% chance of creating another PathInstantiate prefab
