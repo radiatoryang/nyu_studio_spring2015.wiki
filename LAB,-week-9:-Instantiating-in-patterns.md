@@ -31,8 +31,8 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
         for ( integer Z starts at zero; as long as Z is less than 5; increment Z):
             Generate a temporary Vector3 "pos" of "(X, 0, Z) + current position"
             70% chance to instantiate a floor tile prefab at "pos"
-            20% chance to instantiate a wall tile prefab at "pos"
-            10% chance to instantiate nothing
+            25% chance to instantiate a wall tile prefab at "pos"
+            5% chance to instantiate nothing
     Destroy self
     // when you are done, make sure you test this and it's working
 
