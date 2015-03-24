@@ -17,7 +17,13 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
-### READING / JOURNAL: read 10PRINT ch. 30
+
+### READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
+write 100+ word journal that answers:
+- what does figure 30.4 depict, and why did they include it here?
+- what point are they trying to make with figure 30.5? do you agree?
+- how are needlecraft and computer programming similar? in what ways?
+
 ### DEVELOP: build a procedural dungeon generator
 - follow the steps in https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-9:-Instantiating-in-patterns
 - export a webplayer and let us randomly generate new levels
