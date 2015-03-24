@@ -14,12 +14,13 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
     UPDATE:
     If counter is less than 50, then:
         Generate random number from 0.0f to 1.0f
-        If number is less than 0.1f, then rotate 90 degrees
-        ... Else if number is 0.1f-0.2f, then rotate -90 degrees
+        If number is less than 0.25f, then rotate 90 degrees
+        ... Else if number is 0.25f-0.5f, then rotate -90 degrees
         Instantiate a floor tile prefab at current position
         Move forward (with respect to rotation) by 5 units
         Increment counter
-    End If
+    Else
+        Destroy self
     // when you are done, make sure you test this and it's working
 
 ## 4) make a new script called "GridInstantiate.cs", and translate this pseudocode
@@ -28,12 +29,22 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
     START:
     for ( integer X starts at zero; as long as X is less than 5; increment X):
         for ( integer Z starts at zero; as long as Z is less than 5; increment Z):
-            Generate a temporary Vector3 "pos" of (X, 0, Z)
+            Generate a temporary Vector3 "pos" of "(X, 0, Z) + current position"
             70% chance to instantiate a floor tile prefab at "pos"
             20% chance to instantiate a wall tile prefab at "pos"
             10% chance to instantiate nothing
+    Destroy self
     // when you are done, make sure you test this and it's working
 
 ## 5) connect the two systems
-- make a PathInstantiate prefab that has a 20% chance of creating a GridInstantiate prefab
-- make a PathInstantiate prefab that has a 10% chance of creating another PathInstantiate prefab
+- edit PathInstantiate prefab to have a 10% chance of creating a GridInstantiate prefab
+- edit PathInstantiate prefab to have a 10% chance of creating another PathInstantiate prefab
+- edit PathInstantiate prefab to be a trigger, and OnTriggerEnter it will delete any object that enters it (why?)
+- tune your entire system to create a "dungeon" with long straight hallways, and rooms that are randomly 5x5 or 10x10... how would you do that?
+
+## 6) setup your game camera to visualize it properly
+- move the game camera to a location high above the world, pointing down, so we can see the entire map
+- change the default Unity colors
+- let us press [R] in-game to re-generate a map
+- with UI text objects, name your procedural generation system ("AwesomeGen", "RichardGen", etc.) and display a tooltip that tells us we can press [R]
+- publish as a webplayer
