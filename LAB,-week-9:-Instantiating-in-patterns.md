@@ -10,7 +10,17 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
 
 ## 3) make a new script called "PathInstantiate.cs", testing in-game after you finish each section
 Translate the following pseudo-code into C# code:
-``
+`// put this on an object, it will move around and drop floor modules like breadcrumbs
+
+UPDATE:
+If counter is less than 50, then:
+    Generate random number from 0-100
+    If number is less than 10, then turn left
+    ... Else if number is 10-20, then turn right.
+    Instantiate a floor tile
+    Move forward 5 units
+    Increment counter
+`
 
 ## 4) make a new script called "GridInstantiate.cs", testing in-game after you finish each section
 Translate the following pseudo-code into C# code:
