@@ -37,13 +37,13 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
     // when you are done, make sure you test this and it's working
 
 ## 5) connect the two systems
-- edit PathInstantiate prefab to have a 10% chance of creating a GridInstantiate prefab
-- edit PathInstantiate prefab to have a 10% chance of creating another PathInstantiate prefab
+- edit PathInstantiate prefab to have a ___% chance of creating a GridInstantiate prefab
+- edit GridInstantiate prefab to have a ___% chance of creating another PathInstantiate prefab
 - edit PathInstantiate prefab to be a trigger, and OnTriggerEnter it will delete any object that enters it (why?)
-- tune your entire system to create a "dungeon" with long straight hallways, and rooms that are randomly 5x5 or 10x10... how would you do that?
+- in Start for each script, randomize the % chances (and any other parameter) with certain bounds... make sure the system will sometimes produce lots of rooms or lots of hallways, lots of bendy hallways or lots of straight hallways, big rooms and small rooms, etc.
 
 ## 6) setup your game camera to visualize it properly
-- move the game camera to a location high above the world, pointing down, so we can see the entire map
+- move the game camera to a location high above the world, and point it down, so we can see the entire map
 - change the default Unity colors
 - let us press [R] in-game to re-generate a map
 - with UI text objects, name your procedural generation system ("AwesomeGen", "RichardGen", etc.) and display a tooltip that tells us we can press [R]
