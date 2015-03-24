@@ -16,6 +16,21 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+# WEEK 9: INSTANTIATION / PROC-GEN LAB
+### READING / JOURNAL: read 10PRINT ch. 30
+### DEVELOP: build a procedural dungeon generator
+- follow the steps in https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-9:-Instantiating-in-patterns
+- export a webplayer and let us randomly generate new levels
+### WEEK 9 GENERATORS GO BELOW HERE
+
+* example
+    
+    
+
+***
+     
+***
+      
 # WEEK 6/7: MIDTERM PROJECT DELIVERABLE
 ### DEVELOP: LINK TO YOUR MIDTERM DELIVERABLE BY MARCH 16... link to a webplayer and a github repo
 ### READING / JOURNAL: read 10PRINT ch. 20
