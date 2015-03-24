@@ -49,5 +49,9 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
 - with UI text objects, name your procedural generation system ("AwesomeGen", "RichardGen", etc.) and display a tooltip that tells us we can press [R]
 - publish as a webplayer
 
+## 7) art-pass
+- in Maya, add additional geometry on top of your floor tile, based on one of the designs from 10PRINT pg. 73 in the "Regularity" chapter (pg. 87 in PDF)
+- adjust any floor tile instantiation code to randomly rotate the clone 0-270 degrees on Y axis, thus producing your own 10PRINT variant, kind of
+
 ## MORE INFORMATION:
 This is adapted from the Vlambeer method used for Nuclear Throne. http://www.vlambeer.com/2013/04/02/random-level-generation-in-wasteland-kings/
