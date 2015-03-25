@@ -29,7 +29,7 @@ Drag the wall and floor objects into a scene, then make them into prefabs. Make 
     START:
     for ( integer X starts at zero; as long as X is less than 5; increment X):
         for ( integer Z starts at zero; as long as Z is less than 5; increment Z):
-            Generate a temporary Vector3 "pos" of "(X, 0, Z) + current position"
+            Generate a temporary Vector3 "pos" of "(X * 5, 0, Z * 5) + current position"
             70% chance to instantiate a floor tile prefab at "pos"
             25% chance to instantiate a wall tile prefab at "pos"
             5% chance to instantiate nothing
