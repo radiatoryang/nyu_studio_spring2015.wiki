@@ -31,6 +31,7 @@ write 100+ word journal that answers:
 ### WEEK 9 GENERATORS GO BELOW HERE
 
 - Sebastian Herscher [WebPlayer] (https://files.nyu.edu/sph313/public/gamedev/homework/LevelGen.html) | [GitHub](https://github.com/sebastianherscher/NEAT)
+- Max Dumas http://mdumas.io/nyu/procedural | https://github.com/maxdumas/gamedev-week9
     
     
 
