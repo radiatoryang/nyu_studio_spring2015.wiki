@@ -50,3 +50,11 @@ A unicursal maze has a single available path. It may wind around and form comple
 Claude's Shannon's mouse *Theseus* was able to traverse the maze by recording its decisions. The first time it goes through the maze, it blunders around randomly traversing the maze until it finds the correct path. However, in the process the electronic relays record the decisions that the mouse maze to reach the correct solution. For example, any passage that the mouse traverses twice it then knows not to traverse at all on its second time through. Thus, on its second time through the mouse is able to perfectly traverse the maze.
 
 I would argue a maze actually provides a lot of structure to an otherwise unstructured space. It compartmentalizes everything and defines discrete paths, and if there is a goal, it delineates at least one exact path that will lead directly to the goal.
+
+## Week 7
+
+Figure 30.4 depicts an early revolution in computer memory design called magnetic core memory, which aligned magnets in a grid and changed their magnetic fields as a way to store information. The authors included this as an example of the friendliness of the grid to humans. As the author says, "The grid is an essential geometry of computation." The regularity of the grid makes it intuitive to reason about, which is why we choose to structure many of our most complex creations using the grid.
+
+The point Figure 30.5 is trying to make is that aligning the characters output by 10 PRINT into a grid is a key aspect of our ability to immediately interpret its results as something interesting and deep. When they are aligned into a single column, we lose almost all of our ability to perceive the gestalt the author talks about — what we're left with is just an infinite succession of diagonal lines.
+
+Needlecraft and computer programming are similar in that the two of them both formalize distinct unitary processes that can be repeated to generate surprising results. In the same way that a herringbone pattern in weaving is a simple motion repeated countlessly to form a much larger complete picture, generation in computer programming is often a product of the same aggregation of the results of simple repeated instructions.
