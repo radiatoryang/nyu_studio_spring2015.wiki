@@ -1,3 +1,4 @@
+![hot jifs in your area](https://i.imgur.com/oXxTj5g.gif)
 ##Table of Contents
 - [Week 1 - 2/02](#week-1-journal)
 - [Week 2 - 2/09](#week-2-journal---10print---ch10)
