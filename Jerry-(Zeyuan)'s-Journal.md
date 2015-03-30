@@ -5,6 +5,7 @@
 - [Week 04](#week-04)
 - [Week 05](#week-05)
 - [week 06](#week-06)
+- [week 07](#week-07)
 
 ##Week 01
 > First, read Liz England's "The Door Problem" -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
@@ -58,5 +59,13 @@ Critical path of this game is shaped by the structure of the facility. Ideally, 
 
 ##Week 06
  Unicursal and multicursal maze are two different mazes in terms of structures. Unicursal maze features single path and multicursal maze features branching-path structures. Claude Shannon’s mechanical mouse itself is very simple: it contains a magnet bar inside and copper-wire whiskers. However, this mouse is guided by a system of electronic relays that switch positions when the mouse’s whiskers touch corresponding walls in the maze above. At the first time, the mechanical mouse blunders randomly, propelled by its magnet, flipping the relays underneath whenever it encountered a passage.The second time, since the relays underneath records the correct route, the mouse will go through maze easily. Beyond the confusion, maze-like structure can also signify decoration. For example, Hedge mazes afford decoration in a garden.
+
+### READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
+write 100+ word journal that answers:
+- what does figure 30.4 depict, and why did they include it here?
+- what point are they trying to make with figure 30.5? do you agree?
+- how are needlecraft and computer programming similar? in what ways?
+
+figure 30.4 depicts a grid of ferrite rings called core memory, which shows that the grid is essential to the design of the computer. This point is further established in figure 30.5. Without semicolon, the output does not form a maze and the vibrant patterns that encourages our eyes to dance across the screen is not established. I agree with the point mainly because the pattern of the maze cannot be well observed if the 10Print without semicolon. Needlecraft and computer programming are similar in the sense that they are both about procedure. Needlecraft requires certain procedure to craft a piece and programming requires certain procedure (ie syntax and algorithm) to construct a program.
 
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
