@@ -43,7 +43,7 @@ write 100+ word journal that answers:
 
 - Pearson Yam [PearsonGen] (http://pearthefruit.itch.io/instantiate) | [github] (https://github.com/pearthefruit/Instantiate2)
 
-- Oliver Garcia-Borg [GeneratorThing] (http://sites.bxmc.poly.edu/~olivergarciaborg/mapGenerator/MapGenerator.html)
+- Oliver Garcia-Borg [GeneratorThing] (http://sites.bxmc.poly.edu/~olivergarciaborg/mapGenerator/MapGenerator.html) | [HitGub](https://github.com/oligb/ProceduralDungeon)
     
 - Alice Guzman [Proc Gen Thing] (http://crystalxizzle.itch.io/procedural-roguelike?secret=GYhI3LKm9jgtNTJmsCHA3nc4g) | [github] (https://github.com/caitlinguz/Alice-Procedural-Roguelike)
 
