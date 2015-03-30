@@ -1,3 +1,13 @@
+**Week 9 Entry: "30: Regularity"**
+
+Figure 30.4 depicts a grid of ferrite rings that was referred to as core memory. It was made in the 1950s and was considered a more reliable way of computing. Each ring in the grid can store a bit of information and because the machine uses magnets, it can work with or without the use of power. It is an example of how grids, patterns, and repetition can influence the design and function of computation, which is an important aspect to consider when examining the 10 PRINT code.
+ 
+With figure 30.5, the importance of the grid pattern in the 10 PRINT code is revealed. Without the semicolon that tells the code to print each character right after the one the precedes it, the maze like appearance of 10 PRINT is lost. The repetition of the characters that is written into the code is just as important as the calling of specific characters or the randomness in which these characters are printed. 
+
+Needlecraft uses grids and patterns much like computer programming does. The two also often involve executing a list of actions in a set order to achieve a specific end result or aesthetic property. This is very similar particularly to how 10 PRINT works and creates its maze like image. 
+
+
+
 **Week 6/7 Entry: "20: Mazes"**
 
 A unicursal maze is a maze in which there is only one path or route to take through it. A multicursal maze offers many branching paths that connect together. This type of maze provides the opportunity to explore, get lost, and ultimately succeed in discovering the correct path to take.
