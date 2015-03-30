@@ -126,7 +126,7 @@ _Resource/Score in red, skills in blue, daemon in yellow._
 
 ##_Magnetic Core Memory_
 
->30.4 shows an implementation of magnetic core memory. 10_PRINT includes it to connect its discussion of maze and grid like structures and how computer memory had roots in those structures. 30.5 is trying to show that a maze (in this case the 10_PRINT maze) cannot consist of one iteration, or it cannot be made out of one individual column; it would be a pattern instead of a maze then. Mazes need both multiple iterations in its creation, and randomness. 
+>30.4 shows an implementation of magnetic core memory. 10_PRINT includes it to connect its discussion of maze and grid like structures and how computer memory had roots in those structures. 30.5 is trying to show that a maze (in this case the 10_PRINT maze) cannot consist of one iteration, or it cannot be made out of one individual column; it would be a pattern instead of a maze then. Mazes need both repetition in its creation, and randomness. 
 
 ##_Needlework and Programming_
 
