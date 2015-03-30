@@ -60,6 +60,7 @@ Critical path of this game is shaped by the structure of the facility. Ideally, 
 ##Week 06
  Unicursal and multicursal maze are two different mazes in terms of structures. Unicursal maze features single path and multicursal maze features branching-path structures. Claude Shannon’s mechanical mouse itself is very simple: it contains a magnet bar inside and copper-wire whiskers. However, this mouse is guided by a system of electronic relays that switch positions when the mouse’s whiskers touch corresponding walls in the maze above. At the first time, the mechanical mouse blunders randomly, propelled by its magnet, flipping the relays underneath whenever it encountered a passage.The second time, since the relays underneath records the correct route, the mouse will go through maze easily. Beyond the confusion, maze-like structure can also signify decoration. For example, Hedge mazes afford decoration in a garden.
 
+##Week 07
 ### READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
 write 100+ word journal that answers:
 - what does figure 30.4 depict, and why did they include it here?
