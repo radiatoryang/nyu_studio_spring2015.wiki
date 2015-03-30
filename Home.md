@@ -35,7 +35,7 @@ write 100+ word journal that answers:
 - Shaun Bandrowski: [Generator](https://dl.dropboxusercontent.com/u/42321394/LabTest.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek9)
 - Joao Silveira [TilesYo](http://dreadmorrison.itch.io/random-level-generator)|[Github](https://github.com/dreadmorrison/ProcGenDemoFinal)
     
-- Jerry Hu |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW6)
+- Jerry Hu [Gen](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW6/Builds.html) |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW6)
     
 
 ***
