@@ -37,6 +37,8 @@ write 100+ word journal that answers:
     
 - Jerry Hu [Gen](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW6/Builds.html) |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW6)
 
+- Rich [FloorPoopers](https://files.nyu.edu/rwc250/public/proc_gen/Assets.html0 | [GitHub]
+
 - Andrew Cualing [AndrewGen](http://twillsky.itch.io/procedural-generation) | [GitHub](https://github.com/cualiand/ProceduralGeneration)
 
 - Matthew Conto [SuperDunGen](http://classes.matthewconto.com/spring-2015/gds/hw09-generators/) | [GitHub](https://github.com/drfuzzyness/SuperDunGen)
