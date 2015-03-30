@@ -122,4 +122,14 @@ _Resources in red, blocks to break in blue, player in white._
 _Resource/Score in red, skills in blue, daemon in yellow._
 
 
+#**Week 9: Reading**
+
+##_Magnetic Core Memory_
+
+>30.4 shows an implementation of magnetic core memory. 10_PRINT includes it to connect its discussion of maze and grid like structures and how computer memory had roots in those structures. 30.5 is trying to show that a maze (in this case the 10_PRINT maze) cannot consist of one iteration, or it cannot be made out of one individual column; it would be a pattern instead of a maze then. Mazes need both multiple iterations in its creation, and randomness. 
+
+##_Needlework and Programming_
+
+>Needlework stores colored thread in a grid or grid-like pattern. Computers store hexidecimal or binary values in a virtual grid-like pattern. Needlework could be completely random in its colors, which would probably not create some meaningful image, or it can be ordered in a certain way to make a picture. The values on a computer can be random and mean nothing, or can be organized to create anything virtual.
+
 
