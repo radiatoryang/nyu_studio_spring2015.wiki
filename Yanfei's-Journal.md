@@ -1,3 +1,8 @@
+### Journal 6:
+Figure 30.4 depicts a grid of ferrite rings called magnetic core memory. It is included in this chapter because it demonstrates the importance of a grid. It also has multiple elements in common with 10_print: grid, patterns, and has something to do with digital computation.
+Figure 30.5 showed the variation of the 10_print code without the semicolon. Because of this print difference, the output is a one-dimensional line instead of the two dimensional grid.
+Both needlework and code can create interesting patterns with simple variations of generative rules. Also, the generative process of needlework and code are similar in that they are both a “repeated process with instructions”.
+
 ### Journal 5:
 A Unicursal maze only has one path to follow, so there is no ambiguity as to where the user is supposed to go in the maze. A multicursal maze, on the other hand, has branched out paths that lead to unknown situations when first encountered in the maze. 
 
