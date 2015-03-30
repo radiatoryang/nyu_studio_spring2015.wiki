@@ -40,6 +40,8 @@ write 100+ word journal that answers:
 - Andrew Cualing [AndrewGen](http://twillsky.itch.io/procedural-generation) | [GitHub](https://github.com/cualiand/ProceduralGeneration)
 
 - Matthew Conto [SuperDunGen](http://classes.matthewconto.com/spring-2015/gds/hw09-generators/) | [GitHub](https://github.com/drfuzzyness/SuperDunGen)
+
+- Pearson Yam [PearsonGen] (http://pearthefruit.itch.io/instantiate) | [github] (https://github.com/pearthefruit/Instantiate2)
     
 
 ***
