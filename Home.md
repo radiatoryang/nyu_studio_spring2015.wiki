@@ -36,6 +36,8 @@ write 100+ word journal that answers:
 - Joao Silveira [TilesYo](http://dreadmorrison.itch.io/random-level-generator)|[Github](https://github.com/dreadmorrison/ProcGenDemoFinal)
     
 - Jerry Hu [Gen](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW6/Builds.html) |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW6)
+
+- Andrew Cualing [AndrewGen](http://twillsky.itch.io/procedural-generation) | [GitHub](https://github.com/cualiand/ProceduralGeneration)
     
 
 ***
