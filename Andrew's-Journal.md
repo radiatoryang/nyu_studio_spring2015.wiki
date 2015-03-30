@@ -47,3 +47,22 @@ Critical Path:
 The player starts off at a crossroads, with each path leading through a "bump" that flips them over. Some paths will lead at first to a dead end, but others will lead the player to a pickup that gives them a new ability (i.e a speed boost, a jumping ability). By using these pickups, they can alter the way and the orientation that they enter each path, thus leading to new pathways and finishing the "maze."
 
 sketch- http://i.imgur.com/lyzgQry.jpg
+
+Week 6:
+
+ (1) what is the difference between a unicursal and multicursal maze? (2) explain how Claude Shannon's mechanical mouse knew how to navigate a maze, (3) can a maze-like structure signify anything other than confusion? how so?
+
+A unicursal maze has only one path for the subject to follow- no turns or choices to be made. On the other hand, a multicursal maze gives choices to the subject, and may have dead ends or multiple solutions. On the subject of Shannon's mechanical mouse, it "learned" a maze first by walking through it blindly and having it trip magnets underneath the floor of the maze. The second time around, it completed the maze quickly by following the path it made through those magnets.
+
+I think a maze-like structure can signify more than confusion. The famous maze of the pac-man board engraves itself into your mind each time you play it, analyzing it each time a new ghost comes around. The dungeon crawler genre prides itself on the design of its environments, including both the thematic and gameplay designs.
+
+Week 9:
+
+what does figure 30.4 depict, and why did they include it here?
+what point are they trying to make with figure 30.5? do you agree?
+how are needlecraft and computer programming similar? in what ways?
+
+30.4 depicts a "magnetic core memory," and they use it as an example about the importance of a grid-like structure. For the image itself, it acts as a valuable image to understanding the beginnings of data storage, like the hard drives within our computers. With 30.5, the point they try to get across is the importance of a 2 dimensional structure to the idea of 10PRINT. Without connecting each character of \ or /, the idea of "progressing through a maze" is lost. 
+
+Needlecraft and computer programming, at its core, starts on a grid. With computing, the language is made up of 0s and 1s on that grid of magnetic cores. On needlework, the "language" is made up of threads that interweave each hole. There are also specific techniques in needlework- the one they outline on page 75 can be seen similar to that of the way computer programming works. One difference I could think of is the idea that computers run on binary (0s and 1s), where as needlework is a bit more complex. With a needle and thread, with every pass through the grid, you must return. Boiling that down, needlework is could be called a tertiary language- the point where the needle enters, where the needle exits, and where the needle neither goes nor comes. 
+
