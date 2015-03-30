@@ -2,10 +2,10 @@
 - [Week 1 - 2/02](#week-1-journal)
 - [Week 2 - 2/09](#week-2-journal---10print---ch10)
 - [Week 3 - 2/16](#week-3-journal---10print---ch15)
-- [Week 4 - 2/23](#week-5-journal---10print---ch25)
-- [Week 5 - 3/2](#Golf-With-Bulls)
-- [Week 7 - 3/16](#week-7-journal---10Print---ch20)
-- [Week 9 - 3/30](#week-9-Journal---10print---ch30)
+- [Week 4 - 2/23](#week-4-journal---10print---ch25)
+- [Week 5 - 3/2](#golf-with-bulls)
+- [Week 7 - 3/16](#week-7-journal---10print---ch20)
+- [Week 9 - 3/30](#week-9-journal---10print---ch30)
 
 ## Week 9 Journal - 10PRINT - ch30
 > - what does figure 30.4 depict, and why did they include it here?
