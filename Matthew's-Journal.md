@@ -4,6 +4,27 @@
 - [Week 3 - 2/16](#week-3-journal---10print---ch15)
 - [Week 4 - 2/23](#week-5-journal---10print---ch25)
 - [Week 5 - 3/2](#Golf-With-Bulls)
+- [Week 7 - 3/16](#week-7-journal---10Print---ch20)
+- [Week 9 - 3/30](#week-9-Journal---10print---ch30)
+
+## Week 9 Journal - 10PRINT - ch30
+> - what does figure 30.4 depict, and why did they include it here?
+> - what point are they trying to make with figure 30.5? do you agree?
+> - how are needlecraft and computer programming similar? in what ways?
+
+Figure 30.4 depicts *Magnetic Core Memory*, one of the earliest forms of Random Access Memory (RAM). *Magnetic Core Memory* uses ferrite rings that can either be charged clockwise or counterclockwise, enabling a single bit of storage. *Magnetic Core Memory* was later used in the US Military’s *Project SAGE* computer(s). The authors were trying to highlight how the rings could look similar to the 10PRINT maze.
+
+Figure 30.5 shows a 1D maze. By removing the semicolon from `10 PRINT CHR$(205.5+RND(1)); : GOTO 10`, the code now renders each character on its own line, destroying the illusion of the 2D maze.
+
+Hah, that’s really interesting actually. To describe tessellated patterns in *The Young Ladies’ journal Complete guide to the work-table*, use descriptions of transforms and instruction loops. Once again, considering that code simply exists to make the lives of humans writing instructions easier, the existence of such precise loom instructions that much more reasonable. Computer code is simply a descendent from a long line of language used to convey precise instructions. Heck, even punchcards came from looms.
+
+## Week 7 Journal - 10Print - ch20
+
+A _unicursal_ maze has only one path. There are no forks, not loops, only a single unbroken path to follow with no wrong answers as there aren’t any choices.
+
+By contrast, a _multicursal_ maze has many forks that may or may not lead to an exit. There can also be multiple exits or paths to the exit (or center).
+
+For Claude Shannon’s mouse “Theseus”, from what I understand it first roams the maze using its ‘electronic whiskers’ it activates various switches underneath the board of the maze. On its second runthrough, the switches are all set to the correct path as the mouse has run. In essence, the map runs the mouse which only *appears* to run the course.
 
 ## Golf-With-Bulls
 Midterm for OART-Game Development: Team Studio
