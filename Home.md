@@ -50,6 +50,8 @@ write 100+ word journal that answers:
 - Alice Guzman [Proc Gen Thing] (http://crystalxizzle.itch.io/procedural-roguelike?secret=GYhI3LKm9jgtNTJmsCHA3nc4g) | [github] (https://github.com/caitlinguz/Alice-Procedural-Roguelike)
 
 - Batu Aytemiz [Map Maker] (http://i6.cims.nyu.edu/~ba921/gd_assignments/map/builds.html) | [Github] (www.github.com/batu)
+
+- Eric Leung http://gamejolt.com/games/strategy-sim/procedural-generation-test/56994/
 ***
      
 ***
