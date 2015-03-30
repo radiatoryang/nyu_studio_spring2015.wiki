@@ -1,3 +1,11 @@
+## Week 7
+
+It is a magnetic core memory which were the predecessors of the Random Access Memories we use in this day and age. Electricity and magnetism is used to flip and store certain activated bits. The relevance of this picture to 10Print I feel is somewhat visual. The actual structure of the apparatus reminds me of the mazes that 10Print creates.
+
+This picture discusses the difference between 2D and 1D. The picture shows a single dimensional grid and obviously shows what would be missing from the experience. It would be interesting to see a 10Print code that creates a maze that exists in 3D.
+
+Both needle craft and coding has lots of pattern repetation. The way I see coding is just repeating patterns. Create blocks of stuff to do ( like a pattern in a shirt) repeat them a lot using loops. ( just use the pattern to weave the sweatshirt) and use conditionals to know when to do what (put in the smile mark only in the middle )
+
 ## Week 6
 The difference between a unicursal maze and a multicursal maze is the amount of paths they offer. A unicursal maze offers a single path that you can traverse where you do not have a choice in which way to turn. A multicursal maze on the other hand opens up the opportunity for making false turns, dead ends and multiple.
 
