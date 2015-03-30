@@ -45,6 +45,7 @@ write 100+ word journal that answers:
 
 - Oliver Garcia-Borg [GeneratorThing] (http://sites.bxmc.poly.edu/~olivergarciaborg/mapGenerator/MapGenerator.html)
     
+- Alice Guzman [Proc Gen Thing] (http://crystalxizzle.itch.io/procedural-roguelike?secret=GYhI3LKm9jgtNTJmsCHA3nc4g) | [github] (https://github.com/caitlinguz/Alice-Procedural-Roguelike)
 
 ***
      
