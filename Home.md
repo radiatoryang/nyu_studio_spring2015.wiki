@@ -52,6 +52,8 @@ write 100+ word journal that answers:
 - Batu Aytemiz [Map Maker] (http://i6.cims.nyu.edu/~ba921/gd_assignments/map/builds.html) | [Github] (www.github.com/batu)
 
 - Eric Leung [Christmas in April] (http://gamejolt.com/games/strategy-sim/procedural-generation-test/56994/) | [Github] (https://github.com/esl0820/Procedural-Generation)
+
+- Yanfei Zhang [ProcGen] (http://yz1345.imnyuad.com/Unity/07_procGen/01_procGen.html) | [GitHub] (https://github.com/lastie/08_rogueWeek)
 ***
      
 ***
