@@ -42,6 +42,8 @@ write 100+ word journal that answers:
 - Matthew Conto [SuperDunGen](http://classes.matthewconto.com/spring-2015/gds/hw09-generators/) | [GitHub](https://github.com/drfuzzyness/SuperDunGen)
 
 - Pearson Yam [PearsonGen] (http://pearthefruit.itch.io/instantiate) | [github] (https://github.com/pearthefruit/Instantiate2)
+
+- Oliver Garcia-Borg [GeneratorThing] (http://sites.bxmc.poly.edu/~olivergarciaborg/mapGenerator/MapGenerator.html)
     
 
 ***
