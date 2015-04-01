@@ -16,6 +16,12 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+
+# WEEK 10: STEALTH PROTOTYPE / RAYCAST PRACTICE
+
+https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth-game
+
+
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
 
 ### READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
