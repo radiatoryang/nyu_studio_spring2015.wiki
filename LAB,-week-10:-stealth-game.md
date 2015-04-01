@@ -10,10 +10,14 @@ Look at the \week10\ code... you will want an NPC that walks forward and turns l
 Okay, so DO NOT just copy the code from your classmate -- and don't just give the code to your classmate -- actually try to THINK THROUGH how to do this.
 
      Update:
-     if DISTANCE between the NPC and the player is less than ____ 
-         then if ANGLE between (NPC's forward direction) vs. (line from NPC to player) is less than _____
-              then raycast between the NPC and the player. if there is nothing in-between
-                    ... then that means the NPC can see the player, and should move toward the player.
+     make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
+     make a bool "isInViewCone" = is ANGLE between (NPC's forward direction) vs. (line from NPC to player) is less than _____?
+     make a bool "isInLineOfSight" = raycast between the NPC and the player
+
+     if ( isCloseEnough AND isInViewCone AND isInLineOfSight )
+          ... then that means the NPC can see the player, and should move toward the player.
+          ... also, make the NPC turn (RED)
+     else, move normally, and NPC turns (BLUE)
 
 Some tips:
 * https://docs.unity3d.com/es/current/ScriptReference/Vector3.Distance.html
