@@ -1,7 +1,7 @@
 Stealth games are about avoiding or tricking NPCs. The player is weak but clever, and the NPC is strong but easily tricked. Testing visibility (or "line of sight") is a good way of practicing raycasting, and many action games usually at least a little bit of opportunity for stealth.
 
 ## 1) prototype a Diablo-style player character, and small test level
-I would just use a cube, and Rigidbody AddForce() as we have been doing in this class already... you will also want a small room with some walls in the middle. Test your player and make sure it works.
+I would just use a cube, and Rigidbody AddForce() as we have been doing in this class already... you will also want a small room with some walls in the middle. Test your player and make sure it works. You'll need vector subtraction -- http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
 
      Update:
      Raycast from mouse cursor.
