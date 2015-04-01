@@ -6,7 +6,7 @@ I would just use a cube, and Rigidbody AddForce() as we have been doing in this 
      Update:
      If player clicks...
          Raycast from mouse cursor.
-         remember RaycastHit impact point as (destination)
+              remember RaycastHit impact point as (destination)
 
      set (moveDirection) = vector from (current position) to (destination)
      normalize (moveDirection)
