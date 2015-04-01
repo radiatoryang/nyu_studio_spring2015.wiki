@@ -4,11 +4,12 @@ Stealth games are about avoiding or tricking NPCs. The player is weak but clever
 I would just use a cube, and Rigidbody AddForce() as we have been doing in this class already... you will also want a small room with some walls in the middle. Test your player and make sure it works. You'll need vector subtraction -- http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
 
      Update:
-     Raycast from mouse cursor.
-     remember RaycastHit impact point as (destination)
-     set (moveDirection) = vector from (current position) to (destination)
-     normalize (moveDirection)
-     addforce in (moveDirection)
+     If player clicks...
+         Raycast from mouse cursor.
+         remember RaycastHit impact point as (destination)
+         set (moveDirection) = vector from (current position) to (destination)
+         normalize (moveDirection)
+         addforce in (moveDirection)
 
 ## 2) prototype a NPC that walks around
 Look at the \week10\ code... you will want an NPC that walks forward and turns left if it hits a wall, or right if it hits a wall, etc. do NOT make it random, that will make the NPC behavior difficult to predict and it won't be fun.
