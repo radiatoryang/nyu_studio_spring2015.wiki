@@ -8,10 +8,11 @@ Look at the \week10\ code... you will want an NPC that walks forward and turns l
 
 ## 3) add "view cone" and "line of sight" calculation to the NPC
 Okay, so DO NOT just copy the code from your classmate -- and don't just give the code to your classmate -- actually try to THINK THROUGH how to do this.
-`Update:
+
+     Update:
      if the (ANGLE) between the NPC's forward direction vs. the vector from NPC to player is less than _____ ...
           ... then raycast between the NPC and the player. if there is nothing in-between...
-                ... then that means the NPC can see the player, and should move toward the player.`
+                ... then that means the NPC can see the player, and should move toward the player.
 
 Some tips:
 * http://docs.unity3d.com/ScriptReference/Vector3.Angle.html
