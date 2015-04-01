@@ -15,7 +15,11 @@ I would just use a cube, and Rigidbody AddForce() as we have been doing in this 
 ## 2) prototype a NPC that walks around
 Look at the \week10\ code... you will want an NPC that walks forward and turns left if it hits a wall, or right if it hits a wall, etc. do NOT make it random, that will make the NPC behavior difficult to predict and it won't be fun.
 
-## 3) add "distance" and "view cone" and "line of sight" calculation to the NPC
+## 3a) SIMPLER: if there's any line of sight between NPC and player, make NPC move toward player
+
+     Update: (pseudocode forthcoming)
+
+## 3b) MORE COMPLEX: add "distance" and "view cone" and "line of sight" calculation to the NPC
 Okay, so DO NOT just copy the code from your classmate -- and don't just give the code to your classmate -- actually try to THINK THROUGH how to do this.
 
      Update:
