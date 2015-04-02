@@ -18,10 +18,20 @@ HOMEWORK GOES BELOW HERE OK???
 ***
 
 # WEEK 10: STEALTH PROTOTYPE / RAYCAST PRACTICE
+### READ: first 14 pages of ch. 40
+- read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
 
+### DEVELOP:
+- finish as much of the stealth prototype lab as you can
 https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth-game
 
+### PUT WEEK 10 WEBPLAYER HOMEWORK BELOW HERE!!!
 
+
+
+***  
+      
+***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
 
 ### READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
