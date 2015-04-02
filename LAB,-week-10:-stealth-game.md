@@ -27,13 +27,14 @@ Look at the \week10\ code... you will want an NPC that walks forward and turns l
           if raycast from (npc position) to (1 unit in front of NPC) is TRUE...
                then NPC should rotate 90 degrees
 
-## 3b) MORE COMPLEX: add "distance" and "view cone" and "line of sight" calculation to the NPC. Some tips:
+## 3b) MORE COMPLEX: add "distance" and "view cone" and "line of sight" calculation to the NPC. 
+Some tips:
 * https://docs.unity3d.com/es/current/ScriptReference/Vector3.Distance.html
 * http://docs.unity3d.com/ScriptReference/Vector3.Angle.html
 * http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
-         
 
-     Update:
+pseudocode:
+      Update:
      make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
      make a bool "isInViewCone" = is ANGLE between (NPC's forward direction) vs. (line from NPC to player) is less than _____?
      make a bool "isInLineOfSight" = raycast between the NPC and the player
