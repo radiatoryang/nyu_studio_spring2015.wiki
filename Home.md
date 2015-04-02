@@ -18,8 +18,11 @@ HOMEWORK GOES BELOW HERE OK???
 ***
 
 # WEEK 10: STEALTH PROTOTYPE / RAYCAST PRACTICE
-### READ: first 14 pages of ch. 40
+### READ: first 14 pages of 10PRINT ch. 40, answer journal questions
 - read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
+* This chapter suggests a few reasons as to why people gamble. What are those reasons?
+* What's the difference between randomness vs. a "chance operation"?
+* Why is "true randomness" difficult to achieve?
 
 ### DEVELOP:
 - finish as much of the stealth prototype lab as you can
