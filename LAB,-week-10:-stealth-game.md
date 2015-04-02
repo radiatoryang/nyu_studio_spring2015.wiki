@@ -34,11 +34,11 @@ Some tips:
 * http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
 
 pseudocode:
-      Update:
+      
+Update:
      make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
      make a bool "isInViewCone" = is ANGLE between (NPC's forward direction) vs. (line from NPC to player) is less than _____?
      make a bool "isInLineOfSight" = raycast between the NPC and the player
-
      if ( isCloseEnough AND isInViewCone AND isInLineOfSight )
           ... then that means the NPC can see the player, and should move toward the player.
           ... also, make the NPC turn (RED)
