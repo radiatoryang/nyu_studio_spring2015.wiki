@@ -15,12 +15,22 @@ I would just use a cube, and Rigidbody AddForce() as we have been doing in this 
 ## 2) prototype a NPC that walks around
 Look at the \week10\ code... you will want an NPC that walks forward and turns left if it hits a wall, or right if it hits a wall, etc. do NOT make it random, that will make the NPC behavior difficult to predict and it won't be fun.
 
+## 3) depending on your comfort with code, either do 3A (simpler) or 3B (more detailed and complex
+
 ## 3a) SIMPLER: if there's any line of sight between NPC and player, make NPC move toward player
 
-     Update: (pseudocode forthcoming)
+     Update:
+     If raycast between (player position) and (npc position) is FALSE...
+          then make NPC move toward player
+     Else
+          then make NPC move forward
+          if raycast from (npc position) to (1 unit in front of NPC) is TRUE...
+               then NPC should rotate 90 degrees
 
-## 3b) MORE COMPLEX: add "distance" and "view cone" and "line of sight" calculation to the NPC
-Okay, so DO NOT just copy the code from your classmate -- and don't just give the code to your classmate -- actually try to THINK THROUGH how to do this.
+## 3b) MORE COMPLEX: add "distance" and "view cone" and "line of sight" calculation to the NPC. Some tips:
+* https://docs.unity3d.com/es/current/ScriptReference/Vector3.Distance.html
+* http://docs.unity3d.com/ScriptReference/Vector3.Angle.html
+* http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
 
      Update:
      make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
@@ -30,12 +40,7 @@ Okay, so DO NOT just copy the code from your classmate -- and don't just give th
      if ( isCloseEnough AND isInViewCone AND isInLineOfSight )
           ... then that means the NPC can see the player, and should move toward the player.
           ... also, make the NPC turn (RED)
-     else, move normally, and NPC turns (BLUE)
-
-Some tips:
-* https://docs.unity3d.com/es/current/ScriptReference/Vector3.Distance.html
-* http://docs.unity3d.com/ScriptReference/Vector3.Angle.html
-* http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
+     else, move normally, and NPC turns (BLUE), etc.
 
 ## 4) expand the test room, add an "exit" for players to try to reach, try different NPC placement for the room
 * stealth levels often look like this: http://cdn.toucharcade.com/wp-content/uploads/2013/04/mzl.czjobymi.jpg they are often MULTICURSAL mazes
