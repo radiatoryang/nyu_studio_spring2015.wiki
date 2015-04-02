@@ -31,6 +31,7 @@ Look at the \week10\ code... you will want an NPC that walks forward and turns l
 * https://docs.unity3d.com/es/current/ScriptReference/Vector3.Distance.html
 * http://docs.unity3d.com/ScriptReference/Vector3.Angle.html
 * http://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html (vector subtraction)
+         
 
      Update:
      make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
