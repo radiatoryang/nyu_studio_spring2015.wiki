@@ -35,14 +35,14 @@ Some tips:
 
 pseudocode:
       
-Update:
+<pre>Update:
      make a bool "isCloseEnough" = is DISTANCE between the NPC and the player is less than ____ ?
      make a bool "isInViewCone" = is ANGLE between (NPC's forward direction) vs. (line from NPC to player) is less than _____?
      make a bool "isInLineOfSight" = raycast between the NPC and the player
      if ( isCloseEnough AND isInViewCone AND isInLineOfSight )
           ... then that means the NPC can see the player, and should move toward the player.
           ... also, make the NPC turn (RED)
-     else, move normally, and NPC turns (BLUE), etc.
+     else, move normally, and NPC turns (BLUE), etc.</pre>
 
 ## 4) expand the test room, add an "exit" for players to try to reach, try different NPC placement for the room
 * stealth levels often look like this: http://cdn.toucharcade.com/wp-content/uploads/2013/04/mzl.czjobymi.jpg they are often MULTICURSAL mazes
