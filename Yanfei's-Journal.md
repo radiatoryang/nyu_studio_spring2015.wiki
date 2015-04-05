@@ -5,6 +5,8 @@ Figure 30.5 showed the variation of the 10_print code without the semicolon. Bec
 
 Both needlework and code can create interesting patterns with simple variations of generative rules. Also, the generative process of needlework and code are similar in that they are both a “repeated process with instructions”.
 
+> ROBERT: good response, but I wish you said more about the 1D output vs. 2D output?
+
 ### Journal 5:
 A Unicursal maze only has one path to follow, so there is no ambiguity as to where the user is supposed to go in the maze. A multicursal maze, on the other hand, has branched out paths that lead to unknown situations when first encountered in the maze. 
 
