@@ -6,7 +6,7 @@ With figure 30.5, the importance of the grid pattern in the 10 PRINT code is rev
 
 Needlecraft uses grids and patterns much like computer programming does. The two also often involve executing a list of actions in a set order to achieve a specific end result or aesthetic property. This is very similar particularly to how 10 PRINT works and creates its maze like image. 
 
-
+> ROBERT: good reflection on the reading, and how both repetition and randomness are important
 
 **Week 6/7 Entry: "20: Mazes"**
 
