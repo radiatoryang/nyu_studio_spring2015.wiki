@@ -58,3 +58,5 @@ Figure 30.4 depicts an early revolution in computer memory design called magneti
 The point Figure 30.5 is trying to make is that aligning the characters output by 10 PRINT into a grid is a key aspect of our ability to immediately interpret its results as something interesting and deep. When they are aligned into a single column, we lose almost all of our ability to perceive the gestalt the author talks about — what we're left with is just an infinite succession of diagonal lines.
 
 Needlecraft and computer programming are similar in that the two of them both formalize distinct unitary processes that can be repeated to generate surprising results. In the same way that a herringbone pattern in weaving is a simple motion repeated countlessly to form a much larger complete picture, generation in computer programming is often a product of the same aggregation of the results of simple repeated instructions.
+
+> ROBERT: good reflection on the reading and the importance of grids, good work on using the word "gestalt"
