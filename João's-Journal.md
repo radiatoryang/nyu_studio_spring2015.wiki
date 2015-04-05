@@ -37,3 +37,5 @@ This week's reading had us thinking about mazes, from the different types and us
 The reading also went into Claude Shannon's mouse, which seemed to me like a trial-and-error program in which a magnetic robot-mouse would traverse a maze with a system of magnetic pathways, bumping on all walls, but 'learning' the path for a future traversal. Much like us humans with the roguelikes so popular nowadays, this mouse must first bang its head full on against the walls before the feedback allows him to 'learn' the correct path.
 
 > ROBERT: good reflection on the reading, and yes Labyrinth provides an alternate aesthetic for a maze... but are mazes necessarily about progress? the reading suggests labyrinths were more like dance rituals, which seem to be about "how to do it" rather than "how fast can you do it"
+
+> ROBERT: your week 9 journal is not here, so it has been marked as missing
