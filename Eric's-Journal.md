@@ -45,3 +45,5 @@ Week 9: Instantiation
 Figure 30.4 depicts early core memory storage. It reminds me of binary, the way that the cores were each set to "clockwise or counter-clockwise. This two-dimensionality is essential to 10PRINT. If not for it, the code would not spawn to the edge of the screen as it does.
 30.5 describes what would happen were that two dimensional nature of the code removed. They simulate it by removing the semicolon at the end of 10PRINT. Without that semicolon, the 10PRINT generator spawns each \ / on a separate line.
 Needlecraft is similar to 10PRINT in it's systematic methodology of defining and replicating patterns. There are essential steps to follow when needleworking in order to create the pattern desired, just as in code. Slight deviations can cause great mishap.
+
+> ROBERT: good reflection, especially on how small bugs affect both needleworking and coding
