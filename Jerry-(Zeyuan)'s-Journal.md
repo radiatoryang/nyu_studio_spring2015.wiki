@@ -69,4 +69,6 @@ write 100+ word journal that answers:
 
 figure 30.4 depicts a grid of ferrite rings called core memory, which shows that the grid is essential to the design of the computer. This point is further established in figure 30.5. Without semicolon, the output does not form a maze and the vibrant patterns that encourages our eyes to dance across the screen is not established. I agree with the point mainly because the pattern of the maze cannot be well observed if the 10Print without semicolon. Needlecraft and computer programming are similar in the sense that they are both about procedure. Needlecraft requires certain procedure to craft a piece and programming requires certain procedure (ie syntax and algorithm) to construct a program.
 
+> ROBERT: good reflection on reading, especially similarity between needlecraft and programming
+
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
