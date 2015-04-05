@@ -66,3 +66,4 @@ how are needlecraft and computer programming similar? in what ways?
 
 Needlecraft and computer programming, at its core, starts on a grid. With computing, the language is made up of 0s and 1s on that grid of magnetic cores. On needlework, the "language" is made up of threads that interweave each hole. There are also specific techniques in needlework- the one they outline on page 75 can be seen similar to that of the way computer programming works. One difference I could think of is the idea that computers run on binary (0s and 1s), where as needlework is a bit more complex. With a needle and thread, with every pass through the grid, you must return. Boiling that down, needlework is could be called a tertiary language- the point where the needle enters, where the needle exits, and where the needle neither goes nor comes. 
 
+> ROBERT: good reflection, especially on differences between needlework and programming
