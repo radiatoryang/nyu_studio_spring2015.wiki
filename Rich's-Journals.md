@@ -59,3 +59,7 @@ The mechanical mouse essentially knows how to navigate the maze through trial an
 
 (3) can a maze-like structure signify anything other than confusion? how so?
 Yes, All games are pretty much mazes in which stuff happens. A level can have one path or multiple paths, they do not necessarily need to be hidden or pretend to be something they or not, but within them the ludic elements of the game can occur. The complexity of the maze itself can add to these elements, to the mood or to a narrative.
+
+> ROBERT: good reflection on the reading and maze aesthetics
+
+> ROBERT: there is no week 9 journal here, so it has been marked as missing
