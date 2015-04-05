@@ -57,3 +57,5 @@ In Unicursal mazes, the space is bounded and there is only one path set to trave
 
 <h2> Week 7 </h2>
 It's called a magnetic core memory, which was the predecessors of the RAM we use today.  The magnetic fields changed in a way to store information.  The image resembles the 10 print maze image, and is made of a repetition of patterns.  Figure 30.5 shows the importance of the 2D grid as a defining feature of the program.  The forward and backward slashes need to be connected to form something coherent.  Needlecraft and programming are similar in that they both use pattern repetition.  The pattern repetition may seem insignificant, however it eventually forms a larger picture that can be seen more clearly once the repetition has expressed itself.
+
+> ROBERT: good reflection on the reading and thoughts on coherence and patterns
