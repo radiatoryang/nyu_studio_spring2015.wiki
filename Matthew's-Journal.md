@@ -19,6 +19,8 @@ Figure 30.5 shows a 1D maze. By removing the semicolon from `10 PRINT CHR$(205.5
 
 Hah, that’s really interesting actually. To describe tessellated patterns in *The Young Ladies’ journal Complete guide to the work-table*, use descriptions of transforms and instruction loops. Once again, considering that code simply exists to make the lives of humans writing instructions easier, the existence of such precise loom instructions that much more reasonable. Computer code is simply a descendent from a long line of language used to convey precise instructions. Heck, even punchcards came from looms.
 
+> ROBERT: good reflection on the reading, I wish your talked more about 1D vs. 2D maze aesthetics though... good observations on "transforms and instruction loops"
+
 ## Week 7 Journal - 10Print - ch20
 
 A _unicursal_ maze has only one path. There are no forks, not loops, only a single unbroken path to follow with no wrong answers as there aren’t any choices.
