@@ -6,6 +6,8 @@ This picture discusses the difference between 2D and 1D. The picture shows a sin
 
 Both needle craft and coding has lots of pattern repetation. The way I see coding is just repeating patterns. Create blocks of stuff to do ( like a pattern in a shirt) repeat them a lot using loops. ( just use the pattern to weave the sweatshirt) and use conditionals to know when to do what (put in the smile mark only in the middle )
 
+> ROBERT: good reflection, I agree about wanting to see a 10PRINT in 3D...
+
 ## Week 6
 The difference between a unicursal maze and a multicursal maze is the amount of paths they offer. A unicursal maze offers a single path that you can traverse where you do not have a choice in which way to turn. A multicursal maze on the other hand opens up the opportunity for making false turns, dead ends and multiple.
 
