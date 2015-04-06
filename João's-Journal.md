@@ -39,3 +39,12 @@ The reading also went into Claude Shannon's mouse, which seemed to me like a tri
 > ROBERT: good reflection on the reading, and yes Labyrinth provides an alternate aesthetic for a maze... but are mazes necessarily about progress? the reading suggests labyrinths were more like dance rituals, which seem to be about "how to do it" rather than "how fast can you do it"
 
 > ROBERT: your week 9 journal is not here, so it has been marked as missing
+
+# Week 10
+
+The question of "why people gamble" has been thought about and discussed by many people who know way more about gambling and games than I do. However, there are many aspects of gambling that are pretty obvious parts of its appeal. First off there is the risk inherent to the randomness of the game: no matter how good you eventually get at it, there is some portion of it that is out of the player's hands. If we implement some stakes into this system of uncertainty we essentially raise the stakes, and now the player has a 'reason' to care about the chance outcomes, possibly yielding great pleasure or suffering. Another aspect of games of chance that tends to attract people is in the small room they are given to actually practice skill. Most of the skill in gambling (when the game allows for it) is found in the less tactile mechanics of the game (say, the skill in Blackjack doesn't lie in  asking for a card, but in understanding the probability to get the card you want, knowing when to split, and especially how much to bet on when). These two elements come together when analyzing this mechanic found in most games, that of understanding your current situation in relation to the system you are up against and reacting accordingly (i.e. not pushing your luck too far, not folding too son, etc.)
+
+Chance operations are different from randomness in that there is a certain level of curating as to the possibilities of the outcome, the inputs (or 'seeds') to the randomness are very defined at the start, and usually come from a complete work itself. Chance operations work within the existing context of their origin materials, interweaving the cultural significance of different works, creating something new.
+
+True randomness is a strange concept in the fact that true, "true" randomness doesn't operate under ANY variables, seeds, or inputs, rather being an actually infinite possibility of outcomes. Not sure if true randomness can be used to make any game, since fine-tuning and balancing is always necessary for a satisfying game experience.
+
