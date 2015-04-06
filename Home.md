@@ -41,7 +41,7 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 -Oliver Garcia-Borg [Metal Gear Cube] (http://sites.bxmc.poly.edu/~olivergarciaborg/stealthgame/StealthGame.html)
 
--Yanfei Zhang [Stealth] (http://yz1345.imnyuad.com/Unity/08_raycasting/02.html) | [GitHub](https://github.com/lastie/09_raycast)
+- Yanfei Zhang [Stealth] (http://yz1345.imnyuad.com/Unity/08_raycasting/02.html) | [GitHub](https://github.com/lastie/09_raycast)
 ***  
       
 ***
