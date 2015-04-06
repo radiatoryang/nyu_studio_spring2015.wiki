@@ -1,3 +1,15 @@
+
+What's the difference between randomness vs. a "chance operation"?
+Why is "true randomness" difficult to achieve?
+**Week 10 Journal**
+
+The thrill of beating the odds is often enough to cause one to ignore how bad those odds may be. Losing just makes you want to win more, and winning is rewarding because you remember how much you've been losing. Add to that flashing lights, colors, icons and an air of luxury, and you've got big money.
+
+Chance operations seem to be about art and utilities of chance, using discrete ranges of outcomes to make an experience unique or creatively distinct from your abilities. John Cage was often "astonished to find how much better chance is than I am."
+
+True randomness, as a measure of totally realistic embodiment of chance isn't possible for a computer because they're deterministic, and the state a computer is in is determined by the previous state. A computer can mimic the probabilities of one state happening versus another in a range, but the means by which the result is determined is still subject to the mechanical operations of a machine. You can convolute a series of operations as much as you want, but the same starting condition will cause the same result. For many intents and purposes though, this is enough, and randomness can still be interesting and rewarding. 
+
+
 > ROBERT: there's no week 9 journal here, so it has been marked as missing
 
 **Week 6 Journal**
