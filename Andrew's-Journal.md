@@ -67,3 +67,12 @@ how are needlecraft and computer programming similar? in what ways?
 Needlecraft and computer programming, at its core, starts on a grid. With computing, the language is made up of 0s and 1s on that grid of magnetic cores. On needlework, the "language" is made up of threads that interweave each hole. There are also specific techniques in needlework- the one they outline on page 75 can be seen similar to that of the way computer programming works. One difference I could think of is the idea that computers run on binary (0s and 1s), where as needlework is a bit more complex. With a needle and thread, with every pass through the grid, you must return. Boiling that down, needlework is could be called a tertiary language- the point where the needle enters, where the needle exits, and where the needle neither goes nor comes. 
 
 > ROBERT: good reflection, especially on differences between needlework and programming
+
+read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
+This chapter suggests a few reasons as to why people gamble. What are those reasons?
+What's the difference between randomness vs. a "chance operation"?
+Why is "true randomness" difficult to achieve?
+
+The main reason that the author cites as why people enjoy gambling is the feeling of uncertainty. Inserting chance into games makes the result, for better or worse, unpredictable and exciting. The idea that things could go very badly only reinforces the idea that things could go very well.  "Chance operations" were ideas that created a system of parameters, like the material used and the height it is dropped at, and then leaving the result up to circumstance. This is more feasible in the real world than in code because of the inflexibility of code. True randomness is difficult because computers are machines that determine the result based on its current state. In order to generate true randomness, parameters that are outside the environment of the machine need to be taken into account.
+
+
