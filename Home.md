@@ -83,6 +83,7 @@ write 100+ word journal that answers:
 - Eric Leung [Christmas in April] (http://gamejolt.com/games/strategy-sim/procedural-generation-test/56994/) | [Github] (https://github.com/esl0820/Procedural-Generation)
 
 - Yanfei Zhang [ProcGen] (http://yz1345.imnyuad.com/Unity/07_procGen/01_procGen.html) | [GitHub] (https://github.com/lastie/08_rogueWeek)
+
 ***
      
 ***
