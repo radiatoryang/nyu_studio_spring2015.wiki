@@ -32,6 +32,7 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 - Shaun Bandrowski: [Week 10 Lab](https://dl.dropboxusercontent.com/u/42321394/LabWeek10.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek10)
 
 - Batu Aytemiz: [Lab 10] (http://i6.cims.nyu.edu/~ba921/gd_assignments/stealth/Builds.html)
+
 -Eric Leung: [Raymond the Ray] (http://gamejolt.com/games/arcade/raycast-testing/58382/) | [GitHub] (https://github.com/esl0820/RayCast)
 
 -Rich Campbell [week 10](https://files.nyu.edu/rwc250/public/stealth/Assets.html)
