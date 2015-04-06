@@ -45,6 +45,8 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 - Joao Silveira [Stealth Prototype] (http://dreadmorrison.itch.io/stealth-prototype)
 
+- Sebastian Herscher [Stealth] (http://files.nyu.edu/sph313/public/gamedev/homework/Stealth.html) | [GitHub] (https://github.com/sebastianherscher/Nerd-Hunt)
+
 ***     
 ***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
