@@ -60,3 +60,11 @@ The point Figure 30.5 is trying to make is that aligning the characters output b
 Needlecraft and computer programming are similar in that the two of them both formalize distinct unitary processes that can be repeated to generate surprising results. In the same way that a herringbone pattern in weaving is a simple motion repeated countlessly to form a much larger complete picture, generation in computer programming is often a product of the same aggregation of the results of simple repeated instructions.
 
 > ROBERT: good reflection on the reading and the importance of grids, good work on using the word "gestalt"
+
+## Week 8
+
+The chapter suggests that the main reason people gamble is because there is an incomparable thrill to deciding to leave a part of one's life up to chance, rolling the dice, and winning. There is both a sense of prescient control and wild abandonment that comes with letting destiny take the wheel. The control comes from seeming to have an ability to very quickly manipulating one's fortunes, while the recklessness, obviously, comes in hand with that illusory sense of control. Either way, it is doubtlessly thrilling.
+
+A chance operation is a result that forms from a process performed on a set of known parameters that are combined in such a way that the resulting system is too complex to trace back to the original parameters. We often confuse this with randomness, as the system is such that any process or parameters are obscured. True randomness is spontaneous and has no parameters. No process can create true randomness, as by its very nature, if it is created by a process, then the result must be deterministic.
+
+This is why it is so difficult to create randomness, as we cannot really "design" randomness, because by the very act of designing a random system, we have created something that is inherently non-random. If we create something that acts in a specific way, following a procedure that we develop, it instantly is no longer random. Whether true randomness actually exists in the universe is still up for debate, or if anything that appears random is simply a chance operation, the process and parameters of which we just do not yet understand.
