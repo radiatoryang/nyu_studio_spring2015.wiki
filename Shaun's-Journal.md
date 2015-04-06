@@ -1,3 +1,12 @@
+**Week 10 Entry: "40: Randomness"**
+
+One of the main driving forces for why people enjoy gambling that this chapter proposes is the element of uncertainty. All games of chance have elements of uncertainty whether it be through dice rolls, card shuffling, etc. It is these elements that make the games so exciting and tense. The uncertainty of whether you'll win or not is alluring. It's submitting one's self to fortune and letting go of control. It is to let fortune decide whom shall be the victor, and this makes it that much sweeter if fortune happens to favor you because it might've not happened at all. 
+
+A chance operation is typically an act or process that people perform in order to achieve some semblance of randomness. This could be picking names out of a hat, throwing darts at a board, or picking a random number out of a large book of random numbers. Randomness is what is trying to be achieved through chance operations. 
+
+True randomness is difficult to achieve because the process to create true randomness must exist without outside forces imposing some sort of bias on it, which is near impossible. Random processes in programming or in gambling are generated from some force that is not truly separated from the outcome. A true random number generator might repeat the number "43" twenty times in a row, but this might not function as well in the program or action that the user wishes to employ the random number generator. So adjustments are made and the number generator becomes more "pseudo"-random.
+
+
 **Week 9 Entry: "30: Regularity"**
 
 Figure 30.4 depicts a grid of ferrite rings that was referred to as core memory. It was made in the 1950s and was considered a more reliable way of computing. Each ring in the grid can store a bit of information and because the machine uses magnets, it can work with or without the use of power. It is an example of how grids, patterns, and repetition can influence the design and function of computation, which is an important aspect to consider when examining the 10 PRINT code.
