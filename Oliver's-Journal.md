@@ -1,6 +1,3 @@
-
-What's the difference between randomness vs. a "chance operation"?
-Why is "true randomness" difficult to achieve?
 **Week 10 Journal**
 
 The thrill of beating the odds is often enough to cause one to ignore how bad those odds may be. Losing just makes you want to win more, and winning is rewarding because you remember how much you've been losing. Add to that flashing lights, colors, icons and an air of luxury, and you've got big money.
