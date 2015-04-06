@@ -1,4 +1,3 @@
-READING / JOURNAL: read first half of 10PRINT ch. 30, pg 64-77 (78-91 in PDF)
 
 ## Week Something Journal:_10 Print_ ch. 30, pg 64-77
 
