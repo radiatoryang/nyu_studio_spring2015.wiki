@@ -51,7 +51,7 @@ Needlecraft is similar to 10PRINT in it's systematic methodology of defining and
 Week 10: Randomness:
 
 10-PRINT suggests that there is a sort of allure of randomness, especially in our play. The author explains this as that our interest in randomness "rests in uncertainty". In a gambling game, you can never "solve" it. There isn't the same kind of skill as in chess--it makes winning and losing more thrilling.
-True randomness is a very, very impossible thing for our computers to achieve on their own. As such, the randomness on our computers are essentially "rigged". So since they are instead a large table of random numbers, they are referred to by the author as chance operation.
+True randomness is a very, very impossible thing for our computers to achieve on their own. As such, the randomness on our computers are essentially "rigged". So since they are instead a large table of random numbers. But randomness feels weird. In our games, randomness is bounded in order to make it feel better, presenting order to randomness. The author refers to bounded randomness as chance operation.
 Computers are "deterministic" in the way that they process data. As such, the numbers it produces must derive from something, making it inherently not random.
 
 
