@@ -1,3 +1,11 @@
+## Week 11
+
+People gamble for many different reasons. I assume the uncertainty gives the whole act a certain degree of excitement. Also the fact that you can gain huge amounts of money in a very short amount of time appeals to our current sense of instant gratification.
+
+Randomness has no structure to it but a chance operation has constraints that guide the results into a desired range.
+
+Pseudorandomness is usually created from a seed. This means that even though the results look completely random when we have access to the seed we can replicate the randomness. True randomness can be generated from external sources such as background radiation and white noise.
+
 ## Week 7
 
 It is a magnetic core memory which were the predecessors of the Random Access Memories we use in this day and age. Electricity and magnetism is used to flip and store certain activated bits. The relevance of this picture to 10Print I feel is somewhat visual. The actual structure of the apparatus reminds me of the mazes that 10Print creates.
