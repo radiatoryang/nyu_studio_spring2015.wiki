@@ -43,6 +43,8 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 - Yanfei Zhang [Stealth] (http://yz1345.imnyuad.com/Unity/08_raycasting/02.html) | [GitHub](https://github.com/lastie/09_raycast)
 
+- Joao Silveira [Stealth Prototype] (http://dreadmorrison.itch.io/stealth-prototype)
+
 ***     
 ***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
