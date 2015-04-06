@@ -29,8 +29,7 @@ HOMEWORK GOES BELOW HERE OK???
 https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth-game
 
 ### PUT WEEK 10 WEBPLAYER HOMEWORK BELOW HERE!!!
-
-
+- Shaun Bandrowski: [Week 10 Lab](https://dl.dropboxusercontent.com/u/42321394/LabWeek10.html) | [Github](https://github.com/ShaunBandrowski/GameDevClassWeek10)
 
 ***  
       
