@@ -1,3 +1,10 @@
+### Journal 7:
+People gamble because uncertainty provides a huge amount of pleasure. Also, the “masochist interplay between pleasure and pain” makes people even more addicted to gambling when they are losing. Finally, gambling can change some one’s fate very rapidly, stripping away the monotony of everyday life.
+
+Randomness is nature’s ability. People don’t have that. So that find ways around it by producing outputs through some random natural inputs, based on a deterministic algorithm. This process is called the chance operation.
+
+True randomness is difficult to achieve because from a statistics point of view, you need to know both the range and the distribution to generate a “random” number. As for a digital computer, its deterministic nature forbids it to produce a truly random number.
+
 ### Journal 6:
 Figure 30.4 depicts a grid of ferrite rings called magnetic core memory. It is included in this chapter because it demonstrates the importance of a grid. It also has multiple elements in common with 10_print: grid, patterns, and has something to do with digital computation.
 
