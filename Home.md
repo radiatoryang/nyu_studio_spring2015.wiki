@@ -47,6 +47,8 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 - Sebastian Herscher [Stealth] (http://files.nyu.edu/sph313/public/gamedev/homework/Stealth.html) | [GitHub] (https://github.com/sebastianherscher/Nerd-Hunt)
 
+- Jerry Hu [Crappy Stealth](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW7/Builds.html) |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW7)
+
 ***     
 ***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
