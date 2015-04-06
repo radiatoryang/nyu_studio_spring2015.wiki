@@ -33,6 +33,8 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 -Eric Leung: [Raymond the Ray] (http://gamejolt.com/games/arcade/raycast-testing/58382/) | [GitHub] (https://github.com/esl0820/RayCast)
 
+-Rich Campbell [week 10](https://files.nyu.edu/rwc250/public/stealth/Assets.html)
+
 ***  
       
 ***
