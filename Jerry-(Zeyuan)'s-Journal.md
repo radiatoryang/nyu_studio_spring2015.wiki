@@ -79,4 +79,5 @@ figure 30.4 depicts a grid of ferrite rings called core memory, which shows that
 * What's the difference between randomness vs. a "chance operation"?
 * Why is "true randomness" difficult to achieve?
 
+In general, people gamble because they enjoy the uncertainty - "Fortunes rise and fall in the blink of an eye". In other words, people can get involved with the masochistic interplay between pleasure and pain. In addition, people can feel a monumental compression of time: a hundred lives in one. Randomness is the true form of uncertainty. chance operation looks a lot like randomness but it involves with cosmological indeterminacy. "True randomness" is difficult to tell because one can hardly tell that certain randomness is created by "true randomness" or by "chance operation".
 ###### _Many thanks to Matthew for his inspiration of journal page structure_
