@@ -17,6 +17,31 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 
+# WEEK 11: FINAL PROTOTYPE 
+### READ: Jagged Alliance 2 by Darius Kazemi, pg. 1-46; it's useful to know what JA2 gameplay looks like too: https://www.youtube.com/watch?v=I2cDuXieY0E ; write 150+ words on the following:
+- in the Introduction, what is Kazemi's reasoning for writing this book? what does he want this book to do?
+- how did Sir-Tech start, and why is that important?
+- according to the book, why did Jagged Alliance 1 fail?
+- summarize the premise / gameplay of Jagged Alliance 2 in two sentences
+
+### DEVELOP: prototype your part of the group project
+- delegate prototyping work, and try to divide along "features" instead of "code vs. art"
+		1) camera and controls?
+		2) core procedural system? (levels?)
+		3) NPCs?
+		4) gameplay objects (doors? hazards? objectives?)
+		5) time system?
+		6) player abilities (gun? grappling hook?)
+- DO NOT do art or sound yet, prototype with colored cubes as much as possible now, unless you need custom colliders etc.
+- DO NOT work on same scene or prefab, always make your own copy and add your name, i.e. "main_game" scene >> "main_game_robert2"
+- POST A LINK TO YOUR GROUP'S GITHUB REPO BELOW
+
+
+        
+*** 
+         
+***
+
 # WEEK 10: STEALTH PROTOTYPE / RAYCAST PRACTICE
 ### READ: first 14 pages of 10PRINT ch. 40, answer journal questions
 - read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
