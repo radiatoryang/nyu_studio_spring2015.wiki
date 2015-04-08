@@ -37,7 +37,7 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 -Rich Campbell [week 10](https://files.nyu.edu/rwc250/public/stealth/Assets.html)
 
--Pearson Yam [github] (https://github.com/pearthefruit/raycast)
+-Pearson Yam [raycast](http://pearthefruit.itch.io/raycast)[github] (https://github.com/pearthefruit/raycast)
 
 -Oliver Garcia-Borg [Metal Gear Cube] (http://sites.bxmc.poly.edu/~olivergarciaborg/stealthgame/StealthGame.html)
 
