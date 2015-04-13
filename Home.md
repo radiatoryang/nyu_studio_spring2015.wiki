@@ -35,11 +35,13 @@ HOMEWORK GOES BELOW HERE OK???
 - DO NOT do art or sound yet, prototype with colored cubes as much as possible now, unless you need custom colliders etc.
 - DO NOT work on same scene or prefab, always make your own copy and add your name, i.e. "main_game" scene >> "main_game_robert2"
 - POST A LINK TO YOUR GROUP'S GITHUB REPO BELOW
-- Team _Exposure_ (formerly Noir Snap): [https://github.com/drfuzzyness/NoirSnap](https://github.com/drfuzzyness/NoirSnap)
+
 
         
 *** 
-         
+
+- Team _Exposure_ (formerly Noir Snap): [https://github.com/drfuzzyness/NoirSnap](https://github.com/drfuzzyness/NoirSnap)  
+   
 ***
 
 # WEEK 10: STEALTH PROTOTYPE / RAYCAST PRACTICE
