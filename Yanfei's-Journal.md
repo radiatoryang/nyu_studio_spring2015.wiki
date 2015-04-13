@@ -1,3 +1,12 @@
+### Journal 8:
+Boss Fight Books gave Kazemi the chance to write about any game he wanted. As a die-hard fan of Jagged Alliance 2, Kazemi decided to write about it. Meanwhile, he wanted to write a book on the opposite of Brendan Keogh’s book about Spec ops: The Line. Kazemi thought that Keogh is over-interpreting the game without factual grounds; therefore Kazemi wanted to write a book that is based on facts of the game: the code, the story, the gameplay mechanics and the economic conditions, etc.
+
+Sir-Tech started as a company producing souvenir spoons. It was a company owned by a family. Because of the close relationships between the developers and the executives, the Jagged Alliance designers and developers were able to focus on produce the best game they could.
+
+Jagged Alliance 1 was beaten by XCOM to the market by 9 months. They were developed independently from each other but were similar in a major part of the gameplay: turn based strategy. Therefore although Jagged Alliance 1 was a good game, XCOM was the one that was remembered by most people.
+
+Jagged Alliance 2 is a turn-based strategy game with four layers: laptop, strategy, tactical and adventure. You control and manage troops of mercenaries to take over the territory of an imagined island.
+
 ### Journal 7:
 People gamble because uncertainty provides a huge amount of pleasure. Also, the “masochist interplay between pleasure and pain” makes people even more addicted to gambling when they are losing. Finally, gambling can change some one’s fate very rapidly, stripping away the monotony of everyday life.
 
