@@ -45,6 +45,8 @@ HOMEWORK GOES BELOW HERE OK???
 *** 
 
 - Team _Exposure_ (formerly Noir Snap): [https://github.com/drfuzzyness/NoirSnap](https://github.com/drfuzzyness/NoirSnap)  
+
+- Project TITAN (formerly Half Life 3): https://github.com/oligb/Yang-Final
    
 ***
 
