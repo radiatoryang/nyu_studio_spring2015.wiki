@@ -54,4 +54,13 @@ Week 10: Randomness:
 True randomness is a very, very impossible thing for our computers to achieve on their own. As such, the randomness on our computers are essentially "rigged". So since they are instead a large table of random numbers. But randomness feels weird. In our games, randomness is bounded in order to make it feel better, presenting order to randomness. The author refers to bounded randomness as chance operation.
 Computers are "deterministic" in the way that they process data. As such, the numbers it produces must derive from something, making it inherently not random.
 
+Week 11?: Kazemi, Jagged Alliance 2
+
+Kazemi is writing about Jagged Alliance 2 for two big reasons. For one, like anyone else, he wants to gush about his favorite thing for a couple hundred pages. But for real, he wanted to talk about the developers' narrative in designing Jagged Alliance 2, to talk about the systems, the consoles, the actual experience in the trenches of game development.
+Sirotek started as a souvenir spoon company. In order to calculate shipments and the like, Sirotek decided to invest in a computer, the Apple II, and hired a programmer, Robert Woodhead. Since his father was a friend of the owners, Sirotek (the guy) let Woodhead use the computer after hours for recreational coding, in which time Woodhead developed numerous games. On this, one of Woodheads games caught the attention of Sirotek's sons, Sirotek, and Sirotek, and the three of them went on to found Sir-Tek, which would create Jagged Alliance.
+Jagged Alliance 1 was released soon before X-Com, which, though the Sir-Tek team thought it inferior, outshone it.
+In a top-down view of a land called Arluco, you play as Enrico Chicaldori, contracted by the dethroned ruler to depose the incumbent, despotic Queen Deidrana.
+
+
+
 
