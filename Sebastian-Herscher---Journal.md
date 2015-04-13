@@ -144,3 +144,22 @@ _Resource/Score in red, skills in blue, daemon in yellow._
 
 ##_True Randomness_
 > By generating a random number, someone has to create a process to generate it. That means there are some bounds and some level of control included in the random number. It's effectively impossible to generate a truly random range or number, because generating or procuring it requires bounds or control of some form.
+
+#**Week 11: Reading**
+
+##_Why_
+
+> Darius wrote Jagged Alliance 2 so that he could break down a game that he truly enjoyed to the extent that he saw fit. He was disappointed with "Killing is Harmless", a book breaking down Spec Ops: The Line. He wants Jagged Alliance 2 to be a healthy breakdown of the game, with a more objective, fact-based view.
+
+##_Sir-Tech_
+
+> Sir-Tech started with spoons; a hobbyist working on figuring out costs for shipping souvenir spoons. It's important because it started with just a hobbyist, working on a hobby, and that's how most games were created at that point. 
+
+##_Jagged Alliance 1_
+
+> Part of the reason JA1 failed was it's concurrent release with XCOM. While Ian Currie believed that JA1 was a better implementation than XCOM, it still was overshadowed by the release, and ultimately failed. 
+
+
+##_Jagged Alliance 2_
+
+> JA2 is an on-grid, turn-based strategy game focused on controlling units and squads in a human war. There are multiple weapons, unique members, and a system of commands to control a squad moving through the level.  
