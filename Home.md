@@ -17,6 +17,10 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 
+# WEEK 12: ALMOST A PROTOTYPE
+- begin merging your prototype efforts
+- there MUST be something playable in Unity next week
+
 # WEEK 11: FINAL PROTOTYPE 
 ### READ: Jagged Alliance 2 by Darius Kazemi, pg. 1-46; it's useful to know what JA2 gameplay looks like too: https://www.youtube.com/watch?v=I2cDuXieY0E ; write 150+ words on the following:
 - in the Introduction, what is Kazemi's reasoning for writing this book? what does he want this book to do?
