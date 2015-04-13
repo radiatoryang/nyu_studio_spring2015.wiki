@@ -66,3 +66,13 @@ There are many reasons people gamble.  In the 10Print chapter, earlier versions 
 Attractiveness to randomness stems from uncertainty.  Uncertainty is the variable that determines change in life.  Perhaps by welcoming it via games of chance expressing random variables is more attractive to those who are more inclined.
 
 A chance operation is a result of randomness.  It is one operation in which there is uncertainty, which is "necessary for every statistical endeavor".   True randomness is difficult to achieve because of the way a function produces random numbers.  If randomness is generated with a function, then it can only achieve pseudo-randomness.  For example, if the middle square method was used, it would be able to produce a seemingly random number from the square of the middle digits and another squaring; yet if the method was used for a prolonged amount of times, it would be pseudo-random because it was generated from a function. Eventually, its statistical patterns would differ from the results of those of true randomness.
+
+<h2> Week 12 </h2>
+
+After reading various other books, Kazemi was inspired to write a book that was different, one that would deal with the story and the systems behind a game.  And the game Kazemi chose was Jagged Alliance 2, at the time, a relatively unknown.  He belives that Jagged Alliance 2 deserves more than what it got, and this only happened because XCom was released first, stealing the spotlight.
+
+Sir-tech started with Robert Woodhead, a programmer who liked to develop his own programs, but lacked a sense of business; hence the partnership between Sir-tech.  They went to a show with the two games Woodhead coded at the time, and the company was formed.  Kazemi joined 6 months later.
+
+Jagged Alliance 1 failed because XCom was released a few months prior to Jagged Alliance's release.  They were both in the same type of genre, which allowed XCom to get the jump on Jagged Alliance, impacting sales tremendously.
+
+Jagged Alliance 2 is a top-down game that utilizes 4 layers of management/play in a turn based system.  The laptop layer and the strategy layer control resources, economics, and UI, while the strategy and adventure layers are responsible for other gameplay elements such as planning, exploration, and transition.
