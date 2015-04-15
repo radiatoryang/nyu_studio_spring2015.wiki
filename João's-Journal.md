@@ -48,3 +48,12 @@ Chance operations are different from randomness in that there is a certain level
 
 True randomness is a strange concept in the fact that true, "true" randomness doesn't operate under ANY variables, seeds, or inputs, rather being an actually infinite possibility of outcomes. Not sure if true randomness can be used to make any game, since fine-tuning and balancing is always necessary for a satisfying game experience.
 
+# Week 11
+
+Darius Kazemi's book _Jagged Alliance 2_ begins with his rationale for writing the book. Spurred by Brendan Keogh's _Killing is Harmless_ a passionate book in defense of the game _Spec Ops: the Line_, Kazemi wanted a book that wouldn't romanticize a game, but "spoke directly to its developers and publishers about the labor and money the put into it" (2).
+
+He then goes into the history of Sir-Tech, the company that developed _Jagged Alliance 2_, from its origins as a souvenir spoon factory owned by Frederick Sirotek Jr. I believe Kazemi decided to include this chapter as a part of his promise to make a book that dealt with as many aspects of the developers of this game as possible, including their history.
+
+Moving on, Kazemi delves into the history of _JA2_'s predecessor, _Jagged Alliance_, and why it failed. It seems like it mostly boils down to the fact that _XCOM_ came out nine month before _JA2_ did, and the games shared such similarities that _XCOM_ outshone Sir-Tech's game by getting to customer hands earlier.
+
+In _JA2_ you play a shadowy tactician who needs to control a group of mercenaries to Depose Queen Deidrama. You play the game in four layers, two of them tactical (where you either explore or engage in turn-basde combat) and the other two more strategic (where you purchase equipment and personnel or a map with the controlled locations).
