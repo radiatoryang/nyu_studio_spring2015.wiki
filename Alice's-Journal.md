@@ -1,11 +1,11 @@
-## Week 12 Journal: _Jagged Alliance 2_ pg. 47-82
+## Week 12 Journal: _Jagged Alliance 2_, pg. 47-82
 READ: Kazemi, pg. 47-82, chapters "Character..." + "Mercenaries..."
 
 Kazemi argues that JA1/JA2 feels distinctly "Canadian"... how, and why?
 based on Kazemi's discussion of realism, do you think was JA1/JA2 "realistic"? why or why not?
 according to Kazemi, what are the differences between the game industry in 1990s, and the game industry in 2000s? how did that affect the games of those eras?
 
-## Week 11 Journal: _Jagged Alliance 2_ pg.1-46
+## Week 11 Journal: _Jagged Alliance 2_, pg.1-46
 READ: Jagged Alliance 2 by Darius Kazemi, pg. 1-46; it's useful to know what JA2 gameplay looks like too: https://www.youtube.com/watch?v=I2cDuXieY0E ; write 150+ words on the following:
 
 in the Introduction, what is Kazemi's reasoning for writing this book? what does he want this book to do?
@@ -14,7 +14,7 @@ according to the book, why did Jagged Alliance 1 fail?
 summarize the premise / gameplay of Jagged Alliance 2 in two sentences
 
 
-## Week 10 Journal: _10 Print_ ch. 30, (first part)
+## Week 10 Journal: _10 Print_ ch. 30 (first part)
 READ: first 14 pages of 10PRINT ch. 40, answer journal questions
 
 read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
