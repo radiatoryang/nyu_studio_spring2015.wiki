@@ -1,3 +1,10 @@
+### Journal 9:
+Unlike contemporary American games, Jagged Alliance 1 & 2 directed full voice acting for every character in the game, for which they had to go through the Canadian labor union ACTRA to find professional voice actors. Also, the game embodies the distinct Canadian value – multiculturalism, which is different from the American “melting pot” concept in that it advocates different cultural groups to retain their own traditions separately instead of merging into each other. 
+
+Based on Kazemi, the realism in JA1 & JA2 is the realism that the players wanted to see. They were trying to make the game look as realistic as what people think war is. They were making it feel like an action feel, instead of the real war. So the game isn’t truly realistic in that it doesn’t aim to mimic real-world mercenary wars, which basically does not exist. 
+
+Distribution scenes for game industry began to change drastically in the 2000s. Mass merchants such as Wal-Mart have undisputable power in making the games reach the consumers. These merchants demand high huge price for shelf space and won’t give enough shelf time if the sales weren’t good enough. So all the small, independent game publishers died.
+
 ### Journal 8:
 Boss Fight Books gave Kazemi the chance to write about any game he wanted. As a die-hard fan of Jagged Alliance 2, Kazemi decided to write about it. Meanwhile, he wanted to write a book on the opposite of Brendan Keogh’s book about Spec ops: The Line. Kazemi thought that Keogh is over-interpreting the game without factual grounds; therefore Kazemi wanted to write a book that is based on facts of the game: the code, the story, the gameplay mechanics and the economic conditions, etc.
 
