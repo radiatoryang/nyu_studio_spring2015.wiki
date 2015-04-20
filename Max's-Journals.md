@@ -68,3 +68,10 @@ The chapter suggests that the main reason people gamble is because there is an i
 A chance operation is a result that forms from a process performed on a set of known parameters that are combined in such a way that the resulting system is too complex to trace back to the original parameters. We often confuse this with randomness, as the system is such that any process or parameters are obscured. True randomness is spontaneous and has no parameters. No process can create true randomness, as by its very nature, if it is created by a process, then the result must be deterministic.
 
 This is why it is so difficult to create randomness, as we cannot really "design" randomness, because by the very act of designing a random system, we have created something that is inherently non-random. If we create something that acts in a specific way, following a procedure that we develop, it instantly is no longer random. Whether true randomness actually exists in the universe is still up for debate, or if anything that appears random is simply a chance operation, the process and parameters of which we just do not yet understand.
+
+## Week 10
+
+It feels very Canadian because of its multicultural orientation. The author discusses how Canada has a strongly established belief in multiculturalism, which is reflected in the choice of characters and feel of the narrative.
+
+The author makes the point that Jagged Alliance 2 is not necessarily truly realistic. It is instead true to the popular understanding of the mercenary lifestyle as it existed in 1990s culture. In this was the game was true to its audience's expectations, and although not an accurate experience in reality, it satisfied its audience as true-feeling portrayal. It allowed players to immerse themselves in the mercenary lifestyle that appealed them.
+
