@@ -172,7 +172,7 @@ _Resource/Score in red, skills in blue, daemon in yellow._
 
 ##_Realism_
 
-
+JA2 is not realistic. While Kazemi points out that the developers put a lot of effort into the development of realistic guns (to pander to their user base), the game design and feel does not read as realistic.
 
 ##_Game Industry_
 > The most major change between the 1990s and 2000s game industry is the graphics and processing power. Now (and in the 2000s for the most part), dropping any character or object into a game is not expensive, whereas in the 90s it was extremely process-expensive. Decisions had to be made about every single small aspect of a game that could cost more memory or more processing power.
