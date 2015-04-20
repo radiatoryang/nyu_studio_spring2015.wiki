@@ -1,3 +1,23 @@
+**Week 12 Entry: Jagged Alliance 2: Part 2**
+
+JA1 and JA2 feel very “Canadian” because they employ the use of Canada’s multiculturalism ideals in its characters. The group of mercenaries come from varying locations and nations, all while maintaining the qualities that their differing origins instilled in them. The game attempts to embrace the differences between these many cultures rather than try to make the different characters all assimilate into one identity. 
+
+The “realism” aspects of JA2, at least the way described in the book, do seem to create a fairly “realistic” portrayal of how people interact and respond to one another.  The example Kazemi gives about the relationship between the two characters Vicki and Gasket shows a really interesting attempt at creating a unique relationship between the characters that would probably occur in real life. Including serious subjects like racism, sexism, child labor, etc. also goes a long way to making that game feel more grounded in reality.
+
+The game industry and the retail industry in the 1990’s were starting to grow larger, and so both smaller developers and smaller mom and pop stores were beginning to be replaced by these larger counterparts. This meant that games could no longer sit on shelved for months at a time in hopes that eventually a customer might come across it and purchase the game.  Games now had a very short window to sell in the larger stores like Wal-Mart which meant that smaller developers received less of a chance for their game to be seen especially when larger publishers like EA were able to make deals with these retailers due to their larger market share in the industry. 
+
+So many of the smaller developers like Sir-Tech began to disappear. AAA and slightly smaller big developers were the only ones left to make games. However in the 2000’s, the creation of Valve’s Steam client offered the ability to purchase games digitally and thus without the need to have games be distributed to retailers.  This lead to a resurgence of the “indie” type of game development that was lost in the 90’s. Online and digital distribution has allowed for game developers to release their “small” game to a much larger audience than was ever possible in the 90’s.
+
+**Week 11 Entry: Jagged Alliance 2: Part 1**
+
+Kazemi’s reason for writing the book is to shine a light on one of his favorite games that he feels has been overlooked. The book is meant to highlight the specific aspects of JA2 that it excels at, which happen to be the same aspects that many contemporary games fail in.
+
+Sir-Tech began as a secondary company for Frederick Sirotek. He wanted to create a program that could calculate freight costs for his main company.  His sons eventually took over this secondary company and soon began developing games.
+
+Jagged Alliance was beat to the market by X-COM, a very similar game in terms of gameplay and genre. It filled a hole that Jagged Alliance was also attempting to fill, so it’s success in the market meant there was less success to go around for Jagged Alliance. 
+
+Jagged Alliance 2 had to player working as a group of mercenaries employed by the ex-husband of a Queen. Their goal was to make it from the north side of the map to south side where the Queen resided and to take her out. The gameplay was a mix of turn-based combat when the player encountered enemies and real-time gameplay when dealing with friendly NPCs in parts of the map.
+
 **Week 10 Entry: "40: Randomness"**
 
 One of the main driving forces for why people enjoy gambling that this chapter proposes is the element of uncertainty. All games of chance have elements of uncertainty whether it be through dice rolls, card shuffling, etc. It is these elements that make the games so exciting and tense. The uncertainty of whether you'll win or not is alluring. It's submitting one's self to fortune and letting go of control. It is to let fortune decide whom shall be the victor, and this makes it that much sweeter if fortune happens to favor you because it might've not happened at all. 
