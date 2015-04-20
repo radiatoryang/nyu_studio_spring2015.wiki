@@ -162,4 +162,17 @@ _Resource/Score in red, skills in blue, daemon in yellow._
 
 ##_Jagged Alliance 2_
 
-> JA2 is an on-grid, turn-based strategy game focused on controlling units and squads in a human war. There are multiple weapons, unique members, and a system of commands to control a squad moving through the level.  
+> JA2 is an on-grid, turn-based strategy game focused on controlling units and squads in a human war. There are multiple weapons, unique members, and a system of commands to control a squad moving through the level. 
+
+#**Week 12** 
+
+##_Canadia!_
+
+> Kazemi thinks the JA series is more "Canadian" due to it's address of multiculturalism. Canada's multiculturalism fosters individuality in your culture, whereas American multiculturalism is more focused on the blending of all cultures together.
+
+##_Realism_
+
+
+
+##_Game Industry_
+> The most major change between the 1990s and 2000s game industry is the graphics and processing power. Now (and in the 2000s for the most part), dropping any character or object into a game is not expensive, whereas in the 90s it was extremely process-expensive. Decisions had to be made about every single small aspect of a game that could cost more memory or more processing power.
