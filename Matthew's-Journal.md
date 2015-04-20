@@ -7,6 +7,22 @@
 - [Week 5 - 3/2](#golf-with-bulls)
 - [Week 7 - 3/16](#week-7-journal---10print---ch20)
 - [Week 9 - 3/30](#week-9-journal---10print---ch30)
+- [Week 12 - 3/30](#week-12-journal---ja2)
+
+
+## Week 12 Journal - JA2
+> - Kazemi argues that JA1/JA2 feels distinctly "Canadian"... how, and why?
+> - based on Kazemi's discussion of realism, do you think was JA1/JA2 "realistic"? why or why not?
+> - according to Kazemi, what are the differences between the game industry in 1990s, and the game industry in 2000s? how did that affect the games of those eras?
+
+### Multiculturalism
+Kazemi remarks on the Canadian concept of “multiculturalism” which contrasts against the American “melting pot”. Whereas the cultural melting pot of America assimilates all who enter, Canadian multiculturalism encourages individuality.
+
+### Realism
+After JA1 appealed to gun enthusiasts, the team tried to make guns more realistic. However the team were still making a Computer RPG game that needed progression. As such, the gun numbers are partially realistic based on literary research, but they went through a “pass to make the progression better (45, eBook).” They lament that this realism is similar to the realism of Solider of Fortune literature and *80s Action* such as *MacGyver*.
+
+### The Industry
+Graphics. Graphics changed. Because players demanded (economic definition) higher fidelity graphics the kind of world building details (like including buzzards) that were once feasible for someone to spend a day drawing then coding up and throwing in were now massive endeavors requiring perhaps 2 weeks. 
 
 ## Week 9 Journal - 10PRINT - ch30
 > - what does figure 30.4 depict, and why did they include it here?
