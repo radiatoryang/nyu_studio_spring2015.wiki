@@ -61,6 +61,14 @@ Sirotek started as a souvenir spoon company. In order to calculate shipments and
 Jagged Alliance 1 was released soon before X-Com, which, though the Sir-Tek team thought it inferior, outshone it.
 In a top-down view of a land called Arluco, you play as Enrico Chicaldori, contracted by the dethroned ruler to depose the incumbent, despotic Queen Deidrana.
 
+Week 12?: Chapter & Mercs
+
+Jagged Alliance contains references to sexism, xenophobia, torture, child abuse, racism--it discusses lots of stuff. This pluralism "mirrors the Canadian value of multiculturalism". Which he argues that American games do not share, with their "brand of globetrotting, gun-toting, justice-dispensing" gameplay.
+The mercenaries in Jagged Alliance "ignore issues of social justice, seeking only to get a paycheck for putting a bullet in the queen's head". Kazemi argues that this reflects real life mercenaries more than the "justice-dispensing" American portrayals. Kazemi calls real mercs "terrifying" rather than "swashbuckling scoundrels".
+Development culture has changed. We've moved from games made in our buddy's basement, to games made a huge multi-million dollar studios. In the end, these studios now report to a board of directors, and like any other company, the board wants high profit margins, which means more games, which means less content, so no more Jagged Alliance.
+
+
+
 
 
 
