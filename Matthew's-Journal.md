@@ -7,7 +7,7 @@
 - [Week 5 - 3/2](#golf-with-bulls)
 - [Week 7 - 3/16](#week-7-journal---10print---ch20)
 - [Week 9 - 3/30](#week-9-journal---10print---ch30)
-- [Week 12 - 3/30](#week-12-journal---ja2)
+- [Week 12 - 4/20](#week-12-journal---ja2)
 
 
 ## Week 12 Journal - JA2
