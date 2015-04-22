@@ -94,6 +94,8 @@ https://github.com/radiatoryang/nyu_studio_spring2015/wiki/LAB,-week-10:-stealth
 
 - Jerry Hu [Stealth](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW7/Builds.html) |[GitHub](https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW7)
 
+- Alice [Stealth game](http://crystalxizzle.itch.io/stealth-game?secret=UrJsaB1Rrke7cHIS6d4AdOsVM) | [GitHub](https://github.com/caitlinguz/Alice-Stealth-Game)
+
 ***     
 ***
 # WEEK 9: INSTANTIATION / PROC-GEN LAB
