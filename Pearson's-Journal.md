@@ -76,3 +76,12 @@ Sir-tech started with Robert Woodhead, a programmer who liked to develop his own
 Jagged Alliance 1 failed because XCom was released a few months prior to Jagged Alliance's release.  They were both in the same type of genre, which allowed XCom to get the jump on Jagged Alliance, impacting sales tremendously.
 
 Jagged Alliance 2 is a top-down game that utilizes 4 layers of management/play in a turn based system.  The laptop layer and the strategy layer control resources, economics, and UI, while the strategy and adventure layers are responsible for other gameplay elements such as planning, exploration, and transition.
+
+<h2> Week 13 </h2>
+
+Kazemi argues that JA1/JA2 feels distinctly "Canadian"... how, and why?
+based on Kazemi's discussion of realism, do you think was JA1/JA2 "realistic"? why or why not?
+according to Kazemi, what are the differences between the game industry in 1990s, and the game industry in 2000s? how did that affect the games of those eras?
+
+America is a melting pot of different cultures, while Canada is a mix of ingredients with each still retaining its distinct flavor.  XCom being an American game, is representative of this.  XCom is a bland mix of white characters with slightly varying personalities and characteristics, yet not quite enough to tell them apart from each other.  As a country that welcomes all others yet allows each individual to retain their heritage, culture, and background, JA1/JA2 feels distinctly Canadian because each character has a backstory from a variety of different backgrounds and has a distinct personality.  
+I think JA1/JA2 was realistic in the way that it tried to portray death in a real manner by having birds eat away at the bodies rather than simply having dead bodies disappear.  However, this leads to the next point, which is that the graphics capabilities have improved to such a degree in the 2000's that game developers had to make a choice between realism and keeping the game within their economic capability to develop.  More advanced art meant more memory, size, and time to produce as well.  In this way, the more trivial things such as birds eating at a carcass become harder to retain as subsequent games are made.
