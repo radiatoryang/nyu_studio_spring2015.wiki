@@ -38,8 +38,6 @@ Pitch: Play as Puck, a particularly meddlesome fairy, and do what you do best: m
 
 Critical Path: The player walks through a linear path through a lush forest. The player's path is blocked by human couples, so the player must solve a jumping puzzle to get a magical flower. The flower opens up the path and also bestows a higher jumping power to the player. The player then puts couples together from _Romeo and Juliet_ and _Hamlet_. As in _Midsummer_, these couples are wrong. When the player tries to come home, she is admonished by Oberon to find the correct love interests for the couple. The player must go back and use her improved jumping powers to reach Juliet and walk through a maze to find find Ophelia. Only when the correct love interests are found can Puck go home.
 
-Image: (To be added soon)
-
 ## Week 4 Journal: _10 Print_ ch. 25
 
 The difficulty in porting a program like 10 PRINT mainly depends on the way that different hardware systems graphically depict text and what characters they are capable of displaying. Even systems that are very similar to the Commodore 64 do not have the same ╲ and ╱ characters, so \ and / must substitute. Even though they seem visually similar, the output of the characters \ and / lacks the effect of the characters used in 10 PRINT. In game development, the same concept is also true. It is crucial that ports are similar in function and effect, even in situations involving different hardware.
