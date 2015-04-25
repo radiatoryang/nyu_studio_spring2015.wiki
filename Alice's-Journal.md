@@ -14,13 +14,12 @@ Sir-Tech originally produced high-quality souvenir spoons. To lower production c
 _Jagged Alliance 1_ failed in large part because the very similar strategy game _X-COM_ beat it to market. _Jagged Alliance 2_ is a turn-based strategy game unique for its fully voiced and deeply enriched gameplay. The goal for the player is to assemble a group of hired mercenaries and stage a revolution against the tyrannical Queen Deidranna with four different layers of gameplay and hundreds of hours of content dependent on the choices the player makes. 
 
 
-## Week 10 Journal: _10 Print_ ch. 30 (first part)
-READ: first 14 pages of 10PRINT ch. 40, answer journal questions
+## Week 10 Journal: _10 Print_ ch. 40 (first part)
 
-read 10PRINT ch. 40, "RANDOMNESS", pg 133-147 (PDF page) or pg 119-133 (printed page number)
-This chapter suggests a few reasons as to why people gamble. What are those reasons?
-What's the difference between randomness vs. a "chance operation"?
-Why is "true randomness" difficult to achieve?
+_10 Print_ argues that randomness can be appealing in its own way. Gambling is a way of directly forcing fate on oneself. By putting something concrete at stake with only random chance to decide one’s fate, one may feel as if a whole lifetime of choices and happenings is condensed into a single moment. There is a thrill to this condensed version of fate, and winning is all the more exciting as a result. Of course, that also means that losing is all the more devastating too.
+
+Randomness and chance operations are very similar concepts, but while randomness applies any chance event or concept, chance operations refer to exercises that are designed to induce a random outcome, for example Tzara’s exercise of how “To Make a Dadaist Poem” or Duchamp’s piece with dropped strings. True randomness is very difficult to achieve because many recordable frames of reference are based in patterns that eventually become predictable. Even computers have to draw from some frame of reference to determine random numbers, which is why they can only produce psuedorandomness.
+
 
 ## Week 9 Journal: _10 Print_ ch. 30, pg 64-77
 
