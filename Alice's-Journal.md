@@ -1,17 +1,17 @@
 ## Week 12 Journal: _Jagged Alliance 2_, pg. 47-82
-READ: Kazemi, pg. 47-82, chapters "Character..." + "Mercenaries..."
 
-Kazemi argues that JA1/JA2 feels distinctly "Canadian"... how, and why?
-based on Kazemi's discussion of realism, do you think was JA1/JA2 "realistic"? why or why not?
-according to Kazemi, what are the differences between the game industry in 1990s, and the game industry in 2000s? how did that affect the games of those eras?
+Kazemi’s main argument about the _Jagged Alliance_ series feeling Canadian is the roster of diverse mercenaries that the player can choose from. He argues that the distinct diversity of nationalities is reflective of a very Canadian way of thinking, as opposed to the American concept of the “melting pot” that generalizes. I disagree with Kazemi’s argument; although I have never played _Jagged Alliance 2_ myself, I feel that the diversity of the cast has more to do with making the characters unique from one another than representing nationalities in a Canadian way. We can see a similar type of diversity in the _Mortal Kombat_ series, which is made in America. Additionally, the _Jagged Alliance_ series has plenty of features that are indicative of American culture, particularly in regards to guns and war. Even Kazemi admits that the depiction of guns is reminiscent of the American _Soldier of Fortune_ war and gun enthusiast magazine. In this regard, it seems like a stretch to say that the _Jagged Alliance_ series feels distinctly Canadian. I also wouldn’t say that the _Jagged Alliance_ series is incredibly realistic, given the lack of experience anyone on the design team actually had on war. It seems that any research they did was based more in what people wanted to see in a war game than what war is actually like.
+
+Between the 1990’s and the 2000’s, the way in which games were sold changed. The more accessible the computer became, the more common software became, to the point where little specialized shops were getting swallowed up by big chains like Wal-Mart. For a medium-size company such as Sir-Tech, it was difficult and expensive to acquire what limited shelf-space such giant companies had for games. With little means to actually get their games on shelves and out to the general public, Sir-Tech had little choice but to shut their doors for good.
+
 
 ## Week 11 Journal: _Jagged Alliance 2_, pg.1-46
-READ: Jagged Alliance 2 by Darius Kazemi, pg. 1-46; it's useful to know what JA2 gameplay looks like too: https://www.youtube.com/watch?v=I2cDuXieY0E ; write 150+ words on the following:
 
-in the Introduction, what is Kazemi's reasoning for writing this book? what does he want this book to do?
-how did Sir-Tech start, and why is that important?
-according to the book, why did Jagged Alliance 1 fail?
-summarize the premise / gameplay of Jagged Alliance 2 in two sentences
+Kazemi’s main inspiration for writing his book was Brendan Keogh’s _Killing is Easy_, an analysis of _Spec Ops: The Line_. Kazemi felt that Keogh was too apologetic and defensive about the game, interpreting too freely and placing more meaning than was likely in happy accidents like glitches. He sought to write his book in a light that was a lot less biased, more fact and history than opinion. But even Kazemi acknowledged that opinion and bias will always be present in any analysis.
+
+Sir-Tech originally produced high-quality souvenir spoons. To lower production costs, they invested in new computer systems, and because the children of company owner John Sirotech had access to a computer, they were able to play and make games.
+
+_Jagged Alliance 1_ failed in large part because the very similar strategy game _X-COM_ beat it to market. _Jagged Alliance 2_ is a turn-based strategy game unique for its fully voiced and deeply enriched gameplay. The goal for the player is to assemble a group of hired mercenaries and stage a revolution against the tyrannical Queen Deidranna with four different layers of gameplay and hundreds of hours of content dependent on the choices the player makes. 
 
 
 ## Week 10 Journal: _10 Print_ ch. 30 (first part)
