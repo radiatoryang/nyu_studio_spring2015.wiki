@@ -1,5 +1,15 @@
 ## Week 11
 
+Darius Kazemi states that  his main inspiration comes for writing Jagged Alliance 2 comes from Brendan Keogh's Killing is Harmless which is a critical reading of Spec Ops: The Line. In contrast to Killing is Harmless he doesn't want to create a piece that is apologetic for the game that was created but rather one that dig through the history and the development process of the piece in question.
+
+Sir-Tech originally produced and sold luxury spoons. It is important because it clearly shows the deep roots of the whole development/developer history which in the end resulted in Jagged Alliance 2.
+
+The biggest reason why JA2 failed is shown as XCOM beating them to the market. Even though Kazemi claims that JA2 is a superior game in many ways the first movers advantage was strong enough to do JA2 in.
+
+A tactical strategy game in which you control a group of mercenaries against a the Evil Queen Deidranna.
+
+## Week 10
+
 People gamble for many different reasons. I assume the uncertainty gives the whole act a certain degree of excitement. Also the fact that you can gain huge amounts of money in a very short amount of time appeals to our current sense of instant gratification.
 
 Randomness has no structure to it but a chance operation has constraints that guide the results into a desired range.
