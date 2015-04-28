@@ -17,8 +17,17 @@ for example:
 HOMEWORK GOES BELOW HERE OK???
 ***
 
+# WEEK 14: OKAY I UPDATED THE WIKI THIS TIME
+### READ: the rest of "Jagged Alliance 2" and finish the book, pg 83-123 ("Code..." + "Release and Beyond...")
+- what did the JA2 coders use comments for? what did they say with them? 
+- summarize what the "greatest attack value" algorithm is calculating in 1-2 sentences
+- what is a "data-driven" approach to game programming, and why is it used?
+- what is "crunch" and how did it affect JA2's development?
+
+### DEVELOP: work on your game! playtests next week
+
 # WEEK 12: ALMOST A PROTOTYPE
-### READ: Kazemi, pg. 47-82, chapters "Character..." + "Mercenaries..."
+### READ: Kazemi, pg. 47-82, chapters "Character..." + "Mercenaries..." + "Unseen..."
 - Kazemi argues that JA1/JA2 feels distinctly "Canadian"... how, and why?
 - based on Kazemi's discussion of realism, do you think was JA1/JA2 "realistic"? why or why not?
 - according to Kazemi, what are the differences between the game industry in 1990s, and the game industry in 2000s? how did that affect the games of those eras?
