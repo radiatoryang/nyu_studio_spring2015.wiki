@@ -1,3 +1,11 @@
+## Week 12
+
+Kazemi's main argument in regarding the Canadian feel is based on the different idealogies United States and Canada has towards their citizens. US tries to promote the "melting pot" style of cultural style in which regardless of your past you become American which means a mixture of what exists in the US vs. the Canadian way of thinking that is diversity of nations which means that you can come to Canada and still live representing your own nation bascially creating a society where different nationalities live together. Jagged Alliance games takes a "diverse nations approach".
+
+The game definitely did not have a goal of feeling "realistic" in a sense of feeling like a simulation. Instead of focusing on the moment to moment experience of fighting (firing a gun, reloding a gun, recoil etc...) the game tried to evoke the emotions of the mercenary life.
+
+One of the main differences is the accesibilty to computers and as an extention accesiblity to video games. The implication of this change was in the way games were sold. It became harder and harder to compete for the limited shelf space that was now very valuable in mass markets. (Wallmart)  Because of this competition many of the small to mid sized development companies had to shut down.
+
 ## Week 11
 
 Darius Kazemi states that  his main inspiration comes for writing Jagged Alliance 2 comes from Brendan Keogh's Killing is Harmless which is a critical reading of Spec Ops: The Line. In contrast to Killing is Harmless he doesn't want to create a piece that is apologetic for the game that was created but rather one that dig through the history and the development process of the piece in question.
