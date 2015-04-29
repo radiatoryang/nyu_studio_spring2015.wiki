@@ -20,7 +20,7 @@ HOMEWORK GOES BELOW HERE OK???
 # WEEK 14: OKAY I UPDATED THE WIKI THIS TIME
 ### READ: the rest of "Jagged Alliance 2" and finish the book, pg 83-123 ("Code..." + "Release and Beyond...")
 - what did the JA2 coders use comments for? what did they say with them? 
-- summarize what the "greatest attack value" algorithm is calculating in 1-2 sentences
+- summarize the "greatest attack value" algorithm thought process in 1-2 sentences... what is the main question it is trying to answer, and how does it break it into smaller questions?
 - what is a "data-driven" approach to game programming, and why is it used?
 - what is "crunch" and how did it affect JA2's development?
 
