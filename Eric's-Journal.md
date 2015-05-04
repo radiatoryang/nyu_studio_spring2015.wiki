@@ -70,7 +70,7 @@ Development culture has changed. We've moved from games made in our buddy's base
 Week 14: Code and Beyond things
 
 The comments in the JA2 code are remains of the "larger organizing principle of the code". They're "leftover" parts from the conversion of the Deadly Games AI.
-First the attack determines if the AI is alive, on a mission, or idle--then it determines what side they're on, if they're a friendly or not, and then if the AI can even be shot, because they're in the right place. Then, a bunch of calculations later, the guy gets hurt.
+First the attack determines if the AI is alive, on a mission, or idle--then it determines what side they're on, if they're a friendly or not, and then if the AI can even be shot, because they're in the right place. Then, the AI determines how much damage it could do to each, and attacks the one with the highest return.
 The coders develop the means for the designers to tweak and design. They make the parameters of the "design mechanics". It allows the designers to easily make the game fun, using these prebuilt parameters.
 Crunch is when a company's design-slaves have to work 40+ hours a week because the game needs to be released soon. It's unpaid, and has become extremely common. JA2 was crunched because Sir-Tech was in danger of closing, the US branch had already shut down, five months before the game was finished.
 
