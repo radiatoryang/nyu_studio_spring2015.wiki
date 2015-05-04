@@ -76,3 +76,22 @@ It feels very Canadian because of its multicultural orientation. The author disc
 The author makes the point that Jagged Alliance 2 is not necessarily truly realistic. It is instead true to the popular understanding of the mercenary lifestyle as it existed in 1990s culture. In this was the game was true to its audience's expectations, and although not an accurate experience in reality, it satisfied its audience as true-feeling portrayal. It allowed players to immerse themselves in the mercenary lifestyle that appealed them.
 
 The culture and the economic realities of the games industry changed immensely from the 1990s to the 2000s. Games were expected to be immensely more detailed and provide increasingly more complex and deep environments, stories, and gameplay. Correspondingly, games became incredibly more expensive to make. To make up for these higher costs, games had to focus upon a much broader audience. As a result they, by and large, had to distance themselves from romanticized portrayals of independent military dominance in the form of the mercenary. Niche games and mid-level games also largely fell away because they could not cater to the larger required audiences.
+
+
+## Week 12
+
+*what did the JA2 coders use comments for? what did they say with them?*
+
+When converting from Deadly Games, Chris Camfield used notes at the top of the file to indicate code structure and progress in the conversion process. The teams also used comments to temporarily ignore portions of code to observe their side effects. In a singular case a very large comment was used to document the entire design of a large portion of the AI system, expressing the intent, reality, and goals of the system. Most often, however, they were simply used as brief annotations to describe code which may have been obscure in function.
+
+*summarize the "greatest attack value" algorithm thought process in 1-2 sentences... what is the main question it is trying to answer, and how does it break it into smaller questions?*
+
+The question the algorithm is trying to answer is, "Who does the current soldier target for an attack?" It breaks the problem down into smaller ones by asking a number of questions about whether a given target is permissable or practical to attack. For example if game rules currently make them impossible to target (such as if they are dead), or if the chance of hitting them is very low or non-existent, the current soldier will ignore that potential target and move on. 
+
+*what is a "data-driven" approach to game programming, and why is it used?*
+
+Data driven programming is an approach that places an emphasis on decoupling game data from game logic, with the goal of allowing as much of that logic to be parameterized by the data as possible and enabling designers to rapidly tweak and perfect the feel and balancing of the game without having to consult engineers, themselves be able to program, or recompile the entire game.
+
+*what is "crunch" and how did it affect JA2's development?*
+
+Crunch is when teams work above a 40-hour work week on a game, and it is often unpaid. The JA2 team at SirTech was deep into a crunch throughout the summer of 1998, which culminated in them issuing an ultimatum to Ian Currie: Either their complaints be addressed or they would quit the project. Currie acquiesced to their demands and everyone was happier for it.
