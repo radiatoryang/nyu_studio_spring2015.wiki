@@ -1,3 +1,13 @@
+## Week 13
+
+As always comments are used to help people differentiate and understand different code pieces. Interestingly enough some of their comments are as long as short essays.
+
+Greatest attack value is the result of a computation that decides which attack would deal the most damage to the player. In order not to make the game unplayable the game didn't chose the strongest attack always but toned it done.
+
+Data driven coding approach means that you don't hard code values but rather make it so that it is much easily changeable. This allows non coders to tweak the values and makes it easier to work.
+
+The crunch refers to the developers working extremely long hours without breaks. In the book it is said that some of this crunch time was self imposed by the devs themselves but the no one said no. In hind sight they admit that they should probably have stopped them due to burnout and demotivation.
+
 ## Week 12
 
 Kazemi's main argument in regarding the Canadian feel is based on the different idealogies United States and Canada has towards their citizens. US tries to promote the "melting pot" style of cultural style in which regardless of your past you become American which means a mixture of what exists in the US vs. the Canadian way of thinking that is diversity of nations which means that you can come to Canada and still live representing your own nation bascially creating a society where different nationalities live together. Jagged Alliance games takes a "diverse nations approach".
