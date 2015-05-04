@@ -1,3 +1,12 @@
+### Journal 10:
+The coders used comments not only to document the code, but also to design the code. They wrote an essay detailing the logic and philosophy of the strategy of the AI, which proves to be immensely valuable in helping others understand the code. Also, because JA2’s code was adapted form an earlier version worked by some one else, the comments in the code was also a tool for the latter coder to understand the previous code. 
+
+The “greatest attack value” algorithm is a looped process for each of the enemies to decide which target of ours he would attack. For each enemy, the algorithm first rules out the targets that are un-attackable, then calculate the attack value of the other targets and finally attack the one with the greatest attack value.
+
+“Data-driven” approach refers to the practice that engineers build tools for artists and designers to tweak the parameters, data, and variables in the game without the intervention of an engineer. This practice separates the engineering from the designing and makes adjusting and tuning game data easy.
+
+“Crunch” means to work extra long hours in order to get the game to release on time, or at least as soon as possible. Crunching means extremely unhealthy work-life balance and much dampened morale. Developers on JA2 were very frustrated by crunching and eventually took the complaint to Ian Currie. They demanded a better work schedule otherwise they would quit the project.
+
 ### Journal 9:
 Unlike contemporary American games, Jagged Alliance 1 & 2 directed full voice acting for every character in the game, for which they had to go through the Canadian labor union ACTRA to find professional voice actors. Also, the game embodies the distinct Canadian value – multiculturalism, which is different from the American “melting pot” concept in that it advocates different cultural groups to retain their own traditions separately instead of merging into each other. 
 
