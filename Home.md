@@ -16,6 +16,23 @@ for example:
 ***
 HOMEWORK GOES BELOW HERE OK???
 ***
+# WEEK 15: FINAL PROJECT REQUIREMENTS / DELIVERABLE
+### FINAL PRESENTATIONS 5/11
+- we will eat some pizza! bring a school-appropriate snack or beverage to share, if you like
+- you will demo your project and talk about the dev process
+- brief intro to virtual reality
+
+### FINAL DELIVERABLE DUE 5/18
+GROUP DELIVERABLE (one per group)
+- link to this below on the github wikiw!
+- your game must be released publicly on a public webpage (recommended: host on itch.io)
+- the webpage must have at least 3 screenshots, 1 paragraph of text, and Windows / OSX standalone downloads
+
+INDIVIDUAL DELIVERABLE (everyone must do their own)
+- e-mail this to me
+- peer reviews: foreach group member, 2 things they did well and 2 things they could improve upon (your feedback will be anonymized and shared after final grades are submitted)
+- write 1 paragraph about your contributions to the game; it must include at least (a) one thing you CODED, (b) one thing you DESIGNED or tuned, (c) one thing you ART-ed (graphics, sounds)
+
 
 # WEEK 14: OKAY I UPDATED THE WIKI THIS TIME
 ### READ: the rest of "Jagged Alliance 2" and finish the book, pg 83-123 ("Code..." + "Release and Beyond...")
