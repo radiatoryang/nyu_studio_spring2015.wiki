@@ -33,6 +33,12 @@ INDIVIDUAL DELIVERABLE (everyone must do their own)
 - peer reviews: foreach group member, 2 things they did well and 2 things they could improve upon (your feedback will be anonymized and shared after final grades are submitted)
 - write 1 paragraph about your contributions to the game; it must include at least (a) one thing you CODED, (b) one thing you DESIGNED or tuned, (c) one thing you ART-ed (graphics, sounds)
 
+***
+### LINK TO FINAL DELIVERABLES BELOW HERE!!!
+***
+          
+          
+              
 
 # WEEK 14: OKAY I UPDATED THE WIKI THIS TIME
 ### READ: the rest of "Jagged Alliance 2" and finish the book, pg 83-123 ("Code..." + "Release and Beyond...")
