@@ -172,7 +172,22 @@ _Resource/Score in red, skills in blue, daemon in yellow._
 
 ##_Realism_
 
-JA2 is not realistic. While Kazemi points out that the developers put a lot of effort into the development of realistic guns (to pander to their user base), the game design and feel does not read as realistic.
+>JA2 is not realistic. While Kazemi points out that the developers put a lot of effort into the development of realistic guns (to pander to their user base), the game design and feel does not read as realistic.
 
 ##_Game Industry_
 > The most major change between the 1990s and 2000s game industry is the graphics and processing power. Now (and in the 2000s for the most part), dropping any character or object into a game is not expensive, whereas in the 90s it was extremely process-expensive. Decisions had to be made about every single small aspect of a game that could cost more memory or more processing power.
+
+
+#**Week 14: Reading**
+
+##_Coder Comments_
+> The JA2 team used code to comment out large blocks of code, and used block comments to break down what or how code was functioning. 
+
+##_Greatest Attack Value_
+> The JA2 "greatest attack value" algorithm was not actually to solve for the highest damage, but instead was an algorithm to determine who a soldier should attack next. It figures out if it's practical to attack an enemy, whether or not an enemy is worth attack (in case it's dead or incapacitated), and whether or not the soldier can attack effectively. 
+
+##_Data Driven Design_
+> Data driven programming and design focuses on splitting game logic and game data, so that game logic can be edited and adjusted without worrying about needing to change the game data. On a similar note, developers can easily tweak game data and values without worrying if that will effect the game logic, which allows for rapid prototyping and tweaking.
+
+##_Crunch_
+> Crunch is effectively a workflow that is effectively unpaid overtime. Teams will dedicate well over the standard 40 hour work week, without extra pay, in order to improve or fix their game. JA2 was horrendously caught up in crunch, to the point where the team delivered an ultimatum to Ian Currie. They said unless Currie fulfills their requests, they were going to leave JA2. Luckily, Currie agreed to their requests.
