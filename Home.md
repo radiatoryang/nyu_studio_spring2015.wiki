@@ -36,7 +36,8 @@ INDIVIDUAL DELIVERABLE (everyone must do their own)
 ***
 ### LINK TO FINAL DELIVERABLES BELOW HERE!!!
 
--[Exposure](http://dreadmorrison.itch.io/exposure)|[Github](https://github.com/drfuzzyness/NoirSnap)
+- [Exposure (itch.io)](http://dreadmorrison.itch.io/exposure) | [Github](https://github.com/drfuzzyness/NoirSnap)
+
 ***
           
           
