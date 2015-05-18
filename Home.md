@@ -35,6 +35,8 @@ INDIVIDUAL DELIVERABLE (everyone must do their own)
 
 ***
 ### LINK TO FINAL DELIVERABLES BELOW HERE!!!
+
+-[Exposure|https://github.com/drfuzzyness/NoirSnap]
 ***
           
           
