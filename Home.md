@@ -37,7 +37,7 @@ INDIVIDUAL DELIVERABLE (everyone must do their own)
 ### LINK TO FINAL DELIVERABLES BELOW HERE!!!
 
 - [Exposure (itch.io)](http://dreadmorrison.itch.io/exposure) | [Github](https://github.com/drfuzzyness/NoirSnap)
-
+- [Jeremy Cohen] (http://oligb7.itch.io/jeremy-cohen) | [GitHub](https://github.com/oligb/JeremyCohen)
 ***
           
           
